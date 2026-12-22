@@ -1,8 +1,8 @@
-/* Shell generation: 4b61fbc080b7de530e5b */
+/* Shell generation: 0869e2161d20addd731e */
 /* Full map release: Build 068. Survey tiles stream outside shell installation. */
 /* Browser-only complete-shell cache. This is NOT a server-side Worker. */
 'use strict';
-importScripts('./offline-shell.js?v=f59fullmap68');
+importScripts('./offline-shell.js?v=f59fullmap68a');
 const SCOPE=new URL(self.registration.scope);
 const PREFIX='995-reborn-'+encodeURIComponent(self.registration.scope)+'-';
 const LEGACY_PREFIX='995-reborn-'+encodeURIComponent(SCOPE.pathname)+'-';

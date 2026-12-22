@@ -17,8 +17,8 @@
   "sourceCode": [
     {
       "path": "404.html",
-      "sha256": "cb32837423da34bf2bc759c40696e39460716e855853be76233e8f100fd81962",
-      "bytes": 5467
+      "sha256": "d7b148d370cbb9419610ee6aa6c96661950ad8812ddbbb2233d44196f1c12744",
+      "bytes": 5470
     },
     {
       "path": "site.js",
@@ -27,8 +27,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "544264d39786ff3efc04d2a9691099525793a19840bf82f65b8adba0d33ab381",
-      "bytes": 17880
+      "sha256": "36d68a66d0ab82286abdf0f00c96ea69833c7e80f2008d2b28e0d85ca106b88c",
+      "bytes": 17889
     },
     {
       "path": "styles.css",
@@ -37,23 +37,23 @@
     },
     {
       "path": "release-candidate/index.html",
-      "sha256": "f86ef0fd11b9ad0d375fc38edd058baf133b485dd98e87205d47685badf1da98",
-      "bytes": 4696
+      "sha256": "c666d3a1d5ed183f77349fe72d522c8a2b1a17ee5244fb80f745590b80514f0b",
+      "bytes": 4699
     },
     {
       "path": "qualification/index.html",
-      "sha256": "5e2c01eba41e05ca7653c022dd55ef89c99e8da89f8f55b2a109cedd7d52143f",
-      "bytes": 6781
+      "sha256": "7fe20e961a90e5d61aa22e0bfc987d4848dc0720ff63b9151be8dded4089ff4a",
+      "bytes": 6785
     },
     {
       "path": "license/index.html",
-      "sha256": "aa7e3e2b5479a0dc49b7dc025d951d159189f1ae222a84d152f52a10635132c4",
-      "bytes": 9154
+      "sha256": "d64d1022b5d494e4165c271d596a0259312f1aaf43f38c8077945d745bba3a23",
+      "bytes": 9157
     },
     {
       "path": "local-data/index.html",
-      "sha256": "2297a1f81da03e449669ba83b68578520608d363ba9d796db445d74a9609508a",
-      "bytes": 2188
+      "sha256": "a5e2007a8f5e822041b7f3ff7041cb88f6695b51812946903f8bf573642f8f5f",
+      "bytes": 2192
     },
     {
       "path": "launch-check/app.js",
@@ -62,93 +62,93 @@
     },
     {
       "path": "launch-check/index.html",
-      "sha256": "1d39882c6ef29c92dc336a80eac9372dfbd13e071ace455f40de608bd132f61e",
-      "bytes": 5830
+      "sha256": "07fbc27ce1a8b04002b8b615e37025b131b34b7e35f391f93dc882c2af425dc3",
+      "bytes": 5831
     },
     {
       "path": "offline-shell/index.html",
-      "sha256": "b82d185e3b016caf7723b5a1e53c0c90638a706b9b3ca7185d058b30fb2f2d17",
-      "bytes": 2568
+      "sha256": "c442fbdd6c6aa5de9fed8c857b0eb603bdd52cd3f678b38f0fd6b4bd813d3431",
+      "bytes": 2572
     },
     {
       "path": "north-berwick-world/index.html",
-      "sha256": "e734bbb94aa7ca28c09c843d95ffb92d0938eb9ce170d51552efbc67d4580450",
-      "bytes": 1636
+      "sha256": "e72e465d3caf67e6bc7a9edcb959fcb291097e4ac0f3b1c6fe1630c6bbd7358f",
+      "bytes": 1638
     },
     {
       "path": "save-ownership/index.html",
-      "sha256": "8f8fbe657076f28d8b2a3315761d5653575595124cef990ed69697cc12fc09c2",
-      "bytes": 877
+      "sha256": "3fdaf406b9dfbfcebbf0ea4fd43f380b36a68fdf6b17d37d00e9156b3c1cfbec",
+      "bytes": 878
     },
     {
       "path": "pro-tier/index.html",
-      "sha256": "23cd9e85238f4f879b0bf9d31bc72cf7ffce140bdc2013fb491c99c5562c5776",
-      "bytes": 5760
+      "sha256": "3a229448654aae340edef769905b9ccfcff8a8023671b874d756ec6e072a6dbc",
+      "bytes": 5764
     },
     {
       "path": "graphics-polish/index.html",
-      "sha256": "609e8446c7bd971e67e885c1c56ce1461fb1989c0b287e2731f440933271da3b",
-      "bytes": 4490
+      "sha256": "e4f9de50382b84a7e513b2f2b7c1ba40484ba3f1338478f2a6b0299ea69d3ba1",
+      "bytes": 4494
     },
     {
       "path": "photo-mode/index.html",
-      "sha256": "3a0553db75d5412e7efdf048be0380fbab6a7e7469939a1710d5c458c5716cc6",
-      "bytes": 4453
+      "sha256": "ddb06041112088ef633856462b6271b71d807e6b7204e15652c039f28d9eaec1",
+      "bytes": 4457
     },
     {
       "path": "privacy/index.html",
-      "sha256": "e63e0f19f71ac8420e023655c88080c3a78e6a8de53d9ed77e5667aaacd5cd75",
-      "bytes": 4836
+      "sha256": "2026b055685f206af8cf68d109f26207607a647c48bf25ca1623c9ec03292f89",
+      "bytes": 4840
     },
     {
       "path": "terms/index.html",
-      "sha256": "8cb4dde202e3aa6ab98cd57dd656566846127a6c7c238f2dade361c87d7e52a8",
-      "bytes": 5367
+      "sha256": "88936365b2c664d3dc3a22728abee616797f7251150a529d2acbb5dd0dcc134b",
+      "bytes": 5371
     },
     {
       "path": "ambience/index.html",
-      "sha256": "880d1d065afb881a8b5142f646617deae924738e3e391df0919fa30b60e76891",
-      "bytes": 2610
+      "sha256": "3c598451f6b33b3b54167f3d13afa899665dbeafed6e603756835cbe92508a79",
+      "bytes": 2614
     },
     {
       "path": "compatibility/index.html",
-      "sha256": "12ac0ef801b171742f2fdf967e6b7642d943a61b85d125867027ce24d8f36711",
-      "bytes": 6323
+      "sha256": "7a59b7dbf470c54527c8b70b9c4679b3f4f7e91c1ac2831c2f232b7ea670d000",
+      "bytes": 6327
     },
     {
       "path": "frame-pacer/index.html",
-      "sha256": "1a13f3ab9cf761a94f151510f17b345fc7e1d54d027fc410bb5fdf88de085524",
-      "bytes": 3885
+      "sha256": "cb1ee63e77c8695dbd01628095b7c98f216e8c9e716c3e8f2d8661a8c4a22441",
+      "bytes": 3889
     },
     {
       "path": "player-flow/index.html",
-      "sha256": "d13488468ff58c64b1e37eb001d81e0555e4a40e7f34717186476174020543e1",
-      "bytes": 1130
+      "sha256": "b52492de758434df994dc2b7464b9c8f01eb2ee18234fedcb7b111b937eca5d7",
+      "bytes": 1131
     },
     {
       "path": "full-map/index.html",
-      "sha256": "abebe2710d9f712ca5777dc0290f0138d31a782e6d8b9cf62a37c40fbcaa1bd9",
-      "bytes": 5402
+      "sha256": "2910752011a74c8c24b0f56181551d4915508aee1194fa954cef5cdbce5df698",
+      "bytes": 5404
     },
     {
       "path": "save-lifecycle/index.html",
-      "sha256": "b6548d78d0b324c4e541e210bcd3b210a506bc9261597a5ef196b79293bc49a1",
-      "bytes": 1133
+      "sha256": "517da9d633a33b06abcf0c896c94a48afdc6370059ca107d7ecf858cf910a778",
+      "bytes": 1134
     },
     {
       "path": "input-customization/index.html",
-      "sha256": "12d411c4e61d6a65e6d9fc191b34b3cefee57c6eeed43cdd686cc6b010c36c95",
-      "bytes": 899
+      "sha256": "4764d049f930ac92afa21e4e55d2ff79f4136b5f1dab0a47829aa6c366a7bc90",
+      "bytes": 900
     },
     {
       "path": "blackwater-coherence/index.html",
-      "sha256": "f3eb1b0b0f62f912056ea9d2c62de8f4c8afbef24f88b8248112a9b5554919b6",
-      "bytes": 1634
+      "sha256": "9ac15a12a701bd47fe97eaca09363a522387b8532ccdda2eee6d95d73d05b48c",
+      "bytes": 1636
     },
     {
       "path": "render-optimizer/index.html",
-      "sha256": "9c09e158fcde7c98b0380140f1336ec9ab038152a28c14af24544a39d6606626",
-      "bytes": 3572
+      "sha256": "96bea74ccb3c04a5062d521d7cd6c911cfc1e90e26c47df30bd479136509f6b4",
+      "bytes": 3576
     },
     {
       "path": "play/photo-mode.js",
@@ -157,8 +157,8 @@
     },
     {
       "path": "play/game-runtime.js",
-      "sha256": "1ce6cc20d2f8c6c916a3ff7c4cb673226cefbc3769580ea4614527b871a189e1",
-      "bytes": 314940
+      "sha256": "61c7c5a85e22a691b865e29ec5ed04206c51613aec692a06872c697f342068ae",
+      "bytes": 314937
     },
     {
       "path": "play/data-lifecycle.js",
@@ -182,8 +182,8 @@
     },
     {
       "path": "play/player-flow.js",
-      "sha256": "d7b26f184cfb80d1aca22b7c95fefbd80cf653bd9027821165b31abca85f8ea9",
-      "bytes": 18630
+      "sha256": "9b4188bbdfb216f7f386047d3bee77188cb78f45284d99d840886292fa61a087",
+      "bytes": 18664
     },
     {
       "path": "play/frame-pacer.js",
@@ -282,8 +282,8 @@
     },
     {
       "path": "play/sw.js",
-      "sha256": "014cfef924984d71c61b5d0ef4c8250771adafa2b293f45b015a7d46b99e2f98",
-      "bytes": 17043
+      "sha256": "5ca2452eeaccfcc23f3518efb559340f2e5e501c2b3aa907996e1455499361a7",
+      "bytes": 17044
     },
     {
       "path": "play/core-simulation.js",
@@ -327,8 +327,8 @@
     },
     {
       "path": "play/index.html",
-      "sha256": "f97b4bbc99f384e1b009d8823e47d8ef5fea6571e50457fa9ad8e05d5a42e3bd",
-      "bytes": 162497
+      "sha256": "4cfb7a6ad6c118d74a04ce626c6a3bd8cace7fbf1a949f09e9fa92b8c296a435",
+      "bytes": 162550
     },
     {
       "path": "play/world-atmosphere.js",
@@ -397,8 +397,8 @@
     },
     {
       "path": "play/load-recovery.js",
-      "sha256": "1b5b00daeee50f3022bc0d15cc95813bba13d9a48a7278347969f2b21156e174",
-      "bytes": 9306
+      "sha256": "0aa195d55f202299391879f977df0431d19e5208e105d555d90b751b940eca74",
+      "bytes": 9733
     },
     {
       "path": "play/reflection-capture.js",
@@ -427,113 +427,113 @@
     },
     {
       "path": "hosting/index.html",
-      "sha256": "791d95bb49a5b5fed1d7b73dedd36dcd534a90010a4136f690c76bc521516ab5",
-      "bytes": 2922
+      "sha256": "b5837fad3716a2a8bc34d8fa914f9020bf7f6308b22cb142c39bdd94250f647d",
+      "bytes": 2926
     },
     {
       "path": "memory-governor/index.html",
-      "sha256": "df2fe6e17d5ff6ad9d3bc522b3f6bce6f87bae64de6b90bbd8b74df0fa5ccb91",
-      "bytes": 2269
+      "sha256": "e817c9264c24c886af8a708709770c6248a8d203b6fcd55469bc99c49a9aa1bc",
+      "bytes": 2273
     },
     {
       "path": "audio-lifecycle/index.html",
-      "sha256": "bf7c09e156ea072741a685d13067f574a1b8f03dfcf26c7cf080ca6b03c64cb1",
-      "bytes": 2260
+      "sha256": "324de1789fd9c79799815ca3c1ac95a06b91d86d8a8c165ba064ddb8c4203087",
+      "bytes": 2264
     },
     {
       "path": "thermal-governor/index.html",
-      "sha256": "35ed1e4b51dd580dd325b279c6f62d3f4323c50bc751bf9f2fcda7174925fca6",
-      "bytes": 3118
+      "sha256": "b85723130cae4621c91dfe8b033132ba5b10982136da6df764ba92a8f7249345",
+      "bytes": 3123
     },
     {
       "path": "accessibility/index.html",
-      "sha256": "a89700fa5ebc5d345a3623118d5172f872548aff9353e89377148967684f9af4",
-      "bytes": 2673
-    },
-    {
-      "path": "world-atmosphere/index.html",
-      "sha256": "488c9bfe3e608bbb53a5901b267751a4455972cc8d78e949ce9dfec0b4a1b0cb",
-      "bytes": 1609
-    },
-    {
-      "path": "content-completion/index.html",
-      "sha256": "ff373cf10041210ea1842b7c1fa9b10122dc13035c8b41a6167b8ac18e2fdda6",
-      "bytes": 2931
-    },
-    {
-      "path": "free-play/index.html",
-      "sha256": "1f847132591d391d772d7039b5254c37efce5158de11c8944336a0ca6dc3b65e",
-      "bytes": 9347
-    },
-    {
-      "path": "audio-provenance/index.html",
-      "sha256": "33bbb97c9c8069bfed1a7d1a7d348d8ac58ec4e2cc480d6d1e482fac9c77e9e1",
-      "bytes": 2724
-    },
-    {
-      "path": "gpu-governor/index.html",
-      "sha256": "3f7bfe288bdb778d75511ddbb2842f11a923328ded5f3a4811752b8435efd4af",
-      "bytes": 3684
-    },
-    {
-      "path": "playtest/index.html",
-      "sha256": "04ec4af110af7d548afa9a37cd505cd0c28416d22e234f24c4198ba93429fa95",
-      "bytes": 8407
-    },
-    {
-      "path": "battery-governor/index.html",
-      "sha256": "b6f3c83b13bfdc053bc4698c9b2288a1b02ffc64ea4a007ee20ec53f254b135b",
-      "bytes": 3139
-    },
-    {
-      "path": "north-berwick-coherence/index.html",
-      "sha256": "58486da69db55f465b4b63aa6892c293332977968d25b38d6034474446e696eb",
-      "bytes": 1627
-    },
-    {
-      "path": "load-recovery/index.html",
-      "sha256": "e677515a7251c17a66184f1eab62a800ac5994ff0a8a21e0771d240f41927a19",
+      "sha256": "3218bd5c21a725605ffed589d2ed3758e89ee14eee65a3791486582b2d731047",
       "bytes": 2677
     },
     {
+      "path": "world-atmosphere/index.html",
+      "sha256": "ac39e4d6c095b4e36f1763780857bfb907ce7aabab05341fed70fe86915d8700",
+      "bytes": 1611
+    },
+    {
+      "path": "content-completion/index.html",
+      "sha256": "486281c96f785a02510389f313b4db88e2edd1d095e2cc37aeabb097ea098349",
+      "bytes": 2935
+    },
+    {
+      "path": "free-play/index.html",
+      "sha256": "4da10b05e3938bba48c38f00d45d3ccc7b80a7221d583ff91cc78f2118f20466",
+      "bytes": 9352
+    },
+    {
+      "path": "audio-provenance/index.html",
+      "sha256": "4d62369ac39a82b61516d74c52af3d31c3253ccdc7cf16c5e7aa697a9871e91b",
+      "bytes": 2728
+    },
+    {
+      "path": "gpu-governor/index.html",
+      "sha256": "2ef8ff7863974a9382225cb510148f496e637f946e678c1d807991c307b56a2d",
+      "bytes": 3688
+    },
+    {
+      "path": "playtest/index.html",
+      "sha256": "c5afc7c8dfa1171fd66a8c7e990ae60efae25597f8939a255be4c73889394bd4",
+      "bytes": 8411
+    },
+    {
+      "path": "battery-governor/index.html",
+      "sha256": "02212b39a678fd44ba52d0a90338ab9be4c1c903b8508589f470024b16356548",
+      "bytes": 3144
+    },
+    {
+      "path": "north-berwick-coherence/index.html",
+      "sha256": "fa17abc3ff012ccba2ffc00ed91f8c5cd3917113c2ae2cad73c9eba1115abaad",
+      "bytes": 1629
+    },
+    {
+      "path": "load-recovery/index.html",
+      "sha256": "7487059eb35519bf4562b7656ba3a05ea0f371099bcfd08dc1ff3dbadbba6b26",
+      "bytes": 2681
+    },
+    {
       "path": "input-lab/index.html",
-      "sha256": "c6505150db1c6776536c843992900e7f74b94b7250fc7bbcf6d1247a68e28154",
-      "bytes": 3216
+      "sha256": "ed0802d896c54727c7b862c67d27af588fa31a26bc1d085a8ea5e0d44fb31114",
+      "bytes": 3221
     },
     {
       "path": "credits/index.html",
-      "sha256": "3a3be98df12715e72383b2a85e9c89bb8883ed38f9d47a73d68eff8e76f1cd54",
-      "bytes": 7014
+      "sha256": "fab7c397a54e1bd85d1f78b9ee7a5e8c624143e7353bb573173e7868f8bf9239",
+      "bytes": 7018
     },
     {
       "path": "experience-lifecycle/index.html",
-      "sha256": "01212a7692ada71bb920e0295c92b371a461bf88d8db2d040c07c9f5fc4cf2f4",
-      "bytes": 2146
+      "sha256": "430ab5bd6a97f57cdc7cae622dc1d35c7b349003082b7560c45619312be24f76",
+      "bytes": 2150
     },
     {
       "path": "audio-lab/index.html",
-      "sha256": "0431615a4f8828d254470a45f032c7cbac12181cf510d43dd25afcbc806e70dc",
-      "bytes": 4074
+      "sha256": "5c82050311d8b519b11e0090cebe63becc6ec64c70e36312b1ed551af93f2eaa",
+      "bytes": 4078
     },
     {
       "path": "store-kit/index.html",
-      "sha256": "68ae1f4ce80bf0f7ab2a10b90697496ca68fedafbd1c1b73a2e29f818a27037c",
-      "bytes": 9578
+      "sha256": "928d4636d8da2b08bc797a3ef4d7b4fd8aebfa443229f393ed089f44e63a7363",
+      "bytes": 9582
     },
     {
       "path": "source-boundaries/index.html",
-      "sha256": "6b369ed3c4543fc40c7f33145cbcf4967799c3ec6befb062ba006e84fc3d5673",
-      "bytes": 3043
+      "sha256": "778d0ee0383c2c2da40c4d409e8588006c026da04057d05227bf703824ec8530",
+      "bytes": 3047
     },
     {
       "path": "performance-lab/index.html",
-      "sha256": "a6eeeb1858afa63dacfc79206b0cfa7d9235cb5b04cfaaf05e3e7b25e7c4b565",
-      "bytes": 3223
+      "sha256": "02038eff87f224bd292ed33470c7590b8de0089dd4de735aaf75a39687cf6fd2",
+      "bytes": 3228
     },
     {
       "path": "visual-upgrade/index.html",
-      "sha256": "f8f8676bcde709f904a1dd9adacfc1bec0b051d7bdd1c62150d8c854503b42ae",
-      "bytes": 2230
+      "sha256": "00696a982482bd346aa7d7fcce2fad08676fb88c33a0f0c0000f13e7ca2cbba3",
+      "bytes": 2231
     },
     {
       "path": "feedback/app.js",
@@ -542,8 +542,8 @@
     },
     {
       "path": "feedback/index.html",
-      "sha256": "7ac22252379b693efe420e2abdbd604e807e9e4cf8af9f0a2e8927911dd259f3",
-      "bytes": 7918
+      "sha256": "a918d2a53f546e64a3a74e97958e38c3cbb2e183906c5a5d087322e8c6e6b65a",
+      "bytes": 7924
     },
     {
       "path": "repair/index.html",
@@ -552,13 +552,13 @@
     },
     {
       "path": "roadmap/index.html",
-      "sha256": "93cfb583a8bdaf6a2b5d7e39eb537886b78d99833697ba8d33d5abe7f484ed42",
-      "bytes": 5349
+      "sha256": "fd1ff326acd5fba6cf6bb530f4259cafcff852a25e5bf1f18a33d41c17bf0ad3",
+      "bytes": 5353
     },
     {
       "path": "creator-kit/index.html",
-      "sha256": "7b1048ae723880cdcf3a1e98107ca82851346069d0eb67f4bcb6a84789b3b2f1",
-      "bytes": 7580
+      "sha256": "6599ff31fe0d2cc800a38dc6c2b15d89b20d51afd04867cd290969ca6832034a",
+      "bytes": 7585
     }
   ],
   "runtimeMap": "play/assets/worlds/north-berwick/full-map/manifest.json",

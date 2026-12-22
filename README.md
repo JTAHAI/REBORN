@@ -2,6 +2,8 @@
 
 The current source is **Pass 59 / Build 068**, runtime `0.65.0-full-map-p068`. The canonical static website is in [`src/website`](src/website), with the game at [`src/website/play`](src/website/play). This branch brings in the user-supplied Pass 58 workspace and integrates the full North Berwick R1 terrain, buildings, roads, water, rail and vegetation.
 
+Cache revision 1 (`f59fullmap68a`) qualifies the nine mutable bootstrap JSON requests with the current runtime and revalidates HTTP-cache entries. Production checks had exposed an old cached world mixed with new JavaScript. The world transfer remains bounded to 120 seconds; the seven small town JSON files have a 60-second limit. The focused workflow now covers 177 Node checks and 13 Python checks.
+
 ## Restore, run and build
 
 Use Python 3.10+ and Node.js 22+. No npm dependencies need to be installed.

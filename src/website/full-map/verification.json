@@ -4,7 +4,7 @@
   "pass": 59,
   "build": 68,
   "date": "2026-12-22",
-  "status": "browser-verified-with-offline-quota-limitation",
+  "status": "preview-verified-release-cache-fix",
   "chosenBaseline": {
     "chosenUpload": "REBORN-PASS-58-WORLD-ATMOSPHERE-FULL-WEBSITE(1).zip",
     "sha256": "07ac5d6c8e8200e726463d969a218cfc0ad44200dada0dfaf9e841f5794aa426",
@@ -25,9 +25,9 @@
     "saveLifecycle": 20,
     "playerFlow": 21,
     "contentControls": 42,
-    "passed": 173,
+    "passed": 177,
     "failed": 0,
-    "fullMapLoadingRecovery": 3,
+    "fullMapLoadingRecovery": 7,
     "offlineInstallationAndUpdate": 9
   },
   "syntaxChecked": [
@@ -201,5 +201,27 @@
     "passed": 13,
     "failed": 0
   },
-  "deploymentRecord": "The deployment receipt records production publication separately from this pre-deployment verification artifact."
+  "deploymentRecord": "The deployment receipt records production publication separately from this pre-deployment verification artifact.",
+  "cacheTag": "f59fullmap68a",
+  "cacheRevision": 1,
+  "productionUpgrade": {
+    "initialProductionVersion": "8e0f16f6-d4fc-475e-b0ec-1f61638ac33a",
+    "observedNewRuntime": "0.65.0-full-map-p068",
+    "observedStaleWorldBytes": 5834979,
+    "expectedCurrentWorldBytes": 4174786,
+    "observedStaleResponseDateUtc": "2026-12-22T21:27:14Z",
+    "diagnosis": "Nine unversioned mutable JSON requests used force-cache, allowing older contracts and world data alongside new JavaScript.",
+    "fix": "Runtime-qualified URLs and no-cache revalidation for player-flow and all eight town JSON requests.",
+    "automaticRetryAdded": false,
+    "saveResetAdded": false,
+    "mapAssetCacheChanged": false,
+    "liveRetest": "Recorded separately in the final deployment receipt after publication.",
+    "freshReloadWorldBytes": 4174786,
+    "freshReloadWorldElapsedMs": 33376,
+    "requiredContractBodyTimeoutObservedMs": 23627,
+    "previousRequiredContractBudgetMs": 12000,
+    "requiredContractBudgetMs": 60000,
+    "worldBudgetMs": 120000,
+    "deadlineFix": "Small required JSON resources now have a bounded 60-second transfer budget; the world retains 120 seconds. The repeated production body timeouts occurred while the cloud browser was rendering slowly."
+  }
 }

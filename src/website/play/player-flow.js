@@ -132,7 +132,7 @@
   }
   async function bootBrowser(){
     if(typeof document==='undefined')return null;
-    const response=await fetch('./contracts/player-flow-contract.json',{cache:'force-cache'});if(!response.ok)fail('Player-flow contract could not load: '+response.status);
+    const response=await fetch('./contracts/player-flow-contract.json?runtime='+encodeURIComponent(RUNTIME),{cache:'no-cache'});if(!response.ok)fail('Player-flow contract could not load: '+response.status);
     return installBrowser(await response.json());
   }
   if(typeof document!=='undefined'){

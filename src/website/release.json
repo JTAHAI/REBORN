@@ -16,7 +16,7 @@
   "launchCheck": "shiproom-browser-preflight-v23-build067",
   "architecture": "static-front-end-only",
   "status": "playable-pre-alpha",
-  "cacheTag": "f59fullmap68",
+  "cacheTag": "f59fullmap68a",
   "standaloneZip": null,
   "previousRelease": "0.64.0-world-atmosphere-p067",
   "freeToPlay": "browser-open-no-account-no-ads-no-microtransactions-v1",
@@ -1021,5 +1021,7 @@
     "physics": "retained horizontal fixed-step simulation with terrain-following presentation and modeled road-deck contact",
     "sourceOffer": "/play/assets/worlds/north-berwick/full-map/sources/North_Berwick_OSM_Derived_Source_R1.zip",
     "validation": "/full-map/verification.json"
-  }
+  },
+  "cacheRevision": 1,
+  "mutableDataCachePolicy": "Runtime-qualified JSON URLs revalidated with no-cache; complete service-worker generations and versioned terrain/model asset caching retained."
 }

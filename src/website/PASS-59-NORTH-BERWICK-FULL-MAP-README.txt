@@ -23,10 +23,19 @@ Engineering verification: /full-map/verification.json
 Older audit pages and pixel baselines describe their original passes.
 Physical hardware performance and owner visual acceptance are not inferred.
 
-Verification: 173 focused runtime checks, 13 tooling checks, 53 JavaScript
+Verification: 177 focused runtime checks, 13 tooling checks, 53 JavaScript
 syntax checks, and structural validation of all 906 GLB files passed.
 Live preview map rendering, short movement, photo capture, activity/garage
 transitions and save persistence were checked. The cloud browser reported
 Quota exceeded during offline-shell installation; the error is surfaced,
 controls recover and saves remain intact. Successful offline installation
 and live worker upgrade are not qualified by that browser check.
+
+Cache revision 1 (f59fullmap68a): nine mutable game JSON requests now use
+runtime-qualified URLs with revalidation. This prevents older town data
+and player-flow contracts from being reused alongside the new scripts.
+Complete service-worker generations, map asset caching and save handling
+remain in place. Final production retest is recorded in the deployment receipt.
+Required town contracts now have a bounded 60-second body-transfer budget;
+the larger world JSON keeps its 120-second budget. This addresses observed
+cold production transfers that exceeded the old 12-second contract limit.

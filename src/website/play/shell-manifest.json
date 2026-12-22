@@ -3,12 +3,12 @@
   "runtime": "0.65.0-full-map-p068",
   "pass": 59,
   "build": 68,
-  "generation": "4b61fbc080b7de530e5b",
-  "cacheName": "pass59-full-map-4b61fbc080b7de530e5b",
-  "inventorySha256": "4b61fbc080b7de530e5b1aa74353e1e08f9343dd5b2836ebd14aa080011d72ce",
+  "generation": "0869e2161d20addd731e",
+  "cacheName": "pass59-full-map-0869e2161d20addd731e",
+  "inventorySha256": "0869e2161d20addd731e6a118d56fff37197a4389566e347bfe60e05cdc55ed3",
   "entry": "index.html",
   "assetCount": 170,
-  "totalBytes": 29876811,
+  "totalBytes": 29877519,
   "assets": [
     {
       "path": "CREDITS.md",
@@ -673,7 +673,7 @@
     {
       "path": "contracts/load-recovery-contract.json",
       "bytes": 2568,
-      "sha256": "271f44ac52d2269b5f201ad5ed6e6554b4e28b8534f516b814e8302b7606bb67",
+      "sha256": "c0866b2668e5f310b1a48e8b9fa4ac568fdfb88725a5753d87d02a9b3de34c82",
       "kind": "json"
     },
     {
@@ -745,7 +745,7 @@
     {
       "path": "contracts/source-boundaries-contract.json",
       "bytes": 16599,
-      "sha256": "b2c1354df956655d6fe0a484a8f6cb71610f68c3fc551f94d36931e286058ecf",
+      "sha256": "e74be9bd046b2075672dbcdc1625f7bc783de26c1bcd289ff4d909ce1fbf47a4",
       "kind": "json"
     },
     {
@@ -798,8 +798,8 @@
     },
     {
       "path": "game-runtime.js",
-      "bytes": 314940,
-      "sha256": "1ce6cc20d2f8c6c916a3ff7c4cb673226cefbc3769580ea4614527b871a189e1",
+      "bytes": 314937,
+      "sha256": "61c7c5a85e22a691b865e29ec5ed04206c51613aec692a06872c697f342068ae",
       "kind": "js"
     },
     {
@@ -816,8 +816,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 162497,
-      "sha256": "f97b4bbc99f384e1b009d8823e47d8ef5fea6571e50457fa9ad8e05d5a42e3bd",
+      "bytes": 162550,
+      "sha256": "4cfb7a6ad6c118d74a04ce626c6a3bd8cace7fbf1a949f09e9fa92b8c296a435",
       "kind": "html"
     },
     {
@@ -840,8 +840,8 @@
     },
     {
       "path": "load-recovery.js",
-      "bytes": 9306,
-      "sha256": "1b5b00daeee50f3022bc0d15cc95813bba13d9a48a7278347969f2b21156e174",
+      "bytes": 9733,
+      "sha256": "0aa195d55f202299391879f977df0431d19e5208e105d555d90b751b940eca74",
       "kind": "js"
     },
     {
@@ -906,8 +906,8 @@
     },
     {
       "path": "player-flow.js",
-      "bytes": 18630,
-      "sha256": "d7b26f184cfb80d1aca22b7c95fefbd80cf653bd9027821165b31abca85f8ea9",
+      "bytes": 18664,
+      "sha256": "9b4188bbdfb216f7f386047d3bee77188cb78f45284d99d840886292fa61a087",
       "kind": "js"
     },
     {
@@ -936,8 +936,8 @@
     },
     {
       "path": "release.json",
-      "bytes": 52557,
-      "sha256": "96fe5a30b2f115222fd4c3d1b436493c21f518cf355921774798972773f66c2a",
+      "bytes": 52754,
+      "sha256": "7e48b53a0eb0f4efbd80af7518033463e6ecaf861d5f89c97eeedbd6c2ae5602",
       "kind": "json"
     },
     {
