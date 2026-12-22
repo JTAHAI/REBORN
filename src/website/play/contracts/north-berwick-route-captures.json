@@ -1,0 +1,224 @@
+{
+  "schema": "reborn-route-capture-contract-v1",
+  "project": "99½ REBORN",
+  "routeContractId": "buttercup-drive-north-berwick-v1",
+  "purpose": "Frozen production-world views for comparing the same five route sections at rich-desktop and lower-mobile presentation tiers. These are engineering baselines, not owner approval or physical-device evidence.",
+  "world": {
+    "mapName": "NORTH BERWICK, ME",
+    "seed": 995,
+    "version": "REBORN_WORLD_V2"
+  },
+  "tiers": {
+    "richDesktop": {
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mayDropButtercupPanels": false,
+      "mayDropRouteCriticalObjects": false,
+      "secondaryDressing": true
+    },
+    "lowerMobile": {
+      "dimensions": [
+        844,
+        390
+      ],
+      "mayDropButtercupPanels": false,
+      "mayDropRouteCriticalObjects": false,
+      "secondaryDressing": false
+    }
+  },
+  "scenes": [
+    {
+      "id": "slice-town-mill",
+      "label": "Olde Woolen Mill / town",
+      "checkpointId": "woolen-mill",
+      "section": "town",
+      "road": "Canal Street",
+      "weather": "clear",
+      "cameraStyle": 0,
+      "car": {
+        "x": 3778.669094,
+        "z": 4214.472619,
+        "yaw": -1.694094776
+      },
+      "target": {
+        "x": 3744.373422,
+        "y": 5.8,
+        "z": 4218.722782
+      },
+      "roadPoint": {
+        "x": 3758.820927,
+        "z": 4216.932345
+      },
+      "approachM": 14.558024,
+      "camera": {
+        "rig": "route-cinematic",
+        "eye": [
+          3788.4252559908236,
+          4.0,
+          4207.822257866286
+        ],
+        "target": [
+          3778.669094,
+          0.88,
+          4214.472619
+        ]
+      }
+    },
+    {
+      "id": "slice-neighborhood-market",
+      "label": "Allard's Market / neighborhood",
+      "checkpointId": "allards-market",
+      "section": "neighborhood",
+      "road": "Sunset Avenue",
+      "weather": "clear",
+      "cameraStyle": 0,
+      "car": {
+        "x": 3362.847888,
+        "z": 4593.351847,
+        "yaw": -2.82869631
+      },
+      "target": {
+        "x": 3352.924552,
+        "y": 3.2,
+        "z": 4624.024487
+      },
+      "roadPoint": {
+        "x": 3356.691575,
+        "z": 4612.380768
+      },
+      "approachM": 12.237919,
+      "camera": {
+        "rig": "route-cinematic",
+        "eye": [
+          3360.94214368299,
+          4.0,
+          4581.699459322009
+        ],
+        "target": [
+          3362.847888,
+          0.88,
+          4593.351847
+        ]
+      }
+    },
+    {
+      "id": "slice-commercial-hannaford",
+      "label": "Hannaford / commercial",
+      "checkpointId": "hannaford",
+      "section": "commercial",
+      "road": "Somersworth Road",
+      "weather": "rain",
+      "cameraStyle": 1,
+      "car": {
+        "x": 3136.409569,
+        "z": 4839.523419,
+        "yaw": 3.106587491
+      },
+      "target": {
+        "x": 3139.54778,
+        "y": 4.0,
+        "z": 4929.136757
+      },
+      "roadPoint": {
+        "x": 3137.109529,
+        "z": 4859.511166
+      },
+      "approachM": 69.668271,
+      "camera": {
+        "rig": "route-cinematic-wide",
+        "eye": [
+          3128.9238851305586,
+          5.2,
+          4825.776981752234
+        ],
+        "target": [
+          3136.409569,
+          0.88,
+          4839.523419
+        ]
+      }
+    },
+    {
+      "id": "slice-rural-riverside",
+      "label": "Riverside Farm Stand / rural",
+      "checkpointId": "riverside-farm",
+      "section": "rural",
+      "road": "Elm Street",
+      "weather": "clear",
+      "cameraStyle": 0,
+      "car": {
+        "x": 3026.180194,
+        "z": 6530.969325,
+        "yaw": 1.901402099
+      },
+      "target": {
+        "x": 3073.179212,
+        "y": 2.8,
+        "z": 6547.099475
+      },
+      "roadPoint": {
+        "x": 3045.097111,
+        "z": 6537.461646
+      },
+      "approachM": 29.689933,
+      "camera": {
+        "rig": "route-cinematic",
+        "eye": [
+          3014.4958856288135,
+          4.0,
+          6532.668424139844
+        ],
+        "target": [
+          3026.180194,
+          0.88,
+          6530.969325
+        ]
+      }
+    },
+    {
+      "id": "slice-return-downtown",
+      "label": "Downtown return",
+      "checkpointId": "downtown-return",
+      "section": "return",
+      "road": "Market Street",
+      "weather": "night",
+      "cameraStyle": 0,
+      "car": {
+        "x": 4052.417246,
+        "z": 4373.205994,
+        "yaw": 1.888160863
+      },
+      "target": {
+        "x": 4070.93477,
+        "y": 3.0,
+        "z": 4380.919865
+      },
+      "roadPoint": {
+        "x": 4071.418469,
+        "z": 4379.44727
+      },
+      "approachM": 1.55,
+      "camera": {
+        "rig": "route-cinematic-intersection",
+        "eye": [
+          4052.417246,
+          5.0,
+          4387.205994
+        ],
+        "target": [
+          4052.417246,
+          0.9,
+          4373.205994
+        ]
+      }
+    }
+  ],
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerVisualApproval": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

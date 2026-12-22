@@ -1,0 +1,252 @@
+{
+  "schema": "reborn-world-atmosphere-capture-contract-v1",
+  "id": "reborn-cross-world-atmosphere-captures-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "atmosphereContractId": "reborn-unified-lighting-weather-v1",
+  "purpose": "Four matched weather/time scenarios in both production worlds at rich-desktop and lower-mobile tiers. These are engineering baselines, not owner approval or physical-device evidence.",
+  "tiers": {
+    "richDesktop": {
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mayDropCriticalObjects": false
+    },
+    "lowerMobile": {
+      "dimensions": [
+        844,
+        390
+      ],
+      "mayDropCriticalObjects": false
+    }
+  },
+  "scenes": [
+    {
+      "id": "atmosphere-north-clear-day",
+      "scenario": "clear-day",
+      "world": "north-berwick",
+      "label": "North Berwick clear day",
+      "weather": "clear",
+      "minuteOfDay": 780,
+      "mode": "free",
+      "car": {
+        "x": 3604,
+        "z": 4214,
+        "yaw": 1.21
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          3628,
+          16,
+          4242
+        ],
+        "target": [
+          3554.487708,
+          5,
+          4187.661424
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-blackwater-clear-day",
+      "scenario": "clear-day",
+      "world": "blackwater",
+      "label": "Blackwater clear day",
+      "weather": "clear",
+      "minuteOfDay": 780,
+      "mode": "run",
+      "missionCheckpoint": 6,
+      "car": {
+        "x": 300,
+        "z": -250,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          290,
+          18,
+          -320
+        ],
+        "target": [
+          380,
+          5,
+          -250
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-north-overcast-dusk",
+      "scenario": "overcast-dusk",
+      "world": "north-berwick",
+      "label": "North Berwick overcast dusk",
+      "weather": "overcast",
+      "minuteOfDay": 1050,
+      "mode": "free",
+      "car": {
+        "x": 3604,
+        "z": 4214,
+        "yaw": 1.21
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          3628,
+          16,
+          4242
+        ],
+        "target": [
+          3554.487708,
+          5,
+          4187.661424
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-blackwater-overcast-dusk",
+      "scenario": "overcast-dusk",
+      "world": "blackwater",
+      "label": "Blackwater overcast dusk",
+      "weather": "overcast",
+      "minuteOfDay": 1050,
+      "mode": "run",
+      "missionCheckpoint": 6,
+      "car": {
+        "x": 300,
+        "z": -250,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          290,
+          18,
+          -320
+        ],
+        "target": [
+          380,
+          5,
+          -250
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-north-rain-night",
+      "scenario": "rain-night",
+      "world": "north-berwick",
+      "label": "North Berwick rain at night",
+      "weather": "heavy-rain",
+      "minuteOfDay": 1290,
+      "mode": "free",
+      "car": {
+        "x": 3604,
+        "z": 4214,
+        "yaw": 1.21
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          3628,
+          16,
+          4242
+        ],
+        "target": [
+          3554.487708,
+          5,
+          4187.661424
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-blackwater-rain-night",
+      "scenario": "rain-night",
+      "world": "blackwater",
+      "label": "Blackwater rain at night",
+      "weather": "heavy-rain",
+      "minuteOfDay": 1290,
+      "mode": "pursuit",
+      "car": {
+        "x": -100,
+        "z": 86,
+        "yaw": 0
+      },
+      "camera": {
+        "rig": "chase",
+        "eye": [
+          -100,
+          10,
+          170
+        ],
+        "target": [
+          -100,
+          4,
+          35
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-north-snow-dawn",
+      "scenario": "snow-dawn",
+      "world": "north-berwick",
+      "label": "North Berwick snow at dawn",
+      "weather": "snow",
+      "minuteOfDay": 420,
+      "mode": "free",
+      "car": {
+        "x": 3632,
+        "z": 3650,
+        "yaw": 2.08
+      },
+      "camera": {
+        "rig": "world-cinematic-wide",
+        "eye": [
+          3685,
+          25,
+          3698
+        ],
+        "target": [
+          3583.221602,
+          4.5,
+          3596.368677
+        ]
+      }
+    },
+    {
+      "id": "atmosphere-blackwater-snow-dawn",
+      "scenario": "snow-dawn",
+      "world": "blackwater",
+      "label": "Blackwater snow at dawn",
+      "weather": "snow",
+      "minuteOfDay": 420,
+      "mode": "arena",
+      "car": {
+        "x": -412,
+        "z": 386,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "rig": "world-cinematic-wide",
+        "eye": [
+          -350,
+          15,
+          414
+        ],
+        "target": [
+          -430,
+          4,
+          330
+        ]
+      }
+    }
+  ],
+  "approval": {
+    "engineeringBaseline": "active",
+    "d07UnifiedLightingWeather": "engineering-candidate",
+    "ownerWorldApproval": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

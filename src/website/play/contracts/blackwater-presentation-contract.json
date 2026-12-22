@@ -1,0 +1,125 @@
+{
+  "schema": "reborn-blackwater-presentation-v1",
+  "id": "blackwater-chapter-activity-coherence-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "world": "Blackwater",
+  "worldType": "fictional",
+  "purpose": "Coherent production presentation for all retained Blackwater chapters and standalone activities without changing gameplay geometry or claiming owner/device approval.",
+  "clusters": [
+    {
+      "id": "motorworks",
+      "label": "Motorworks / starting garage",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "first-light",
+      "label": "First Light / Mill Street gateway",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "mill-district",
+      "label": "Blackwater mill district",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "harbor-waterfront",
+      "label": "Harbor waterfront",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "coast-road",
+      "label": "Coast Road",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "pursuit-alleys",
+      "label": "Pursuit alleys",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    },
+    {
+      "id": "breaker-yard",
+      "label": "Breaker Yard arena",
+      "requiredFeatures": [
+        "route identity",
+        "activity-critical landmarks",
+        "lighting",
+        "roadside dressing",
+        "quality-tier preservation"
+      ]
+    }
+  ],
+  "activityCoverage": [
+    "chapter-01-ignition",
+    "chapter-02-road",
+    "chapter-03-ghost",
+    "chapter-04-evolve",
+    "harbor-run",
+    "lose-the-tail",
+    "breaker-yard"
+  ],
+  "tiers": {
+    "richDesktop": {
+      "minimumProps": 1500,
+      "mayDropActivityCritical": false
+    },
+    "balanced": {
+      "minimumProps": 650,
+      "mayDropActivityCritical": false
+    },
+    "lowerMobile": {
+      "minimumProps": 200,
+      "mayDropActivityCritical": false
+    }
+  },
+  "truthfulness": {
+    "fictionalWorld": true,
+    "surveyClaim": false,
+    "scanAssetClaim": false,
+    "ownerReferenceReplacement": false,
+    "physicalDeviceEvidence": false
+  },
+  "approval": {
+    "ownerWorldApproval": "pending",
+    "d06BlackwaterCoherence": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The full North Berwick map · 99½ REBORN</title>
+<meta name="description" content="Explore the sources behind North Berwick in 99½ REBORN: 2022 terrain, mapped roads, reconstructed buildings and aerial imagery.">
+<link rel="stylesheet" href="/styles.css?v=f59fullmap68">
+<style>.map-page{max-width:1000px;margin:0 auto;padding:48px 24px 80px}.map-page h1{font-size:clamp(36px,7vw,76px);line-height:1.05;max-width:850px}.map-page h2{margin-top:48px}.map-page p,.map-page li{line-height:1.7;max-width:850px}.map-page table{width:100%;border-collapse:collapse;margin:24px 0}.map-page td,.map-page th{text-align:left;padding:14px;border-bottom:1px solid #334044;vertical-align:top}.map-page .map-links{display:flex;gap:18px;flex-wrap:wrap}.map-page .map-note{border-left:3px solid #c7ae65;padding-left:18px}</style>
+</head><body><main class="map-page">
+<p class="eyebrow"><a href="/">99½ REBORN</a> / BUILD 068</p>
+<h1>A whole town for the next chapter.</h1>
+<p>North Berwick now uses the full R1 reconstruction inside Reborn’s driving world: about 98.8 square kilometres of town terrain, 2,748 buildings, mapped roads and paths, railway, water and woodland. Buttercup, the garage, Blackwater and the existing activities remain part of the game.</p>
+<p class="map-links"><a class="button" href="/play/?build=f59fullmap68">Drive North Berwick ↗</a><a href="/release-notes.txt">Release notes</a></p>
+<h2>What the map contains</h2>
+<table><thead><tr><th>Layer</th><th>Detail and source</th></tr></thead><tbody>
+<tr><td>Ground</td><td>2022 USGS elevation data. The village has a derived 0.5 m terrain grid, with 4 m regional terrain and coarser levels for distant areas.</td></tr>
+<tr><td>Buildings</td><td>2,748 Microsoft building footprints. Of these, 2,177 have lidar-supported height estimates; the remainder use labeled estimated or procedural heights. Roof and facade detail is a reconstruction.</td></tr>
+<tr><td>Roads and paths</td><td>879 OpenStreetMap source features. Road widths are estimates matched to the rendered map; shared junctions and short connecting segments are preserved for navigation.</td></tr>
+<tr><td>Aerial imagery</td><td>2025 USDA NAIP imagery, with 30 cm source pixels in the village area. Display resolution adapts to the graphics tier.</td></tr>
+<tr><td>Scenery</td><td>Mapped water, railway and public features, plus modeled street objects and vegetation proxies.</td></tr>
+</tbody></table>
+<p class="map-note">This is a detailed game reconstruction. Grid spacing and image pixel size describe the source samples; they do not establish survey accuracy. Building interiors, every facade, individual trees and street objects have not all been measured or photographed.</p>
+<h2>How it loads</h2>
+<p>The game loads nearby scenery as you drive and uses finer terrain near the car. It does not download the entire map before starting. A connection is needed for map areas that have not already been loaded. The existing game shell and local saves use their own storage.</p>
+<p>The car follows terrain and modeled road decks visually while retaining Reborn’s fixed-step horizontal driving model. This release does not claim a new three-dimensional suspension simulation or measured performance on every device.</p>
+<p>The initial map geometry, heightfields and aerial imagery total about 64 MB before HTTP compression, in addition to the game files. Further scenery loads as you drive.</p>
+<h2>Sources and reuse</h2>
+<p>The map remains a separate, reusable package of standard GLB geometry, height grids and source records. Source terms apply to their respective layers.</p>
+<ul>
+<li><a href="/play/assets/worlds/north-berwick/full-map/CREDITS.md">Complete map credits and source distinctions</a></li>
+<li><a href="/play/assets/worlds/north-berwick/full-map/licenses/OSM_USE_AND_SOURCE_OFFER.md">OpenStreetMap attribution and source offer</a></li>
+<li><a href="https://github.com/JTAHAI/REBORN/tree/chatgpt/north-berwick-full-map-20261222">Current Reborn source and map restoration tools on GitHub</a></li>
+<li><a href="/play/assets/worlds/north-berwick/full-map/sources/North_Berwick_OSM_Derived_Source_R1.zip">Download the OSM-derived source and alteration records</a></li>
+<li><a href="/play/assets/worlds/north-berwick/full-map/manifest.json">Reusable runtime map manifest</a> · <a href="/play/assets/worlds/north-berwick/full-map/RUNTIME.md">Runtime format and coordinates</a></li>
+<li><a href="/play/assets/worlds/north-berwick/CREDITS.md">Retained game facade atlas credits</a></li>
+<li><a href="/full-map/verification.json">This release’s engineering verification</a></li>
+</ul>
+<p>© OpenStreetMap contributors. OSM-derived databases are offered under ODbL 1.0. Microsoft building footprints retain their CDLA Permissive 2.0 terms. See the complete credits for government data and imagery provenance.</p>
+<h2>Earlier downloads</h2>
+<p><a href="/downloads/REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip" download>Pass 58 standalone game archive</a> is retained for reference. It predates the full R1 map integration. Earlier audit pages and fixed screenshots describe their original releases.</p>
+<p>In loving memory — Buttercup, Justin Tahai’s 99.5 mkIV. <a href="/">Return to the memorial.</a></p>
+</main></body></html>

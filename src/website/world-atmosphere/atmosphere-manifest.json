@@ -1,0 +1,14 @@
+{
+  "schema": "reborn-world-atmosphere-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/world-atmosphere-contract.json",
+  "captures": "/play/contracts/world-atmosphere-captures.json",
+  "scenarios": 4,
+  "comparisons": 16,
+  "d07UnifiedLightingWeather": "engineering-complete",
+  "ownerWorldApproval": "pending",
+  "physicalDesktopEvidence": "pending",
+  "physicalMobileEvidence": "pending"
+}

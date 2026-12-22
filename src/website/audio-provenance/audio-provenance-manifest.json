@@ -1,0 +1,15 @@
+{
+  "schema": "reborn-audio-provenance-page-v3",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contracts": [
+    "/play/contracts/audio-provenance-contract.json",
+    "/play/contracts/ambience-mix-contract.json"
+  ],
+  "continuousLayers": 27,
+  "eventCues": 13,
+  "ambienceLayers": 8,
+  "externalAudioFiles": 0,
+  "networkRequired": false
+}

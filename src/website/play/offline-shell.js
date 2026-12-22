@@ -1,0 +1,33 @@
+(function(root,factory){
+  'use strict';const api=factory(root);if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.RebornOfflineShell=api;
+})(typeof globalThis!=='undefined'?globalThis:this,function(root){
+  'use strict';
+  const MANIFEST_SCHEMA='reborn-offline-shell-manifest-v1',STATUS_SCHEMA='reborn-offline-shell-status-v1',RUNTIME='0.65.0-full-map-p068',PASS=59,BUILD=68;
+  const clone=v=>v==null?v:JSON.parse(JSON.stringify(v)),fail=m=>{throw new Error(m);};
+  const cleanPath=value=>String(value||'').replace(/^[.][/]/,'').replace(/^[/]+/,'').split('?')[0].split('#')[0];
+  const ext=path=>{const m=/\.([^.\/]+)$/.exec(path);return m?m[1].toLowerCase():'';};
+  const expectedKind=path=>{const e=ext(path);if(['json','webmanifest'].includes(e))return 'json';if(e==='glb')return 'model';if(['js','css','html','svg','png','jpg','jpeg','webp','ico','md','txt'].includes(e))return e;return 'binary';};
+  const contentTypeOkay=(path,type='')=>{const kind=expectedKind(path),t=String(type||'').toLowerCase();if(kind==='json')return t.includes('application/json')||t.includes('manifest+json');if(kind==='model')return t.includes('model/gltf-binary')||t.includes('application/octet-stream');if(kind==='js')return t.includes('javascript');if(kind==='css')return t.includes('text/css');if(kind==='html')return t.includes('text/html');if(kind==='svg')return t.includes('image/svg');if(['png','jpg','jpeg','webp','ico'].includes(kind))return t.includes('image/');if(['md','txt'].includes(kind))return t.includes('text/plain')||t.includes('text/markdown')||t.includes('application/octet-stream');return !!t;};
+  function validateManifest(raw){
+    const m=raw&&typeof raw==='object'?clone(raw):fail('Offline shell manifest is missing.');
+    if(m.schema!==MANIFEST_SCHEMA||m.runtime!==RUNTIME||m.pass!==PASS||m.build!==BUILD)fail('Offline shell manifest identity differs from Build 068.');
+    if(!/^[a-f0-9]{20}$/.test(String(m.generation||''))||!/^pass59-full-map-[a-f0-9]{20}$/.test(String(m.cacheName||''))||!/[a-f0-9]{64}/.test(String(m.inventorySha256||'')))fail('Offline shell generation identity is invalid.');
+    if(m.entry!=='index.html'||!Array.isArray(m.assets)||!m.assets.length)fail('Offline shell asset inventory is empty.');
+    const seen=new Set(),ordered=[];for(const a of m.assets){a.path=cleanPath(a.path);if(!a.path||a.path==='sw.js'||a.path==='shell-manifest.json'||seen.has(a.path))fail('Offline shell path inventory is invalid.');seen.add(a.path);ordered.push(a.path);if(!/^[a-f0-9]{64}$/.test(a.sha256)||!Number.isInteger(a.bytes)||a.bytes<0)fail('Offline shell asset metadata is invalid for '+a.path+'.');if(a.kind!==expectedKind(a.path))fail('Offline shell asset kind differs for '+a.path+'.');}
+    if(JSON.stringify(ordered)!==JSON.stringify([...ordered].sort((a,b)=>a<b?-1:a>b?1:0)))fail('Offline shell asset inventory is not sorted.');
+    if(m.assetCount!==m.assets.length||m.totalBytes!==m.assets.reduce((sum,a)=>sum+a.bytes,0))fail('Offline shell aggregate metadata differs.');
+    for(const required of ['index.html','audio-system.js','ambience-system.js','retained-content.js','offline-shell.js','offline-shell-client.js','contracts/ambience-mix-contract.json','contracts/retained-content-contract.json','assets/worlds/north-berwick/world.json','assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb'])if(!seen.has(required))fail('Offline shell is missing required asset '+required+'.');
+    if(m.policy?.completeStaticShell!==true||m.policy?.preserveSaveData!==true||m.policy?.explicitRepair!==true||m.policy?.allTabsIdleActivation!==true||m.policy?.previousGenerationFallback!==true||m.policy?.automaticSaveReset!==false||m.policy?.automaticReloadDuringDrive!==false||m.policy?.maximumRetainedGenerations!==2||m.policy?.explicitRollback!==true||m.policy?.returnToCurrent!==true||m.policy?.controlPointerSeparateFromGenerations!==true||m.policy?.cacheClearSeparatedFromSaveDelete!==true||m.policy?.localStorageMutation!==false)fail('Offline shell safety policy differs.');
+    return m;
+  }
+  function validateResponseMeta(asset,meta={}){const path=cleanPath(asset?.path),status=Number(meta.status);if(status<200||status>=300)return {ok:false,reason:'http',path,status};if(meta.redirected===true&&path!=='index.html')return {ok:false,reason:'redirected-asset',path};if(!contentTypeOkay(path,meta.contentType))return {ok:false,reason:'content-type',path,contentType:String(meta.contentType||'')};if(Number(meta.bytes)!==Number(asset.bytes))return {ok:false,reason:'bytes',path,expected:asset.bytes,actual:Number(meta.bytes)};if(String(meta.sha256||'').toLowerCase()!==asset.sha256)return {ok:false,reason:'sha256',path,expected:asset.sha256,actual:String(meta.sha256||'').toLowerCase()};return {ok:true,path};}
+  function installPlan(manifest){const m=validateManifest(manifest);return {schema:'reborn-offline-install-plan-v1',runtime:RUNTIME,generation:m.generation,cacheName:m.cacheName,entry:'index.html',assets:m.assets.map(a=>a.path),bytes:m.assets.reduce((n,a)=>n+a.bytes,0),atomic:true,preservePrevious:true};}
+  function repairPlan(manifest,results=[]){const m=validateManifest(manifest),byPath=new Map((Array.isArray(results)?results:[]).map(r=>[cleanPath(r.path),r])),missing=[],invalid=[],valid=[];for(const a of m.assets){const r=byPath.get(a.path);if(!r){missing.push(a.path);continue;}const check=validateResponseMeta(a,r);(check.ok?valid:invalid).push(check.ok?a.path:check);}return {schema:'reborn-offline-repair-plan-v1',runtime:RUNTIME,generation:m.generation,valid,missing,invalid,repair:[...missing,...invalid.map(x=>x.path)],saveMutation:false,activateAutomatically:false,previousGenerationFallback:true};}
+  function createStatus(manifest){const m=validateManifest(manifest);let state='idle',last=null,repairs=0,failures=0;return Object.freeze({
+    begin(kind='verify'){state=kind==='repair'?'repairing':'verifying';last=null;},
+    finish(report){last=clone(report);state=report?.ok===false?'degraded':'ready';if(report?.repaired)repairs+=Number(report.repaired)||0;if(report?.ok===false)failures++;return this.snapshot();},
+    fail(error){state='degraded';last={ok:false,error:String(error?.message||error||'unknown').slice(0,240)};failures++;return this.snapshot();},
+    snapshot(){return {schema:STATUS_SCHEMA,runtime:RUNTIME,generation:m.generation,state,repairs,failures,last:clone(last),assetCount:m.assets.length,totalBytes:m.assets.reduce((n,a)=>n+a.bytes,0),saveMutation:false};}
+  });}
+  return Object.freeze({MANIFEST_SCHEMA,STATUS_SCHEMA,RUNTIME,PASS,BUILD,cleanPath,expectedKind,contentTypeOkay,validateManifest,validateResponseMeta,installPlan,repairPlan,createStatus});
+});

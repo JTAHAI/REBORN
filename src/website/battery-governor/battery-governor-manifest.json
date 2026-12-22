@@ -1,0 +1,16 @@
+{
+  "name": "99½ REBORN Battery Governor",
+  "build": "Build 044 / Pass 35",
+  "version": "0.64.0-world-atmosphere-p067",
+  "features": [
+    "idle-aware frame cap",
+    "parked mobile 20 fps cap",
+    "coast mobile 24 fps cap",
+    "weather FX stride reduction while idle",
+    "local Battery Status API report when available",
+    "no telemetry"
+  ],
+  "hotkey": "Ctrl+Alt+B",
+  "script": "/play/battery-governor.js",
+  "status": "local static package; not physical-device battery certification"
+}

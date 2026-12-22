@@ -1,0 +1,25 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 54,
+  "build": 63,
+  "runtime": "0.60.0-qualification-gate-p063",
+  "inputFilename": "REBORN-PASS-54-QUALIFICATION-GATE-FULL-WEBSITE.zip",
+  "inputSha256": "c0ea6eed0e32e825dc9b5856d632c4b889e744749aa458044f1c4e0667fe434a",
+  "inputBytes": 21215589,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-54-QUALIFICATION-GATE-Standalone.zip",
+    "sha256": "c024e6732b67c25e0514520b503453e55bdca20383c6f864af50dd89ff4a90b5",
+    "bytes": 10010717
+  },
+  "externalStandalone": {
+    "filename": "REBORN-PASS-54-QUALIFICATION-GATE-Standalone.zip",
+    "sha256": "c024e6732b67c25e0514520b503453e55bdca20383c6f864af50dd89ff4a90b5",
+    "bytes": 10010717
+  },
+  "evidenceSha256": "6363a1cabc98be38fc5314b68b488cd4ba13b897ea8ba4697541fcf4a0d57cf8",
+  "verificationSha256": "3bf531cea1003a9d1541c0132df51dd17942c1dc27498602b37fc01959745545",
+  "readmeSha256": "0d394ac527e0c0d719e841bce75bc99e872320eeeeb95f93ba6601dc36d04ec3",
+  "playIndexSha256": "e6294e53a15ec01b0a98c1d988620dd81e2e428bca4c71d54c008e0065d77b9d",
+  "sourceTreeSha256": "a599a715637fa4685e26ae8c91178ca53250477e8b129f095afe8024a15848ee",
+  "note": "Hashes identify the exact Pass 54 package that must be used as the Pass 55 source baseline. The editable canonical source is workspace/ inside the Pass 54 test-evidence ZIP."
+}

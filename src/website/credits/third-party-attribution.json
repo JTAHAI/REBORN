@@ -1,0 +1,45 @@
+{
+  "version": "0.39.0-thermal-governor-p042",
+  "items": [
+    {
+      "name": "Volkswagen Bora/Jetta MK4 2005",
+      "type": "3D model",
+      "author": "szymonpasterczyk734",
+      "license": "CC BY 4.0",
+      "bundledPath": "/play/assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb",
+      "creditFile": "/play/assets/vehicles/jetta-mkiv/CREDITS.md",
+      "note": "The source GLB is credited separately; the game applies project-authored material overlays."
+    },
+    {
+      "name": "North Berwick road/building/world data",
+      "type": "public/open data-derived game world",
+      "license": "see bundled provenance and world credits",
+      "creditFile": "/play/assets/worlds/north-berwick/CREDITS.md",
+      "provenance": "/play/assets/worlds/north-berwick/provenance.json",
+      "note": "Procedural homes and unreferenced landmarks are game reconstructions, not survey-accurate digital twins."
+    },
+    {
+      "name": "North Berwick landmark facade atlas",
+      "type": "texture atlas and manifest",
+      "license": "see facade-atlas manifest per image",
+      "manifest": "/play/assets/worlds/north-berwick/facades-atlas.json",
+      "creditFile": "/play/assets/worlds/north-berwick/CREDITS.md",
+      "note": "Openly licensed Wikimedia Commons photographs are referenced in the manifest for selected landmark facades."
+    },
+    {
+      "name": "99½ REBORN software and website",
+      "type": "project code and original static website materials",
+      "author": "Justin Tahai",
+      "license": "CPAL-1.0 for code, with completed Exhibit B; media has separate notices",
+      "licenseFile": "/LICENSE.txt",
+      "exhibit": "/EXHIBIT-B.txt",
+      "mediaNotice": "/MEDIA-NOTICE.txt",
+      "notice": "/NOTICE.txt"
+    }
+  ],
+  "nonAffiliation": [
+    "Not affiliated with or endorsed by Volkswagen.",
+    "Not affiliated with or endorsed by the creators or rights-holders of DRIVER, Twisted Metal, Wacky Wheels, or Viper.",
+    "Storefront kit pages are preparation materials only and are not approval, certification, or listing claims."
+  ]
+}

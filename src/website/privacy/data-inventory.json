@@ -1,0 +1,41 @@
+{
+  "version": "0.64.0-world-atmosphere-p067",
+  "schema": "reborn-public-data-inventory-v2",
+  "localOnly": true,
+  "automaticUpload": false,
+  "ownedStorage": {
+    "progress": [
+      "995.reborn.save.v1",
+      "995.reborn.story.v1",
+      "995.reborn.resume.v1",
+      "995.reborn.vertical-drive.v1",
+      "995.reborn.before-restore.v1"
+    ],
+    "acceptance": [
+      "995.reborn.acceptance.v1",
+      "995.reborn.acceptance.imports.v1"
+    ],
+    "temporary": [
+      "995.reborn.save-owner.v1"
+    ],
+    "prefixes": [
+      "995.reborn.session.export."
+    ]
+  },
+  "cacheStorage": {
+    "purpose": "verified static game generations and active-generation pointer",
+    "maximumRetainedGenerations": 2,
+    "saveMutation": false,
+    "clearSeparateFromSaveDeletion": true
+  },
+  "manualExports": {
+    "schema": "reborn-local-data-export-v1",
+    "integrity": "SHA-256",
+    "maximumBytes": 4194304
+  },
+  "notes": [
+    "No account, telemetry, analytics, ads, payment, hosted feedback or mandatory cloud save.",
+    "Unknown origin keys are excluded from REBORN export and deletion operations.",
+    "Physical cross-tab activation and rollback qualification remains pending."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "99½ REBORN Audio Lab",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "route": "/audio-lab/",
+  "features": [
+    "in-game Audio overlay",
+    "local JSON audio report",
+    "Web Audio availability check",
+    "optional user-triggered tiny tone check",
+    "diagnostic/replay audio settings reference",
+    "no telemetry endpoint"
+  ],
+  "retains": [
+    "Performance Lab",
+    "Input Lab",
+    "Graphics Recovery",
+    "Save Protection",
+    "Launch Check"
+  ],
+  "status": "local-only audio diagnostics; no physical-device certification; no upload or analytics"
+}

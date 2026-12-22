@@ -1,0 +1,221 @@
+{
+  "schema": "reborn-full-map-collision-regression-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "dataRevision": "north-berwick-r1-20261222",
+  "scope": "Current candidate simulation and survey collision modules, actual shipped full-town world, independently frozen Shapely classification oracle, and retained Pass58 narrative pin/frontage fixtures.",
+  "measurements": {
+    "source": {
+      "features": 879,
+      "roadSegments": 9303,
+      "buildingFootprints": 2748
+    },
+    "narrowRoadSegments": 802,
+    "indexedRoadQueriesCompared": 17250,
+    "meehanLaneRouteM": 20.140810169865475,
+    "footprintVerticesIndexed": 17888,
+    "polygonOracle": {
+      "library": "Shapely",
+      "version": "2.2.0",
+      "footprints": 393,
+      "queries": 3144,
+      "contacts": 1621
+    },
+    "municipalBoundary": {
+      "start": {
+        "x": 1879.2278322804425,
+        "z": -5350.750651021642
+      },
+      "uncontrolledCrossing": {
+        "x": 1879.3089434163303,
+        "z": -5350.808898655695
+      },
+      "fixedStepSeconds": 0.008333333333333333
+    },
+    "landmarkRoutes": [
+      {
+        "id": "hurd-manor",
+        "distanceM": 650.8443818764129,
+        "approachM": 16.717648149064654
+      },
+      {
+        "id": "olde-woolen-mill",
+        "distanceM": 408.0522982090228,
+        "approachM": 17.514096481126767
+      },
+      {
+        "id": "allards-market",
+        "distanceM": 1116.9889765675816,
+        "approachM": 9.734380426164543
+      },
+      {
+        "id": "mary-hurd-academy",
+        "distanceM": 1265.1574366632126,
+        "approachM": 9.432203404200996
+      },
+      {
+        "id": "hannaford",
+        "distanceM": 1253.63367503871,
+        "approachM": 34.86987565515224
+      },
+      {
+        "id": "pratt-whitney",
+        "distanceM": 843.0239679847174,
+        "approachM": 113.3026357944554
+      },
+      {
+        "id": "noble-high-school",
+        "distanceM": 4986.09166493951,
+        "approachM": 20.167069818394744
+      },
+      {
+        "id": "riverside-farm-stand",
+        "distanceM": 2701.49015678916,
+        "approachM": 27.575194749385382
+      },
+      {
+        "id": "cumberland-farms",
+        "distanceM": 160.95175760025265,
+        "approachM": 30.30251777933733
+      },
+      {
+        "id": "town-office-police",
+        "distanceM": 315.49774545651155,
+        "approachM": 23.746376504066873
+      },
+      {
+        "id": "aroma-joes",
+        "distanceM": 288.4714918835693,
+        "approachM": 39.13138261861005
+      },
+      {
+        "id": "fire-department",
+        "distanceM": 232.50012462857418,
+        "approachM": 22.769147975267792
+      },
+      {
+        "id": "north-berwick-crossing",
+        "distanceM": 494.67362981564526,
+        "approachM": 43.03743542127499
+      },
+      {
+        "id": "kennebunk-savings",
+        "distanceM": 411.3131580117341,
+        "approachM": 10.464904331873148
+      },
+      {
+        "id": "post-office",
+        "distanceM": 493.61090868166616,
+        "approachM": 25.87725753976826
+      }
+    ],
+    "echoAnchors": [
+      {
+        "id": "town-office-police",
+        "buildingId": "nbb_02080",
+        "road": "Main Street",
+        "distanceFromLandmark": 73.99893661567691
+      },
+      {
+        "id": "cumberland-farms",
+        "buildingId": "nbb_00332",
+        "road": "Main Street",
+        "distanceFromLandmark": 32.70212544204613
+      },
+      {
+        "id": "fire-department",
+        "buildingId": "nbb_01871",
+        "road": "Market Street",
+        "distanceFromLandmark": 28.917760558102046
+      },
+      {
+        "id": "olde-woolen-mill",
+        "buildingId": "nbb_00238",
+        "road": "Canal Street",
+        "distanceFromLandmark": 29.16260113161135
+      },
+      {
+        "id": "hurd-manor",
+        "buildingId": "nbb_01889",
+        "road": "Driveway",
+        "distanceFromLandmark": 25.834105086651764
+      },
+      {
+        "id": "allards-market",
+        "buildingId": "nbb_01159",
+        "road": "Sunset Avenue",
+        "distanceFromLandmark": 10.171632882655546
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "full town source is active with every mapped footprint and retained road segment",
+      "status": "passed",
+      "milliseconds": 3
+    },
+    {
+      "name": "runtime widths retain the source narrow paths and match the mapped road surfaces",
+      "status": "passed",
+      "milliseconds": 7
+    },
+    {
+      "name": "actual narrow road grid misses remain fixed at four and eight metre query margins",
+      "status": "passed",
+      "milliseconds": 1
+    },
+    {
+      "name": "indexed road queries equal brute force across actual road edges and grid crossings",
+      "status": "passed",
+      "milliseconds": 3951
+    },
+    {
+      "name": "Meehan Lane retains the sub-half-metre junction instead of a kilometre detour",
+      "status": "passed",
+      "milliseconds": 5
+    },
+    {
+      "name": "all 2748 exact footprints are enclosed by their broad phase boxes and spatial hash",
+      "status": "passed",
+      "milliseconds": 19
+    },
+    {
+      "name": "courtyard holes remain empty and contact normals point into the open courtyard",
+      "status": "passed",
+      "milliseconds": 1
+    },
+    {
+      "name": "3144 footprint classifications agree with the independent Shapely oracle",
+      "status": "passed",
+      "milliseconds": 12
+    },
+    {
+      "name": "real concave building corners resolve both adjoining wall contacts",
+      "status": "passed",
+      "milliseconds": 0
+    },
+    {
+      "name": "fixed-step physics stops at a diagonal municipal edge inside the rectangular bounds",
+      "status": "passed",
+      "milliseconds": 3
+    },
+    {
+      "name": "all fifteen narrative landmarks keep their pins and reachable mapped approaches",
+      "status": "passed",
+      "milliseconds": 50
+    },
+    {
+      "name": "landmark buildings retain authored frontage and Town Office uses its containing footprint",
+      "status": "passed",
+      "milliseconds": 1
+    },
+    {
+      "name": "all six Echo anchors have clear reachable roads and preserved maintained frontages",
+      "status": "passed",
+      "milliseconds": 21
+    }
+  ],
+  "summary": {
+    "passed": 13,
+    "failed": 0
+  }
+}

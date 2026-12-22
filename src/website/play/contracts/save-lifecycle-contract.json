@@ -1,0 +1,64 @@
+{
+  "schema": "reborn-save-lifecycle-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "primaryStorage": {
+    "saveKey": "995.reborn.save.v1",
+    "storyKey": "995.reborn.story.v1",
+    "versionsUnchanged": true,
+    "singleWriterGuardRetained": true,
+    "corruptPrimaryDataNeverOverwrittenAutomatically": true
+  },
+  "resumeCheckpoint": {
+    "schema": "reborn-resume-checkpoint-v1",
+    "payloadSchema": "reborn-drive-resume-payload-v1",
+    "storageKey": "995.reborn.resume.v1",
+    "integrity": "SHA-256",
+    "maxBytes": 1048576,
+    "maxAgeMs": 604800000,
+    "allowedWorlds": [
+      "north-berwick"
+    ],
+    "allowedModes": [
+      "free"
+    ],
+    "allowedSourceStates": [
+      "play",
+      "pause",
+      "map",
+      "journey"
+    ],
+    "restoreState": "pause",
+    "automaticResume": false,
+    "requiresPlayerConfirmation": true,
+    "mainSaveMutationDuringPreview": false
+  },
+  "lifecycle": {
+    "checkpointOnSuccessfulPrimaryPersist": true,
+    "checkpointOnPageHide": true,
+    "clearOnGarage": true,
+    "clearWhenStartingAnotherDrive": true,
+    "runtimeMismatchFailsClosed": true,
+    "tamperFailsClosed": true,
+    "staleCheckpointFailsClosed": true,
+    "invalidCheckpointCanBeExportedBeforeDiscard": true
+  },
+  "privacy": {
+    "localOnly": true,
+    "networkUpload": false,
+    "telemetry": false,
+    "account": false,
+    "cloudSave": false
+  },
+  "acceptance": {
+    "coldRead": true,
+    "sameRuntimeRoundTrip": true,
+    "tamperRejection": true,
+    "runtimeMismatchRejection": true,
+    "staleRejection": true,
+    "sizeLimit": true,
+    "restorePausesBeforeMotion": true,
+    "primaryKeysPreserved": true
+  }
+}

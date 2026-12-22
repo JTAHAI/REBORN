@@ -1,0 +1,35 @@
+99½ REBORN — Playtest Feedback Template
+
+Build tested: 0.39.0-thermal-governor-p042 / Build 042
+Date/time:
+Device / OS:
+Browser and version:
+Controller / keyboard / touch:
+Graphics mode / quality setting:
+Was this browser play or standalone ZIP?
+
+What I tried:
+1.
+2.
+3.
+
+What felt good:
+-
+
+What broke or felt wrong:
+-
+
+Steps to reproduce a bug:
+1.
+2.
+3.
+
+What I expected:
+
+What actually happened:
+
+Did the game show Graphics Recovery, Launch Check warnings, or a save-protection banner?
+
+Can I share my exported session / launch-check JSON with the developer?
+
+Notes:

@@ -1,0 +1,716 @@
+{
+  "schema": "reborn-fixed-capture-manifest-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "approvedOn": "2026-11-25",
+  "purpose": "Expected pixels for fixed production-renderer views of the exact imported MkIV shell under the deterministic Pass 58 neutral studio atmosphere after semantic material, motion and identity-safe LOD integration.",
+  "browser": {
+    "engine": "Chromium",
+    "executable": "/usr/bin/chromium",
+    "launchFlags": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu"
+    ],
+    "viewport": {
+      "width": 960,
+      "height": 540,
+      "deviceScaleFactor": 1
+    },
+    "renderer": "Canvas 3D compatibility"
+  },
+  "comparisonPolicy": {
+    "requiredDimensions": [
+      960,
+      540
+    ],
+    "maxChangedPixelRatio": 0.0,
+    "maxChannelDelta": 0,
+    "candidateRepeatMustBeByteIdentical": true,
+    "note": "Environment-local deterministic gate. It is not WebGL or physical-device visual certification."
+  },
+  "modelContract": {
+    "ready": true,
+    "oracleOk": true,
+    "oracleSchema": "reborn-mkiv-component-oracle-v1",
+    "oracleComponents": 30,
+    "sourcePrimitives": 107,
+    "oraclePrimitives": 107,
+    "oracleVertices": 120933,
+    "oracleTriangles": 147954,
+    "materialBatches": 6,
+    "materialRoles": [
+      "paint",
+      "glass",
+      "headlamp",
+      "taillamp",
+      "metal",
+      "rubber"
+    ],
+    "hashVerified": null,
+    "ownerReferenceOk": true,
+    "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+    "productionContractOk": true,
+    "productionContractSchema": "reborn-buttercup-production-contract-v1",
+    "finishContractOk": true,
+    "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+    "qualityTier": "balanced",
+    "identitySafeLod": true,
+    "deterministicSuspension": true,
+    "ackermannSteering": true,
+    "contractError": null,
+    "oracleError": null,
+    "error": null
+  },
+  "captures": [
+    {
+      "id": "front-three-quarter",
+      "file": "front-three-quarter.png",
+      "sha256": "8e5c1f711fa540dbe957f38a0b8871f73bc77d6599cf8558d36b19335fcad9c1",
+      "bytes": 157713,
+      "dimensions": [
+        960,
+        540
+      ],
+      "metadata": {
+        "id": "front-three-quarter",
+        "label": "Front three-quarter",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 960,
+          "height": 540
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "balanced",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "objectCount": 147,
+        "camera": {
+          "eye": [
+            -3.35,
+            1.62,
+            -3.65
+          ],
+          "target": [
+            0,
+            0.68,
+            -0.08
+          ]
+        },
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": true,
+            "worldProvided": true
+          }
+        }
+      }
+    },
+    {
+      "id": "rear-three-quarter",
+      "file": "rear-three-quarter.png",
+      "sha256": "e9ac4320b252a62ceca62363a0c8cb3cda1181f4608c2c6233c5f9b799f1a061",
+      "bytes": 154450,
+      "dimensions": [
+        960,
+        540
+      ],
+      "metadata": {
+        "id": "rear-three-quarter",
+        "label": "Rear three-quarter",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 960,
+          "height": 540
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "balanced",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "objectCount": 147,
+        "camera": {
+          "eye": [
+            3.35,
+            1.62,
+            3.75
+          ],
+          "target": [
+            0,
+            0.68,
+            0.08
+          ]
+        },
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": true,
+            "worldProvided": true
+          }
+        }
+      }
+    },
+    {
+      "id": "driver-side",
+      "file": "driver-side.png",
+      "sha256": "5c558d78b12240ece352ba8c6aa9f8dd5a05fa9b1d30187f841dbfaa0a40e685",
+      "bytes": 187455,
+      "dimensions": [
+        960,
+        540
+      ],
+      "metadata": {
+        "id": "driver-side",
+        "label": "Driver side",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 960,
+          "height": 540
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "balanced",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "objectCount": 147,
+        "camera": {
+          "eye": [
+            -4.15,
+            1.42,
+            0.05
+          ],
+          "target": [
+            0,
+            0.68,
+            0.05
+          ]
+        },
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": true,
+            "worldProvided": true
+          }
+        }
+      }
+    },
+    {
+      "id": "roof-front",
+      "file": "roof-front.png",
+      "sha256": "a33489eba87147a1ca284ceab1064b11028eb80aff4cae7af2c68f0408fe470b",
+      "bytes": 194049,
+      "dimensions": [
+        960,
+        540
+      ],
+      "metadata": {
+        "id": "roof-front",
+        "label": "Roof and front",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 960,
+          "height": 540
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "balanced",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "objectCount": 147,
+        "camera": {
+          "eye": [
+            -2.75,
+            2.8,
+            -3.05
+          ],
+          "target": [
+            0,
+            0.58,
+            -0.12
+          ]
+        },
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": true,
+            "worldProvided": true
+          }
+        }
+      }
+    }
+  ],
+  "recordedPageErrors": []
+}

@@ -1,0 +1,5 @@
+99½ REBORN Pass 58 / Build 067
+Runtime: 0.64.0-world-atmosphere-p067
+Source baseline: exact Pass 57 full website SHA-256 74ee98f378bf1b88f43721e5dad31a99c0e9bf9ba79d90434648ee65fc8ee8ff
+
+Pass 58 adds world-atmosphere.js, two versioned atmosphere contracts, production renderer integration and sixteen image baselines. D07 is engineering-complete; owner/device acceptance remains pending.

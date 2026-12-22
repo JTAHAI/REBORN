@@ -1,0 +1,10 @@
+{
+  "schema": "reborn-save-ownership-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/save-ownership-contract.json",
+  "writersPerOrigin": 1,
+  "primaryKeysChanged": false,
+  "networkUpload": false
+}

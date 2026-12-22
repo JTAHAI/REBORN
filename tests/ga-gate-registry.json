@@ -1,0 +1,823 @@
+{
+  "schema": "reborn-ga-gate-registry-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "workOrder": "J01",
+  "policy": {
+    "failClosed": true,
+    "freshEvidenceRequired": true,
+    "unregisteredExecutableTestsAllowed": false,
+    "inheritedEvidenceMayCountAsFresh": false,
+    "requiredSuiteFailureIsFatal": true,
+    "blockedIsNotPassed": true
+  },
+  "discovery": {
+    "patterns": [
+      "tests/*.cjs",
+      "tests/*.py"
+    ],
+    "exclusions": [
+      {
+        "path": "tests/production-source.cjs",
+        "reason": "Shared production-source loader used by Node suites; it is not an executable test suite."
+      },
+      {
+        "path": "tests/browser_harness.py",
+        "reason": "Shared Playwright file-fulfillment helper used by browser suites; it is not an executable test suite."
+      }
+    ]
+  },
+  "expectedTotals": {
+    "passed": 1123,
+    "failed": 0,
+    "blocked": 1,
+    "suites": 43
+  },
+  "suites": [
+    {
+      "id": "cadence-controls",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/cadence-controls.test.cjs"
+      ],
+      "expectedPassed": 12,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/cadence-controls.txt",
+      "machineEvidence": [],
+      "clearPaths": []
+    },
+    {
+      "id": "source-contract",
+      "category": "contract",
+      "command": [
+        "node",
+        "tests/source-contract.test.cjs"
+      ],
+      "expectedPassed": 41,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/source-contract.txt",
+      "machineEvidence": [
+        "evidence/source-contract.json"
+      ],
+      "summaryEvidence": "evidence/source-contract.json",
+      "clearPaths": []
+    },
+    {
+      "id": "world-state-collision",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/world-state-collision.test.cjs"
+      ],
+      "expectedPassed": 16,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/world-state-collision.txt",
+      "machineEvidence": [
+        "evidence/world-state-collision.json"
+      ],
+      "summaryEvidence": "evidence/world-state-collision.json",
+      "clearPaths": []
+    },
+    {
+      "id": "governor-render-accounting",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/governor-render-accounting.test.cjs"
+      ],
+      "expectedPassed": 20,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/governor-render-accounting.txt",
+      "machineEvidence": [],
+      "clearPaths": []
+    },
+    {
+      "id": "vertical-slice-contract",
+      "category": "contract",
+      "command": [
+        "node",
+        "tests/vertical-slice-contract.test.cjs"
+      ],
+      "expectedPassed": 25,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/vertical-slice-contract.txt",
+      "machineEvidence": [
+        "evidence/vertical-slice-contract.json"
+      ],
+      "summaryEvidence": "evidence/vertical-slice-contract.json",
+      "clearPaths": []
+    },
+    {
+      "id": "buttercup-finish",
+      "category": "contract",
+      "command": [
+        "node",
+        "tests/buttercup-finish.test.cjs"
+      ],
+      "expectedPassed": 30,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/buttercup-finish.txt",
+      "machineEvidence": [
+        "evidence/buttercup-finish.json"
+      ],
+      "summaryEvidence": "evidence/buttercup-finish.json",
+      "clearPaths": []
+    },
+    {
+      "id": "acceptance-drive",
+      "category": "contract",
+      "command": [
+        "node",
+        "tests/acceptance-drive.test.cjs"
+      ],
+      "expectedPassed": 37,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/acceptance-drive.txt",
+      "machineEvidence": [
+        "evidence/acceptance-drive.json"
+      ],
+      "summaryEvidence": "evidence/acceptance-drive.json",
+      "clearPaths": []
+    },
+    {
+      "id": "photo-mode",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/photo-mode.test.cjs"
+      ],
+      "expectedPassed": 24,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/photo-mode.txt",
+      "machineEvidence": [
+        "evidence/photo-mode.json"
+      ],
+      "summaryEvidence": "evidence/photo-mode.json",
+      "clearPaths": []
+    },
+    {
+      "id": "player-flow",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/player-flow.test.cjs"
+      ],
+      "expectedPassed": 21,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/player-flow.txt",
+      "machineEvidence": [
+        "evidence/player-flow.json"
+      ],
+      "summaryEvidence": "evidence/player-flow.json",
+      "clearPaths": []
+    },
+    {
+      "id": "save-lifecycle",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/save-lifecycle.test.cjs"
+      ],
+      "expectedPassed": 20,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/save-lifecycle.txt",
+      "machineEvidence": [
+        "evidence/save-lifecycle.json"
+      ],
+      "summaryEvidence": "evidence/save-lifecycle.json",
+      "clearPaths": []
+    },
+    {
+      "id": "content-controls",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/content-controls.test.cjs"
+      ],
+      "expectedPassed": 42,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/content-controls.txt",
+      "machineEvidence": [
+        "evidence/content-controls.json"
+      ],
+      "summaryEvidence": "evidence/content-controls.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass49-systems",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/pass49-systems.test.cjs"
+      ],
+      "expectedPassed": 58,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/pass49-systems.txt",
+      "machineEvidence": [
+        "evidence/pass49-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass49-systems.json",
+      "envEvidence": "evidence/pass49-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass50-systems",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/pass50-systems.test.cjs"
+      ],
+      "expectedPassed": 78,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/pass50-systems.txt",
+      "machineEvidence": [
+        "evidence/pass50-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass50-systems.json",
+      "envEvidence": "evidence/pass50-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass51-systems",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/pass51-systems.test.cjs"
+      ],
+      "expectedPassed": 63,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/pass51-systems.txt",
+      "machineEvidence": [
+        "evidence/pass51-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass51-systems.json",
+      "envEvidence": "evidence/pass51-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass52-systems",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/pass52-systems.test.cjs"
+      ],
+      "expectedPassed": 37,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/pass52-systems.txt",
+      "machineEvidence": [
+        "evidence/pass52-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass52-systems.json",
+      "envEvidence": "evidence/pass52-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass53-systems",
+      "category": "unit",
+      "command": [
+        "node",
+        "tests/pass53-systems.test.cjs"
+      ],
+      "expectedPassed": 30,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 180,
+      "transcript": "evidence/pass53-systems.txt",
+      "machineEvidence": [
+        "evidence/pass53-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass53-systems.json",
+      "envEvidence": "evidence/pass53-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass54-systems",
+      "category": "qualification",
+      "command": [
+        "node",
+        "tests/pass54-systems.test.cjs"
+      ],
+      "expectedPassed": 36,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 240,
+      "transcript": "evidence/pass54-systems.txt",
+      "machineEvidence": [
+        "evidence/pass54-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass54-systems.json",
+      "envEvidence": "evidence/pass54-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "component-oracle",
+      "category": "asset-oracle",
+      "command": [
+        "{python}",
+        "tests/component-oracle.py"
+      ],
+      "expectedPassed": 10,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 300,
+      "transcript": "evidence/component-oracle.txt",
+      "machineEvidence": [
+        "evidence/component-oracle.json"
+      ],
+      "summaryEvidence": "evidence/component-oracle.json",
+      "clearPaths": []
+    },
+    {
+      "id": "visual-regression",
+      "category": "image-regression",
+      "command": [
+        "{python}",
+        "tests/visual-regression.py"
+      ],
+      "expectedPassed": 5,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/visual-regression.txt",
+      "machineEvidence": [
+        "evidence/visual-regression.json"
+      ],
+      "summaryEvidence": "evidence/visual-regression.json",
+      "clearPaths": [
+        "evidence/visual-regression"
+      ]
+    },
+    {
+      "id": "route-visual-regression",
+      "category": "image-regression",
+      "command": [
+        "{python}",
+        "tests/route-visual-regression.py"
+      ],
+      "expectedPassed": 12,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/route-visual-regression.txt",
+      "machineEvidence": [
+        "evidence/route-visual-regression.json"
+      ],
+      "summaryEvidence": "evidence/route-visual-regression.json",
+      "clearPaths": [
+        "evidence/route-visual-regression"
+      ]
+    },
+    {
+      "id": "browser-execution",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/browser-helper-smoke.py"
+      ],
+      "expectedPassed": 10,
+      "expectedFailed": 0,
+      "expectedBlocked": 1,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/browser-execution.txt",
+      "machineEvidence": [
+        "evidence/browser-helper-smoke.json"
+      ],
+      "summaryEvidence": "evidence/browser-helper-smoke.json",
+      "clearPaths": []
+    },
+    {
+      "id": "acceptance-drive-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/acceptance-drive-browser.py"
+      ],
+      "expectedPassed": 11,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/acceptance-drive-browser.txt",
+      "machineEvidence": [
+        "evidence/acceptance-drive-browser.json"
+      ],
+      "summaryEvidence": "evidence/acceptance-drive-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "photo-mode-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/photo-mode-browser.py"
+      ],
+      "expectedPassed": 16,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/photo-mode-browser.txt",
+      "machineEvidence": [
+        "evidence/photo-mode-browser.json"
+      ],
+      "summaryEvidence": "evidence/photo-mode-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "player-flow-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/player-flow-browser.py"
+      ],
+      "expectedPassed": 18,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/player-flow-browser.txt",
+      "machineEvidence": [
+        "evidence/player-flow-browser.json"
+      ],
+      "summaryEvidence": "evidence/player-flow-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "content-controls-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/content-controls-browser.py"
+      ],
+      "expectedPassed": 13,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/content-controls-browser.txt",
+      "machineEvidence": [
+        "evidence/content-controls-browser.json"
+      ],
+      "summaryEvidence": "evidence/content-controls-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass49-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/pass49-browser.py"
+      ],
+      "expectedPassed": 17,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass49-browser.txt",
+      "machineEvidence": [
+        "evidence/pass49-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass49-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass50-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/pass50-browser.py"
+      ],
+      "expectedPassed": 19,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass50-browser.txt",
+      "machineEvidence": [
+        "evidence/pass50-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass50-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass51-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/pass51-browser.py"
+      ],
+      "expectedPassed": 24,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass51-browser.txt",
+      "machineEvidence": [
+        "evidence/pass51-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass51-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass52-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/pass52-browser.py"
+      ],
+      "expectedPassed": 13,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass52-browser.txt",
+      "machineEvidence": [
+        "evidence/pass52-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass52-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass53-browser",
+      "category": "browser",
+      "command": [
+        "{python}",
+        "tests/pass53-browser.py"
+      ],
+      "expectedPassed": 16,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass53-browser.txt",
+      "machineEvidence": [
+        "evidence/pass53-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass53-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass54-browser",
+      "category": "qualification-browser",
+      "command": [
+        "{python}",
+        "tests/pass54-browser.py"
+      ],
+      "expectedPassed": 18,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 600,
+      "transcript": "evidence/pass54-browser.txt",
+      "machineEvidence": [
+        "evidence/pass54-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass54-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "graphics-recovery",
+      "category": "destructive-browser",
+      "command": [
+        "{python}",
+        "tests/graphics-recovery.py"
+      ],
+      "expectedPassed": 13,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 900,
+      "transcript": "evidence/graphics-recovery.txt",
+      "machineEvidence": [
+        "evidence/graphics-recovery.json"
+      ],
+      "summaryEvidence": "evidence/graphics-recovery.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass55-systems",
+      "category": "presentation",
+      "command": [
+        "node",
+        "tests/pass55-systems.test.cjs"
+      ],
+      "expectedPassed": 32,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 300,
+      "transcript": "evidence/pass55-systems.txt",
+      "machineEvidence": [
+        "evidence/pass55-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass55-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass55-browser",
+      "category": "presentation-browser",
+      "command": [
+        "{python}",
+        "tests/pass55-browser.py"
+      ],
+      "expectedPassed": 18,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 900,
+      "transcript": "evidence/pass55-browser.txt",
+      "machineEvidence": [
+        "evidence/pass55-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass55-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass56-systems",
+      "category": "world-presentation",
+      "command": [
+        "{node}",
+        "tests/pass56-systems.test.cjs"
+      ],
+      "expectedPassed": 45,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 300,
+      "transcript": "evidence/pass56-systems.txt",
+      "machineEvidence": [
+        "evidence/pass56-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass56-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "world-visual-regression",
+      "category": "visual-regression",
+      "command": [
+        "{python}",
+        "tests/world-visual-regression.py"
+      ],
+      "expectedPassed": 16,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 1800,
+      "transcript": "evidence/world-visual-regression.txt",
+      "machineEvidence": [
+        "evidence/world-visual-regression.json"
+      ],
+      "summaryEvidence": "evidence/world-visual-regression.json",
+      "clearPaths": [
+        "evidence/world-visual-regression"
+      ]
+    },
+    {
+      "id": "pass56-browser",
+      "category": "world-presentation-browser",
+      "command": [
+        "{python}",
+        "tests/pass56-browser.py"
+      ],
+      "expectedPassed": 24,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 1200,
+      "transcript": "evidence/pass56-browser.txt",
+      "machineEvidence": [
+        "evidence/pass56-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass56-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass57-systems",
+      "category": "world-presentation",
+      "command": [
+        "{node}",
+        "tests/pass57-systems.test.cjs"
+      ],
+      "expectedPassed": 50,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 300,
+      "transcript": "evidence/pass57-systems.txt",
+      "machineEvidence": [
+        "evidence/pass57-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass57-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "blackwater-visual-regression",
+      "category": "visual-regression",
+      "command": [
+        "{python}",
+        "tests/blackwater-visual-regression.py"
+      ],
+      "expectedPassed": 16,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 1800,
+      "transcript": "evidence/blackwater-visual-regression.txt",
+      "machineEvidence": [
+        "evidence/blackwater-visual-regression.json"
+      ],
+      "summaryEvidence": "evidence/blackwater-visual-regression.json",
+      "clearPaths": [
+        "evidence/blackwater-visual-regression"
+      ]
+    },
+    {
+      "id": "pass57-browser",
+      "category": "world-presentation-browser",
+      "command": [
+        "{python}",
+        "tests/pass57-browser.py"
+      ],
+      "expectedPassed": 23,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 1200,
+      "transcript": "evidence/pass57-browser.txt",
+      "machineEvidence": [
+        "evidence/pass57-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass57-browser.json",
+      "clearPaths": []
+    },
+    {
+      "id": "pass58-systems",
+      "category": "atmosphere",
+      "command": [
+        "{node}",
+        "tests/pass58-systems.test.cjs"
+      ],
+      "expectedPassed": 48,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 300,
+      "transcript": "evidence/pass58-systems.txt",
+      "machineEvidence": [
+        "evidence/pass58-systems.json"
+      ],
+      "summaryEvidence": "evidence/pass58-systems.json",
+      "clearPaths": []
+    },
+    {
+      "id": "atmosphere-visual-regression",
+      "category": "visual-regression",
+      "command": [
+        "{python}",
+        "tests/atmosphere-visual-regression.py"
+      ],
+      "expectedPassed": 18,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 2400,
+      "transcript": "evidence/atmosphere-visual-regression.txt",
+      "machineEvidence": [
+        "evidence/atmosphere-visual-regression.json"
+      ],
+      "summaryEvidence": "evidence/atmosphere-visual-regression.json",
+      "clearPaths": [
+        "evidence/atmosphere-visual-regression"
+      ]
+    },
+    {
+      "id": "pass58-browser",
+      "category": "atmosphere-browser",
+      "command": [
+        "{python}",
+        "tests/pass58-browser.py"
+      ],
+      "expectedPassed": 28,
+      "expectedFailed": 0,
+      "expectedBlocked": 0,
+      "timeoutSeconds": 1800,
+      "transcript": "evidence/pass58-browser.txt",
+      "machineEvidence": [
+        "evidence/pass58-browser.json"
+      ],
+      "summaryEvidence": "evidence/pass58-browser.json",
+      "clearPaths": []
+    }
+  ]
+}

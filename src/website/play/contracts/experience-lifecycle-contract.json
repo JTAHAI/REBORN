@@ -1,0 +1,60 @@
+{
+  "schema": "reborn-experience-lifecycle-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "storage": {
+    "primaryKey": "995.reborn.save.v1",
+    "memoryPath": "memories",
+    "workshopPath": "workshopMemories",
+    "newTopLevelKey": false,
+    "network": false
+  },
+  "workshop": {
+    "id": "red-aem-driveway",
+    "stages": 3,
+    "completionRequiresFinalChoiceOrExplicitSkip": true,
+    "mechanicalStateMutation": false,
+    "canReenter": true,
+    "canCloseWithoutPenalty": true
+  },
+  "memory": {
+    "world": "north-berwick",
+    "mode": "free",
+    "maxRecordings": 5,
+    "maxSamples": 720,
+    "minimumDurationSeconds": 3,
+    "minimumDistanceMeters": 3,
+    "draftPersistsInsidePrimarySave": true,
+    "draftCanResumeAfterReload": true,
+    "interruptionNeverAwardsCompletion": true,
+    "ghostAndReplayMutuallyExclusive": true,
+    "replayStartsPaused": true,
+    "replayRequiresTransitionCapsule": true,
+    "replayExitRequiresExactWorldRestore": true,
+    "deleteClearsMatchingPlayback": true,
+    "duplicatePlaybackTokensRejected": true
+  },
+  "phases": [
+    "idle",
+    "workshop",
+    "recording",
+    "recording-paused",
+    "ghost",
+    "ghost-paused",
+    "replay",
+    "replay-paused",
+    "interrupted"
+  ],
+  "historyLimit": 48,
+  "acceptance": {
+    "workshopReentryPreservesCompletion": true,
+    "interruptedDraftRecognized": true,
+    "ghostPauseResumeStopTracked": true,
+    "replayWorldRoundTripVerified": true,
+    "deletingActiveRecordingStopsPlayback": true,
+    "existingSaveSanitizedWithoutReset": true,
+    "freshAndUpgradedLifecycleSupported": true,
+    "externalPlaytestApproval": "pending"
+  }
+}

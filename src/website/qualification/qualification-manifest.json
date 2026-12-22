@@ -1,0 +1,27 @@
+{
+  "schema": "reborn-qualification-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "route": "/qualification/",
+  "contract": "/play/contracts/qualification-contract.json",
+  "aggregateGate": {
+    "registry": "tests/ga-gate-registry.json",
+    "runner": "tools/run_ga_gate.py",
+    "expectedSuites": 32,
+    "expectedPassed": 805,
+    "expectedFailed": 0,
+    "expectedBlocked": 1
+  },
+  "claims": {
+    "J01EngineeringComplete": true,
+    "J02OwnerApproved": false,
+    "J03PhysicalEvidenceComplete": false,
+    "ownerApproval": false,
+    "physicalDeviceCertification": false,
+    "rc": false,
+    "ga": false
+  },
+  "localOnly": true,
+  "networkUpload": false
+}

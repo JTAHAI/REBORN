@@ -1,0 +1,2547 @@
+{
+  "schema": "reborn-route-capture-manifest-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "approvedOn": "2026-11-23",
+  "purpose": "Expected pixels for the five frozen Buttercup Drive production-world views at rich-desktop and lower-mobile tiers. This is an engineering comparison baseline, not owner approval or physical-device evidence.",
+  "routeContract": {
+    "schema": "reborn-route-capture-contract-v1",
+    "routeContractId": "buttercup-drive-north-berwick-v1",
+    "sha256": "c3fda3d3d6134bccc9f469286d3d50cff59a3fe9d091195c0db7b5ed771cd927",
+    "world": {
+      "mapName": "NORTH BERWICK, ME",
+      "seed": 995,
+      "version": "REBORN_WORLD_V2"
+    },
+    "sceneCount": 5,
+    "tiers": [
+      "richDesktop",
+      "lowerMobile"
+    ]
+  },
+  "browser": {
+    "engine": "Chromium",
+    "executable": "/usr/bin/chromium",
+    "launchFlags": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu"
+    ],
+    "deviceScaleFactor": 1,
+    "renderer": "Canvas 3D compatibility"
+  },
+  "comparisonPolicy": {
+    "requiredCaptures": 10,
+    "maxChangedPixelRatio": 0.0,
+    "maxChannelDelta": 0,
+    "candidateRepeatMustBeByteIdentical": true,
+    "protectedFactoryComponents": 30,
+    "protectedMaterialBatches": 6,
+    "note": "Environment-local deterministic gate. It does not certify WebGL performance, a physical desktop/mobile device, driving feel or owner visual approval."
+  },
+  "modelContract": {
+    "ready": true,
+    "oracleOk": true,
+    "oracleSchema": "reborn-mkiv-component-oracle-v1",
+    "oracleComponents": 30,
+    "sourcePrimitives": 107,
+    "oraclePrimitives": 107,
+    "oracleVertices": 120933,
+    "oracleTriangles": 147954,
+    "materialBatches": 6,
+    "materialRoles": [
+      "paint",
+      "glass",
+      "headlamp",
+      "taillamp",
+      "metal",
+      "rubber"
+    ],
+    "hashVerified": null,
+    "ownerReferenceOk": true,
+    "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+    "productionContractOk": true,
+    "productionContractSchema": "reborn-buttercup-production-contract-v1",
+    "finishContractOk": true,
+    "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+    "qualityTier": "balanced",
+    "identitySafeLod": true,
+    "deterministicSuspension": true,
+    "ackermannSteering": true,
+    "contractError": null,
+    "oracleError": null,
+    "error": null
+  },
+  "captures": [
+    {
+      "id": "slice-commercial-hannaford",
+      "tier": "lowerMobile",
+      "label": "Hannaford / commercial",
+      "section": "commercial",
+      "weather": "rain",
+      "file": "slice-commercial-hannaford--lowerMobile.png",
+      "sha256": "d998ca48ce714cc7100e2d87735605a698feff9b2e88ed9ff82920b770190dcf",
+      "bytes": 85438,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-commercial-hannaford",
+        "tier": "lowerMobile",
+        "label": "Hannaford / commercial",
+        "section": "commercial",
+        "road": "Somersworth Road",
+        "weather": "rain",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3128.9238851305586,
+            5.2,
+            4825.776981752234
+          ],
+          "target": [
+            3136.409569,
+            0.88,
+            4839.523419
+          ],
+          "rig": "route-cinematic-wide"
+        },
+        "car": {
+          "x": 3136.409569,
+          "z": 4839.523419,
+          "yaw": 3.106587491
+        },
+        "landmark": {
+          "x": 3139.54778,
+          "y": 4,
+          "z": 4929.136757
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "lowerMobile",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 2,
+          "raisedBadge": false,
+          "intakeHardware": false,
+          "lugBolts": false,
+          "handleBackplates": true,
+          "secondaryDressing": false,
+          "reflectionCadence": 4,
+          "particleDivider": 3,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 108.42,
+          "fogFar": 767.28,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.48091,
+            0.57263,
+            0.631769
+          ],
+          "ambientGround": [
+            0.340572,
+            0.405081,
+            0.401977
+          ],
+          "skyTop": [
+            0.36368,
+            0.47464,
+            0.56096
+          ],
+          "skyHorizon": [
+            0.52164,
+            0.601804,
+            0.645356
+          ],
+          "fogColor": [
+            0.493152,
+            0.567216,
+            0.597216
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.4988,
+          "precipitationOpacity": 0.4608,
+          "exposure": 0.9708,
+          "saturation": 0.8016,
+          "contrast": 0.9816,
+          "bloomScale": 0.167517,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 243,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "lowerMobile",
+            "props": 243,
+            "routeCritical": 136,
+            "secondary": 20,
+            "clusters": {
+              "mill": 108,
+              "market": 25,
+              "commercial": 16,
+              "rural": 24,
+              "downtown": 50,
+              "corridor": 20
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-neighborhood-market",
+      "tier": "lowerMobile",
+      "label": "Allard's Market / neighborhood",
+      "section": "neighborhood",
+      "weather": "clear",
+      "file": "slice-neighborhood-market--lowerMobile.png",
+      "sha256": "cde6f10ae66d94405d71da87efdbd1f18d9707ed875cb9d1ee693d99eb931e91",
+      "bytes": 102582,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-neighborhood-market",
+        "tier": "lowerMobile",
+        "label": "Allard's Market / neighborhood",
+        "section": "neighborhood",
+        "road": "Sunset Avenue",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3360.94214368299,
+            4,
+            4581.699459322009
+          ],
+          "target": [
+            3362.847888,
+            0.88,
+            4593.351847
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3362.847888,
+          "z": 4593.351847,
+          "yaw": -2.82869631
+        },
+        "landmark": {
+          "x": 3352.924552,
+          "y": 3.2,
+          "z": 4624.024487
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "lowerMobile",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 2,
+          "raisedBadge": false,
+          "intakeHardware": false,
+          "lugBolts": false,
+          "handleBackplates": true,
+          "secondaryDressing": false,
+          "reflectionCadence": 4,
+          "particleDivider": 3,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 243,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "lowerMobile",
+            "props": 243,
+            "routeCritical": 136,
+            "secondary": 20,
+            "clusters": {
+              "mill": 108,
+              "market": 25,
+              "commercial": 16,
+              "rural": 24,
+              "downtown": 50,
+              "corridor": 20
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-return-downtown",
+      "tier": "lowerMobile",
+      "label": "Downtown return",
+      "section": "return",
+      "weather": "night",
+      "file": "slice-return-downtown--lowerMobile.png",
+      "sha256": "cdce2734540c2844f6658294f34df3866aca9cdc9c9b87e2b3e25369880c7af3",
+      "bytes": 117397,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-return-downtown",
+        "tier": "lowerMobile",
+        "label": "Downtown return",
+        "section": "return",
+        "road": "Market Street",
+        "weather": "night",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            4052.417246,
+            5,
+            4387.205994
+          ],
+          "target": [
+            4052.417246,
+            0.9,
+            4373.205994
+          ],
+          "rig": "route-cinematic-intersection"
+        },
+        "car": {
+          "x": 4052.417246,
+          "z": 4373.205994,
+          "yaw": 1.888160863
+        },
+        "landmark": {
+          "x": 4070.93477,
+          "y": 3,
+          "z": 4380.919865
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "lowerMobile",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 2,
+          "raisedBadge": false,
+          "intakeHardware": false,
+          "lugBolts": false,
+          "handleBackplates": true,
+          "secondaryDressing": false,
+          "reflectionCadence": 4,
+          "particleDivider": 3,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1320,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.4228,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.92551,
+            0.157991,
+            -0.344194
+          ],
+          "sunColor": [
+            0.96598,
+            0.756953,
+            0.614018
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.298728,
+            0.284196,
+            0.290678
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.4212,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "night",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 243,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "lowerMobile",
+            "props": 243,
+            "routeCritical": 136,
+            "secondary": 20,
+            "clusters": {
+              "mill": 108,
+              "market": 25,
+              "commercial": 16,
+              "rural": 24,
+              "downtown": 50,
+              "corridor": 20
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-rural-riverside",
+      "tier": "lowerMobile",
+      "label": "Riverside Farm Stand / rural",
+      "section": "rural",
+      "weather": "clear",
+      "file": "slice-rural-riverside--lowerMobile.png",
+      "sha256": "9a3fd72d7f378de9d597cdfbeb0172c8578c54405ebcc732ee48e8762ffed8dd",
+      "bytes": 133194,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-rural-riverside",
+        "tier": "lowerMobile",
+        "label": "Riverside Farm Stand / rural",
+        "section": "rural",
+        "road": "Elm Street",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3014.4958856288135,
+            4,
+            6532.668424139844
+          ],
+          "target": [
+            3026.180194,
+            0.88,
+            6530.969325
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3026.180194,
+          "z": 6530.969325,
+          "yaw": 1.901402099
+        },
+        "landmark": {
+          "x": 3073.179212,
+          "y": 2.8,
+          "z": 6547.099475
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "lowerMobile",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 2,
+          "raisedBadge": false,
+          "intakeHardware": false,
+          "lugBolts": false,
+          "handleBackplates": true,
+          "secondaryDressing": false,
+          "reflectionCadence": 4,
+          "particleDivider": 3,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 243,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "lowerMobile",
+            "props": 243,
+            "routeCritical": 136,
+            "secondary": 20,
+            "clusters": {
+              "mill": 108,
+              "market": 25,
+              "commercial": 16,
+              "rural": 24,
+              "downtown": 50,
+              "corridor": 20
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-town-mill",
+      "tier": "lowerMobile",
+      "label": "Olde Woolen Mill / town",
+      "section": "town",
+      "weather": "clear",
+      "file": "slice-town-mill--lowerMobile.png",
+      "sha256": "ec0e99156c3b956c5dfc21fe3a478ac1c33cd2be5df0db5edc4eaa542cf94c41",
+      "bytes": 104493,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-town-mill",
+        "tier": "lowerMobile",
+        "label": "Olde Woolen Mill / town",
+        "section": "town",
+        "road": "Canal Street",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3788.4252559908236,
+            4,
+            4207.822257866286
+          ],
+          "target": [
+            3778.669094,
+            0.88,
+            4214.472619
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3778.669094,
+          "z": 4214.472619,
+          "yaw": -1.694094776
+        },
+        "landmark": {
+          "x": 3744.373422,
+          "y": 5.8,
+          "z": 4218.722782
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "lowerMobile",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 2,
+          "raisedBadge": false,
+          "intakeHardware": false,
+          "lugBolts": false,
+          "handleBackplates": true,
+          "secondaryDressing": false,
+          "reflectionCadence": 4,
+          "particleDivider": 3,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 243,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "lowerMobile",
+            "props": 243,
+            "routeCritical": 136,
+            "secondary": 20,
+            "clusters": {
+              "mill": 108,
+              "market": 25,
+              "commercial": 16,
+              "rural": 24,
+              "downtown": 50,
+              "corridor": 20
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-commercial-hannaford",
+      "tier": "richDesktop",
+      "label": "Hannaford / commercial",
+      "section": "commercial",
+      "weather": "rain",
+      "file": "slice-commercial-hannaford--richDesktop.png",
+      "sha256": "489b0889eca532f4254ffdf074161ed8e28d88c9da59fe880e3f43fe99c974ab",
+      "bytes": 199209,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-commercial-hannaford",
+        "tier": "richDesktop",
+        "label": "Hannaford / commercial",
+        "section": "commercial",
+        "road": "Somersworth Road",
+        "weather": "rain",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3128.9238851305586,
+            5.2,
+            4825.776981752234
+          ],
+          "target": [
+            3136.409569,
+            0.88,
+            4839.523419
+          ],
+          "rig": "route-cinematic-wide"
+        },
+        "car": {
+          "x": 3136.409569,
+          "z": 4839.523419,
+          "yaw": 3.106587491
+        },
+        "landmark": {
+          "x": 3139.54778,
+          "y": 4,
+          "z": 4929.136757
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "richDesktop",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 1,
+          "raisedBadge": true,
+          "intakeHardware": true,
+          "lugBolts": true,
+          "handleBackplates": true,
+          "secondaryDressing": true,
+          "reflectionCadence": 1,
+          "particleDivider": 1,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 108.42,
+          "fogFar": 767.28,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.48091,
+            0.57263,
+            0.631769
+          ],
+          "ambientGround": [
+            0.340572,
+            0.405081,
+            0.401977
+          ],
+          "skyTop": [
+            0.36368,
+            0.47464,
+            0.56096
+          ],
+          "skyHorizon": [
+            0.52164,
+            0.601804,
+            0.645356
+          ],
+          "fogColor": [
+            0.493152,
+            0.567216,
+            0.597216
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.86,
+          "precipitationOpacity": 0.72,
+          "exposure": 0.9708,
+          "saturation": 0.8016,
+          "contrast": 0.9816,
+          "bloomScale": 0.310216,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 1025,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "richDesktop",
+            "props": 1025,
+            "routeCritical": 136,
+            "secondary": 802,
+            "clusters": {
+              "mill": 204,
+              "market": 64,
+              "commercial": 283,
+              "rural": 127,
+              "downtown": 111,
+              "corridor": 236
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-neighborhood-market",
+      "tier": "richDesktop",
+      "label": "Allard's Market / neighborhood",
+      "section": "neighborhood",
+      "weather": "clear",
+      "file": "slice-neighborhood-market--richDesktop.png",
+      "sha256": "4ab10c557ace33500c1cf58a265925961de29f086d180b2918fcc05e044da05b",
+      "bytes": 237192,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-neighborhood-market",
+        "tier": "richDesktop",
+        "label": "Allard's Market / neighborhood",
+        "section": "neighborhood",
+        "road": "Sunset Avenue",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3360.94214368299,
+            4,
+            4581.699459322009
+          ],
+          "target": [
+            3362.847888,
+            0.88,
+            4593.351847
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3362.847888,
+          "z": 4593.351847,
+          "yaw": -2.82869631
+        },
+        "landmark": {
+          "x": 3352.924552,
+          "y": 3.2,
+          "z": 4624.024487
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "richDesktop",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 1,
+          "raisedBadge": true,
+          "intakeHardware": true,
+          "lugBolts": true,
+          "handleBackplates": true,
+          "secondaryDressing": true,
+          "reflectionCadence": 1,
+          "particleDivider": 1,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 1025,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "richDesktop",
+            "props": 1025,
+            "routeCritical": 136,
+            "secondary": 802,
+            "clusters": {
+              "mill": 204,
+              "market": 64,
+              "commercial": 283,
+              "rural": 127,
+              "downtown": 111,
+              "corridor": 236
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-return-downtown",
+      "tier": "richDesktop",
+      "label": "Downtown return",
+      "section": "return",
+      "weather": "night",
+      "file": "slice-return-downtown--richDesktop.png",
+      "sha256": "b85410fbe0ec9f344a2492ef228bb99c0dd80fdf9070a74f419486d0957231a1",
+      "bytes": 220837,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-return-downtown",
+        "tier": "richDesktop",
+        "label": "Downtown return",
+        "section": "return",
+        "road": "Market Street",
+        "weather": "night",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            4052.417246,
+            5,
+            4387.205994
+          ],
+          "target": [
+            4052.417246,
+            0.9,
+            4373.205994
+          ],
+          "rig": "route-cinematic-intersection"
+        },
+        "car": {
+          "x": 4052.417246,
+          "z": 4373.205994,
+          "yaw": 1.888160863
+        },
+        "landmark": {
+          "x": 4070.93477,
+          "y": 3,
+          "z": 4380.919865
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "richDesktop",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 1,
+          "raisedBadge": true,
+          "intakeHardware": true,
+          "lugBolts": true,
+          "handleBackplates": true,
+          "secondaryDressing": true,
+          "reflectionCadence": 1,
+          "particleDivider": 1,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1320,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.4228,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.92551,
+            0.157991,
+            -0.344194
+          ],
+          "sunColor": [
+            0.96598,
+            0.756953,
+            0.614018
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.298728,
+            0.284196,
+            0.290678
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.78,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "night",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 1025,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "richDesktop",
+            "props": 1025,
+            "routeCritical": 136,
+            "secondary": 802,
+            "clusters": {
+              "mill": 204,
+              "market": 64,
+              "commercial": 283,
+              "rural": 127,
+              "downtown": 111,
+              "corridor": 236
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-rural-riverside",
+      "tier": "richDesktop",
+      "label": "Riverside Farm Stand / rural",
+      "section": "rural",
+      "weather": "clear",
+      "file": "slice-rural-riverside--richDesktop.png",
+      "sha256": "dfe285a76d93bc5ad15ae990d40a227597f122515e9f36ac516f4284c1728738",
+      "bytes": 297961,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-rural-riverside",
+        "tier": "richDesktop",
+        "label": "Riverside Farm Stand / rural",
+        "section": "rural",
+        "road": "Elm Street",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3014.4958856288135,
+            4,
+            6532.668424139844
+          ],
+          "target": [
+            3026.180194,
+            0.88,
+            6530.969325
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3026.180194,
+          "z": 6530.969325,
+          "yaw": 1.901402099
+        },
+        "landmark": {
+          "x": 3073.179212,
+          "y": 2.8,
+          "z": 6547.099475
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "richDesktop",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 1,
+          "raisedBadge": true,
+          "intakeHardware": true,
+          "lugBolts": true,
+          "handleBackplates": true,
+          "secondaryDressing": true,
+          "reflectionCadence": 1,
+          "particleDivider": 1,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 1025,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "richDesktop",
+            "props": 1025,
+            "routeCritical": 136,
+            "secondary": 802,
+            "clusters": {
+              "mill": 204,
+              "market": 64,
+              "commercial": 283,
+              "rural": 127,
+              "downtown": 111,
+              "corridor": 236
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "slice-town-mill",
+      "tier": "richDesktop",
+      "label": "Olde Woolen Mill / town",
+      "section": "town",
+      "weather": "clear",
+      "file": "slice-town-mill--richDesktop.png",
+      "sha256": "75bec24b252fb48f8c8035e976a658b33666e1106eb15fef70ba7ebf0be1f26a",
+      "bytes": 237590,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-route-capture-result-v1",
+        "id": "slice-town-mill",
+        "tier": "richDesktop",
+        "label": "Olde Woolen Mill / town",
+        "section": "town",
+        "road": "Canal Street",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3788.4252559908236,
+            4,
+            4207.822257866286
+          ],
+          "target": [
+            3778.669094,
+            0.88,
+            4214.472619
+          ],
+          "rig": "route-cinematic"
+        },
+        "car": {
+          "x": 3778.669094,
+          "z": 4214.472619,
+          "yaw": -1.694094776
+        },
+        "landmark": {
+          "x": 3744.373422,
+          "y": 5.8,
+          "z": 4218.722782
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "quality": {
+          "tier": "richDesktop",
+          "factoryComponents": 30,
+          "materialBatches": 6,
+          "spokeStride": 1,
+          "raisedBadge": true,
+          "intakeHardware": true,
+          "lugBolts": true,
+          "handleBackplates": true,
+          "secondaryDressing": true,
+          "reflectionCadence": 1,
+          "particleDivider": 1,
+          "schema": "reborn-buttercup-quality-plan-v1",
+          "distanceM": 0,
+          "protectedGeometry": {
+            "factoryComponents": 30,
+            "frontOnlyLowerBodyKit": true,
+            "sunroof": true,
+            "wheels": true,
+            "registrationPlate": true,
+            "mayDropFactoryPanels": false,
+            "mayDropFrontTreatment": false
+          }
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "routeCriticalVisible": 143,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "presentation": {
+          "schema": "reborn-north-berwick-presentation-v1",
+          "contractId": "north-berwick-route-coherence-v1",
+          "objects": 1025,
+          "routeCriticalVisible": 136,
+          "clusters": [
+            "commercial",
+            "corridor",
+            "downtown",
+            "market",
+            "mill",
+            "rural"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-presentation-v1",
+            "contractId": "north-berwick-route-coherence-v1",
+            "routeId": "buttercup-drive-north-berwick-v1",
+            "tier": "richDesktop",
+            "props": 1025,
+            "routeCritical": 136,
+            "secondary": 802,
+            "clusters": {
+              "mill": 204,
+              "market": 64,
+              "commercial": 283,
+              "rural": 127,
+              "downtown": 111,
+              "corridor": 236
+            }
+          },
+          "ownerVisualApproval": "pending",
+          "d04OwnerAcceptance": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    }
+  ],
+  "recordedPageErrors": {
+    "richDesktop": [],
+    "lowerMobile": []
+  },
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerVisualApproval": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "99½ REBORN Render Optimizer Kit",
+  "build": "Build 042 / Pass 33",
+  "version": "0.64.0-world-atmosphere-p067",
+  "cacheTag": "f58atmosphere67",
+  "scope": "desktop/mobile render budget, shadow cadence, bloom cadence, probe cadence and LOD diagnostics",
+  "localOnly": true,
+  "telemetry": false,
+  "certification": "not physical-device FPS certification",
+  "shortcuts": {
+    "openInGame": "Y",
+    "touchButton": "RENDER"
+  }
+}

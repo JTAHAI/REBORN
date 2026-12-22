@@ -1,0 +1,104 @@
+{
+  "schema": "reborn-photo-mode-test-evidence-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "passed": 24,
+  "failed": 0,
+  "results": [
+    {
+      "name": "photo contract validates exact Build 068 runtime",
+      "status": "passed"
+    },
+    {
+      "name": "photo contract stays local-only",
+      "status": "passed"
+    },
+    {
+      "name": "photo contract freezes simulation without permitting mutation",
+      "status": "passed"
+    },
+    {
+      "name": "photo contract allows drive replay and inspection only",
+      "status": "passed"
+    },
+    {
+      "name": "contract rejects inferred network upload",
+      "status": "passed"
+    },
+    {
+      "name": "contract rejects runtime drift",
+      "status": "passed"
+    },
+    {
+      "name": "slug removes unsafe punctuation and diacritics",
+      "status": "passed"
+    },
+    {
+      "name": "North Berwick caption uses current world activity and road",
+      "status": "passed"
+    },
+    {
+      "name": "Blackwater caption never lies about North Berwick",
+      "status": "passed"
+    },
+    {
+      "name": "caption includes current build and memorial line",
+      "status": "passed"
+    },
+    {
+      "name": "caption remains valid with no named road",
+      "status": "passed"
+    },
+    {
+      "name": "clean filename is deterministic and filesystem safe",
+      "status": "passed"
+    },
+    {
+      "name": "captioned filename identifies the output",
+      "status": "passed"
+    },
+    {
+      "name": "filename honors maximum length",
+      "status": "passed"
+    },
+    {
+      "name": "metadata normalization clamps shape and decimals",
+      "status": "passed"
+    },
+    {
+      "name": "report binds exact PNG hash bytes and dimensions",
+      "status": "passed"
+    },
+    {
+      "name": "report labels privacy and certification boundaries",
+      "status": "passed"
+    },
+    {
+      "name": "report rejects missing PNG hash",
+      "status": "passed"
+    },
+    {
+      "name": "report rejects empty PNG bytes",
+      "status": "passed"
+    },
+    {
+      "name": "offline SHA-256 matches the standard abc vector",
+      "status": "passed"
+    },
+    {
+      "name": "offline SHA-256 matches Node for binary bytes",
+      "status": "passed"
+    },
+    {
+      "name": "production renderer exposes explicit WebGL readback",
+      "status": "passed"
+    },
+    {
+      "name": "production simulation and audio pause while Photo Mode is open",
+      "status": "passed"
+    },
+    {
+      "name": "Photo Mode no longer hard-codes a North Berwick free-drive caption",
+      "status": "passed"
+    }
+  ]
+}

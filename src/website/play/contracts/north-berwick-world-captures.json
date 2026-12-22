@@ -1,0 +1,208 @@
+{
+  "schema": "reborn-world-capture-contract-v1",
+  "project": "99½ REBORN",
+  "worldContractId": "north-berwick-world-coherence-v1",
+  "purpose": "Frozen production-world views for the seven expanded North Berwick districts at rich-desktop and lower-mobile tiers. These are engineering baselines, not owner approval or physical-device evidence.",
+  "world": {
+    "mapName": "NORTH BERWICK, ME",
+    "seed": 995,
+    "version": "REBORN_WORLD_V2"
+  },
+  "tiers": {
+    "richDesktop": {
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mayDropButtercupPanels": false,
+      "mayDropWorldCriticalObjects": false,
+      "secondaryDressing": true
+    },
+    "lowerMobile": {
+      "dimensions": [
+        844,
+        390
+      ],
+      "mayDropButtercupPanels": false,
+      "mayDropWorldCriticalObjects": false,
+      "secondaryDressing": false
+    }
+  },
+  "scenes": [
+    {
+      "id": "world-town-office-police",
+      "cluster": "town-office-police",
+      "label": "Town Office / Police Department",
+      "weather": "clear",
+      "car": {
+        "x": 4000.0,
+        "z": 4205.0,
+        "yaw": -0.69
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          4028.0,
+          14.0,
+          4228.0
+        ],
+        "target": [
+          3973.342956,
+          4.2,
+          4176.316143
+        ]
+      }
+    },
+    {
+      "id": "world-cumberland-farms",
+      "cluster": "cumberland-farms",
+      "label": "Cumberland Farms",
+      "weather": "night",
+      "car": {
+        "x": 3992.0,
+        "z": 4338.0,
+        "yaw": 2.445
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          4022.0,
+          13.0,
+          4368.0
+        ],
+        "target": [
+          3953.963496,
+          3.3,
+          4300.303068
+        ]
+      }
+    },
+    {
+      "id": "world-fire-department",
+      "cluster": "fire-department",
+      "label": "William Hill Fire Station",
+      "weather": "rain",
+      "car": {
+        "x": 3900.0,
+        "z": 4248.0,
+        "yaw": 2.003868
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          3925.0,
+          13.0,
+          4225.0
+        ],
+        "target": [
+          3867.52624,
+          4.0,
+          4266.195554
+        ]
+      }
+    },
+    {
+      "id": "world-hurd-manor",
+      "cluster": "hurd-manor",
+      "label": "Hurd Manor / The Lady Mary Inn",
+      "weather": "dusk",
+      "car": {
+        "x": 3604.0,
+        "z": 4214.0,
+        "yaw": 1.21
+      },
+      "camera": {
+        "rig": "world-cinematic",
+        "eye": [
+          3628.0,
+          16.0,
+          4242.0
+        ],
+        "target": [
+          3554.487708,
+          5.0,
+          4187.661424
+        ]
+      }
+    },
+    {
+      "id": "world-mary-hurd-academy",
+      "cluster": "mary-hurd-academy",
+      "label": "Mary Hurd Academy",
+      "weather": "clear",
+      "car": {
+        "x": 3632.0,
+        "z": 3650.0,
+        "yaw": 2.08
+      },
+      "camera": {
+        "rig": "world-cinematic-wide",
+        "eye": [
+          3685.0,
+          25.0,
+          3698.0
+        ],
+        "target": [
+          3583.221602,
+          4.5,
+          3596.368677
+        ]
+      }
+    },
+    {
+      "id": "world-pratt-whitney",
+      "cluster": "pratt-whitney",
+      "label": "Pratt & Whitney campus",
+      "weather": "overcast",
+      "car": {
+        "x": 4450.0,
+        "z": 4000.0,
+        "yaw": 0.0
+      },
+      "camera": {
+        "rig": "world-cinematic-wide",
+        "eye": [
+          4655.0,
+          55.0,
+          4125.0
+        ],
+        "target": [
+          4451.210541,
+          7.0,
+          3770.430159
+        ]
+      }
+    },
+    {
+      "id": "world-noble-high-school",
+      "cluster": "noble-high-school",
+      "label": "Noble High School",
+      "weather": "clear",
+      "car": {
+        "x": 205.0,
+        "z": 4240.0,
+        "yaw": -1.76
+      },
+      "camera": {
+        "rig": "world-cinematic-wide",
+        "eye": [
+          690.0,
+          55.0,
+          4585.0
+        ],
+        "target": [
+          370.977073,
+          7.0,
+          4278.994204
+        ]
+      }
+    }
+  ],
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerVisualApproval": "pending",
+    "d05WorldExpansion": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

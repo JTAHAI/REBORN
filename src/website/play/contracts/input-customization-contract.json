@@ -1,0 +1,89 @@
+{
+  "schema": "reborn-input-customization-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "storage": {
+    "location": "995.reborn.save.v1/settings/inputCustomization",
+    "newTopLevelKey": false,
+    "account": false,
+    "network": false
+  },
+  "gamepad": {
+    "presets": [
+      "standard",
+      "precision",
+      "southpaw"
+    ],
+    "steeringDeadzone": {
+      "min": 0.05,
+      "max": 0.3,
+      "default": 0.12
+    },
+    "triggerDeadzone": {
+      "min": 0,
+      "max": 0.25,
+      "default": 0.04
+    },
+    "steeringCurves": [
+      "linear",
+      "soft",
+      "precision"
+    ],
+    "defaultButtons": {
+      "drift": 0,
+      "boost": 1,
+      "pulse": 2,
+      "transform": 3,
+      "camera": 8,
+      "pause": 9
+    },
+    "buttonRange": [
+      0,
+      15
+    ],
+    "connectionAloneQualifiesAcceptance": false
+  },
+  "touch": {
+    "handedness": [
+      "left-stick",
+      "right-stick"
+    ],
+    "scale": {
+      "min": 0.8,
+      "max": 1.25,
+      "default": 1
+    },
+    "opacity": {
+      "min": 0.45,
+      "max": 1,
+      "default": 0.92
+    },
+    "stickDeadzone": {
+      "min": 0.05,
+      "max": 0.35,
+      "default": 0.16
+    },
+    "showLabelsDefault": true,
+    "hapticsDefault": true,
+    "landscapeRequiredWhileDriving": true
+  },
+  "keyboard": {
+    "bindingsChanged": false,
+    "reason": "H03 customizes controller and touch while preserving the established keyboard map and shortcut policy."
+  },
+  "safety": {
+    "pauseAlwaysAvailable": true,
+    "resetToDefaultsAvailable": true,
+    "invalidMappingsSanitized": true,
+    "duplicateCriticalButtonsRejected": true,
+    "controlsRemainLocal": true
+  },
+  "acceptance": {
+    "productionRuntimeConsumesSettings": true,
+    "controllerActivityRequired": true,
+    "touchActivityRequired": true,
+    "physicalControllerEvidence": "pending",
+    "physicalTouchEvidence": "pending"
+  }
+}

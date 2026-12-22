@@ -1,0 +1,29 @@
+{
+  "name": "99½ REBORN Performance Lab",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 26,
+  "status": "local-only testing aid, not telemetry and not certification",
+  "features": [
+    "in-game Perf overlay",
+    "copy/download JSON report",
+    "desktop/mobile render diagnostics",
+    "WebGL context loss/recovery counters",
+    "no upload endpoint"
+  ],
+  "routes": [
+    "/performance-lab/",
+    "/performance-lab/performance-manifest.json",
+    "/performance-lab/performance-checklist.md"
+  ],
+  "privacy": {
+    "uploadsBySite": false,
+    "telemetryEndpoint": null,
+    "localStorageOnly": true
+  },
+  "limits": [
+    "Chromium software tests are not physical-device certification",
+    "FPS depends on hardware/browser/GPU driver",
+    "Manual reports can be shared by the player outside the game"
+  ]
+}

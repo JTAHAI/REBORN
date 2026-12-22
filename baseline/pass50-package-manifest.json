@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 50,
+  "build": 59,
+  "runtime": "0.56.0-ambience-content-offline-p059",
+  "inputFilename": "REBORN-PASS-50-AMBIENCE-CONTENT-OFFLINE-FULL-WEBSITE.zip",
+  "inputSha256": "0503b4354e57090437054f5a3951b3c0ac59ce5739321bd2ab30e36a5956d677",
+  "inputBytes": 21087990,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-50-AMBIENCE-CONTENT-OFFLINE-Standalone.zip",
+    "sha256": "7329ef15488507982c56c8bc6be1d7c29a6efbff053cdd113931e4a4ac6eb3a8",
+    "bytes": 9957063
+  },
+  "evidenceSha256": "c1b32405af4ecff1e3a8939824b1604b55f55c608d2b121fcb0058ea6499aa65",
+  "verificationSha256": "7b79534e4206d1d1e56705883941531f37c7ba8f439cd75105be62e47dba12d7",
+  "playIndexSha256": "00af6554a1877f130355d7634a9950eae39b21e74b035dc4d0a81af47b9b8341",
+  "sourceTreeSha256": "283f5431a75bc4620748b708c98605ab49268555fd07a4f9e484aafd9587f945",
+  "note": "Hashes identify the exact Pass 50 package that must be used as the Pass 51 source baseline. The editable canonical source is workspace/ inside the Pass 50 test-evidence ZIP."
+}

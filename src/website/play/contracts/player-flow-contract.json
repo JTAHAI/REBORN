@@ -1,0 +1,470 @@
+{
+  "schema": "reborn-player-flow-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "purpose": "Inventory every ordinary player entry point and top-level application state, provide a bounded first-drive setup, and keep diagnostics outside the default player path without removing them.",
+  "states": [
+    "menu",
+    "inspect",
+    "story",
+    "play",
+    "pause",
+    "map",
+    "town",
+    "journey",
+    "replay",
+    "result",
+    "passenger-exit",
+    "passenger-result",
+    "error"
+  ],
+  "overlays": [
+    "memorial",
+    "first-run",
+    "photo-mode",
+    "acceptance-drive",
+    "save-restore"
+  ],
+  "entryPoints": [
+    {
+      "id": "continue",
+      "label": "Continue",
+      "elementId": "drive",
+      "from": [
+        "menu"
+      ],
+      "to": "play",
+      "ordinary": true
+    },
+    {
+      "id": "buttercup-drive",
+      "label": "The Buttercup Drive",
+      "elementId": "vertical-drive",
+      "from": [
+        "menu"
+      ],
+      "to": "play",
+      "ordinary": true
+    },
+    {
+      "id": "story",
+      "label": "Story",
+      "elementId": "story-open",
+      "from": [
+        "menu"
+      ],
+      "to": "story",
+      "ordinary": true
+    },
+    {
+      "id": "inspect",
+      "label": "Inspect Buttercup",
+      "elementId": "inspect-car",
+      "from": [
+        "menu"
+      ],
+      "to": "inspect",
+      "ordinary": true
+    },
+    {
+      "id": "settings",
+      "label": "Controls & settings",
+      "elementId": "intro-help",
+      "from": [
+        "menu"
+      ],
+      "to": "pause",
+      "ordinary": true
+    },
+    {
+      "id": "jetta-hub",
+      "label": "Jetta & memories",
+      "elementId": "journey-open",
+      "from": [
+        "menu",
+        "play",
+        "pause",
+        "result"
+      ],
+      "to": "journey",
+      "ordinary": true
+    },
+    {
+      "id": "map",
+      "label": "Road map",
+      "elementId": "ux-map-button",
+      "from": [
+        "play"
+      ],
+      "to": "map",
+      "ordinary": true
+    },
+    {
+      "id": "roadside",
+      "label": "Roadside interaction",
+      "elementId": "town-interact",
+      "from": [
+        "play"
+      ],
+      "to": "town",
+      "ordinary": true
+    },
+    {
+      "id": "memory-replay",
+      "label": "Memory replay",
+      "elementId": "memory-replay-toggle",
+      "from": [
+        "journey"
+      ],
+      "to": "replay",
+      "ordinary": true
+    },
+    {
+      "id": "photo-mode",
+      "label": "Photo Mode",
+      "elementId": "photo-mode-button",
+      "from": [
+        "play",
+        "replay",
+        "inspect"
+      ],
+      "to": "photo-mode",
+      "ordinary": true
+    },
+    {
+      "id": "owner-acceptance",
+      "label": "Owner / device acceptance",
+      "elementId": "acceptance-open",
+      "from": [
+        "menu",
+        "pause",
+        "journey"
+      ],
+      "to": "acceptance-drive",
+      "ordinary": false
+    }
+  ],
+  "transitions": [
+    {
+      "from": "menu",
+      "to": "play",
+      "triggers": [
+        "drive",
+        "buttercup-drive",
+        "passenger-drive",
+        "echo-drive"
+      ]
+    },
+    {
+      "from": "menu",
+      "to": "story",
+      "triggers": [
+        "story-open"
+      ]
+    },
+    {
+      "from": "menu",
+      "to": "inspect",
+      "triggers": [
+        "inspect-car"
+      ]
+    },
+    {
+      "from": "menu",
+      "to": "pause",
+      "triggers": [
+        "settings-open",
+        "resume-checkpoint"
+      ]
+    },
+    {
+      "from": "menu",
+      "to": "journey",
+      "triggers": [
+        "journey-open"
+      ]
+    },
+    {
+      "from": "story",
+      "to": "play",
+      "triggers": [
+        "story-launch"
+      ]
+    },
+    {
+      "from": "story",
+      "to": "menu",
+      "triggers": [
+        "story-back",
+        "escape"
+      ]
+    },
+    {
+      "from": "inspect",
+      "to": "menu",
+      "triggers": [
+        "inspect-close",
+        "escape"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "pause",
+      "triggers": [
+        "pause",
+        "visibility-pause",
+        "resume-checkpoint"
+      ]
+    },
+    {
+      "from": "pause",
+      "to": "play",
+      "triggers": [
+        "resume"
+      ]
+    },
+    {
+      "from": "pause",
+      "to": "menu",
+      "triggers": [
+        "resume-menu",
+        "garage"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "map",
+      "triggers": [
+        "map-open"
+      ]
+    },
+    {
+      "from": "map",
+      "to": "play",
+      "triggers": [
+        "map-close",
+        "escape"
+      ]
+    },
+    {
+      "from": "journey",
+      "to": "map",
+      "triggers": [
+        "hub-map-open"
+      ]
+    },
+    {
+      "from": "map",
+      "to": "journey",
+      "triggers": [
+        "hub-map-close"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "town",
+      "triggers": [
+        "roadside-open"
+      ]
+    },
+    {
+      "from": "town",
+      "to": "play",
+      "triggers": [
+        "roadside-close",
+        "escape"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "journey",
+      "triggers": [
+        "journey-open"
+      ]
+    },
+    {
+      "from": "pause",
+      "to": "journey",
+      "triggers": [
+        "journey-open"
+      ]
+    },
+    {
+      "from": "result",
+      "to": "journey",
+      "triggers": [
+        "journey-open"
+      ]
+    },
+    {
+      "from": "journey",
+      "to": "menu",
+      "triggers": [
+        "journey-close"
+      ]
+    },
+    {
+      "from": "journey",
+      "to": "play",
+      "triggers": [
+        "journey-close"
+      ]
+    },
+    {
+      "from": "journey",
+      "to": "pause",
+      "triggers": [
+        "journey-close"
+      ]
+    },
+    {
+      "from": "journey",
+      "to": "replay",
+      "triggers": [
+        "memory-replay"
+      ]
+    },
+    {
+      "from": "replay",
+      "to": "journey",
+      "triggers": [
+        "memory-replay-exit"
+      ]
+    },
+    {
+      "from": "replay",
+      "to": "menu",
+      "triggers": [
+        "memory-replay-exit"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "passenger-exit",
+      "triggers": [
+        "garage-with-passenger"
+      ]
+    },
+    {
+      "from": "passenger-exit",
+      "to": "play",
+      "triggers": [
+        "cancel-passenger-exit"
+      ]
+    },
+    {
+      "from": "passenger-exit",
+      "to": "menu",
+      "triggers": [
+        "confirm-passenger-exit"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "passenger-result",
+      "triggers": [
+        "passenger-finish"
+      ]
+    },
+    {
+      "from": "passenger-result",
+      "to": "menu",
+      "triggers": [
+        "passenger-result-close"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "result",
+      "triggers": [
+        "activity-finish"
+      ]
+    },
+    {
+      "from": "result",
+      "to": "play",
+      "triggers": [
+        "retry",
+        "next-chapter"
+      ]
+    },
+    {
+      "from": "result",
+      "to": "menu",
+      "triggers": [
+        "result-garage"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "menu",
+      "triggers": [
+        "garage"
+      ]
+    },
+    {
+      "from": "pause",
+      "to": "journey",
+      "triggers": [
+        "journey-open"
+      ]
+    },
+    {
+      "from": "*",
+      "to": "error",
+      "triggers": [
+        "fatal-frame-error"
+      ]
+    }
+  ],
+  "firstRun": {
+    "version": 1,
+    "autoOpenOnlyWhen": [
+      "no-existing-save",
+      "storage-available",
+      "not-an-audit-harness"
+    ],
+    "controlChoices": [
+      "keyboard",
+      "controller",
+      "touch"
+    ],
+    "assistPresets": [
+      "classic",
+      "comfort",
+      "minimal"
+    ],
+    "startChoices": [
+      "buttercup-drive",
+      "free-drive",
+      "story",
+      "garage"
+    ],
+    "neverRequiresAccount": true,
+    "neverRequiresNetwork": true,
+    "canBeReopened": true
+  },
+  "ordinaryMenu": {
+    "primaryActions": [
+      "continue",
+      "buttercup-drive",
+      "story"
+    ],
+    "secondaryActions": [
+      "inspect",
+      "jetta-hub",
+      "settings"
+    ],
+    "diagnosticsHiddenByDefault": true,
+    "developerToolsHiddenByDefault": true,
+    "contentRemoved": false
+  },
+  "acceptance": {
+    "unknownTransitionsFail": true,
+    "allEntryPointElementsRequired": true,
+    "horizontalOverflowForbidden": true,
+    "freshPlayerCanReachDrivingWithoutDiagnostics": true,
+    "existingPlayersAreNotForcedThroughFirstRunAgain": true
+  }
+}

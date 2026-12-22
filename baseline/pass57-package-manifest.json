@@ -1,0 +1,25 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 57,
+  "build": 66,
+  "runtime": "0.63.0-blackwater-coherence-p066",
+  "inputFilename": "REBORN-PASS-57-BLACKWATER-COHERENCE-FULL-WEBSITE.zip",
+  "inputSha256": "74ee98f378bf1b88f43721e5dad31a99c0e9bf9ba79d90434648ee65fc8ee8ff",
+  "inputBytes": 29180900,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-57-BLACKWATER-COHERENCE-Standalone.zip",
+    "sha256": "64ec447fd76b789ecb51844b56ba8bbaf6039a2201e36283aababbe94e22fd48",
+    "bytes": 13989428
+  },
+  "externalStandalone": {
+    "filename": "REBORN-PASS-57-BLACKWATER-COHERENCE-Standalone.zip",
+    "sha256": "64ec447fd76b789ecb51844b56ba8bbaf6039a2201e36283aababbe94e22fd48",
+    "bytes": 13989428
+  },
+  "evidenceSha256": "da6875d3e56ef4a6f379784c33bdcc8fbb7a96610fe21e4b03db34e20b3e6d57",
+  "verificationSha256": "5f3a294fbc3b3a40d971b48bcf92f6cfa88a8767579e5e06bf5869c768b65918",
+  "readmeSha256": "aafec6e0364f53cb49c3aaf0c45e24d93d317f4d1e9652df62d76ed356c91348",
+  "playIndexSha256": "366ab3c836644530b1ffc0ce01c3a95b735edfa47d6cd5a72820c96b9a4357b9",
+  "sourceTreeSha256": "4d78d5d3127230ea4cb90e4d84fde2080f065d167b08ec90995afbe9f2df8c30",
+  "note": "Hashes identify the exact Pass 57 package used as the Pass 58 source baseline. The editable canonical source is workspace/ inside the Pass 57 test-evidence ZIP."
+}

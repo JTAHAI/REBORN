@@ -1,0 +1,48 @@
+{
+  "schema": "reborn-audio-lifecycle-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "states": [
+    "locked",
+    "starting",
+    "running",
+    "muted",
+    "suspended",
+    "interrupted",
+    "unavailable",
+    "failed"
+  ],
+  "audibleAppStates": [
+    "play",
+    "replay",
+    "inspect"
+  ],
+  "policy": {
+    "contextCreationRequiresUserGesture": true,
+    "oneContextPerPage": true,
+    "automaticNetworkAudio": false,
+    "hiddenAction": "suspend",
+    "pageHideAction": "suspend",
+    "bfcacheRestore": "resume-if-unlocked-enabled-visible",
+    "mutedContextMayRemainAllocated": true,
+    "disabledAudioNeverBlocksGameplay": true,
+    "failureIsNonFatal": true,
+    "maxConsecutiveRecoveryAttempts": 3,
+    "gainRampSeconds": 0.08,
+    "visibilityRampSeconds": 0.04,
+    "stateHistoryLimit": 32,
+    "resumeOnlyAfterPriorUnlock": true
+  },
+  "acceptance": {
+    "startIsIdempotent": true,
+    "duplicateNodeGraphsRejected": true,
+    "hiddenPageSuspends": true,
+    "visiblePageDoesNotAutoplayBeforeUnlock": true,
+    "muteUsesGainRamp": true,
+    "interruptionCanRecoverFromLaterGesture": true,
+    "pageLifecycleDoesNotCreateSecondContext": true,
+    "contextFailureRecorded": true,
+    "physicalSpeakerHeadphoneApproval": "pending"
+  }
+}

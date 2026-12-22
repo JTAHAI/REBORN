@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 44,
+  "build": 53,
+  "runtime": "0.50.0-buttercup-finish-p053",
+  "inputFilename": "REBORN-PASS-44-BUTTERCUP-FINISH-FULL-WEBSITE.zip",
+  "inputSha256": "d7a87b79fd1711c4b7df71bb2b8b541fd262859d618039edfc499c8b8cde9004",
+  "inputBytes": 20851625,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-44-BUTTERCUP-FINISH-Standalone.zip",
+    "sha256": "19189795eda0f1f34986398c039a9594f2fdf33584cea9c8abde3fa9690cd073",
+    "bytes": 9850177
+  },
+  "evidenceSha256": "89bb1870f3ec26b51319d144650aff93ec9f6cd6e7e1324ac4db53ae966b1d71",
+  "verificationSha256": "3bb6866b8f1505791907c61276b238abf2b33c4953d349c4482041332e53ab53",
+  "playIndexSha256": "7adda3de5cf5f544e621c25150345cd1bcff4f99d50aa035a5c166d418a26f50",
+  "sourceTreeSha256": "0f2b42b6d5544864758c77d928268592fb34ef6ec9ee35850f869bbf80896c1d",
+  "note": "Hashes identify the exact Pass 44 package used as the Pass 45 source baseline."
+}

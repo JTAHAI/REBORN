@@ -1,0 +1,21 @@
+{
+  "schema": "reborn-accessibility-page-v1",
+  "name": "99½ REBORN Accessibility",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/accessibility-contract.json",
+  "captionModes": [
+    "all",
+    "critical",
+    "off"
+  ],
+  "textScales": [
+    1,
+    1.25,
+    1.5,
+    2
+  ],
+  "physicalAssistiveTechnologyReview": "pending",
+  "networkRequired": false
+}

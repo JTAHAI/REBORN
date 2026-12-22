@@ -1,0 +1,53 @@
+{
+  "schema": "reborn-driving-input-tune-v1",
+  "project": "99½ REBORN",
+  "simulation": {
+    "fixedStepHz": 120,
+    "inputConditioningOnly": true,
+    "changesCoreVehicleCharacterization": false
+  },
+  "intent": [
+    "Keyboard steering ramps instead of snapping instantly to full lock.",
+    "Controller and touch retain analog range after a reviewed deadzone and response curve.",
+    "Steering authority calms progressively at speed without removing low-speed maneuverability.",
+    "Brake and throttle shaping remain deterministic at the fixed simulation step."
+  ],
+  "sources": {
+    "keyboard": {
+      "steerDeadzone": 0,
+      "steerExponent": 1,
+      "steerRise": 7.2,
+      "steerFall": 9.5,
+      "throttleRise": 5.5,
+      "throttleFall": 8,
+      "brakeRise": 8,
+      "brakeFall": 10
+    },
+    "controller": {
+      "steerDeadzone": 0.08,
+      "steerExponent": 1.42,
+      "steerRise": 12,
+      "steerFall": 14,
+      "throttleRise": 8,
+      "throttleFall": 10,
+      "brakeRise": 10,
+      "brakeFall": 12
+    },
+    "touch": {
+      "steerDeadzone": 0.06,
+      "steerExponent": 1.24,
+      "steerRise": 9.5,
+      "steerFall": 12,
+      "throttleRise": 7,
+      "throttleFall": 9,
+      "brakeRise": 9,
+      "brakeFall": 11
+    }
+  },
+  "approval": {
+    "engineeringTune": "active",
+    "ownerDrivingFeel": "pending",
+    "physicalControllerEvidence": "pending",
+    "physicalTouchEvidence": "pending"
+  }
+}

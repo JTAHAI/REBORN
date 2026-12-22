@@ -1,0 +1,15 @@
+{
+  "schema": "reborn-save-lifecycle-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/save-lifecycle-contract.json",
+  "primaryKeys": [
+    "995.reborn.save.v1",
+    "995.reborn.story.v1"
+  ],
+  "resumeKey": "995.reborn.resume.v1",
+  "automaticResume": false,
+  "restoreState": "pause",
+  "networkUpload": false
+}

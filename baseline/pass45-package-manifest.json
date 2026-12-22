@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 45,
+  "build": 54,
+  "runtime": "0.51.0-acceptance-drive-p054",
+  "inputFilename": "REBORN-PASS-45-ACCEPTANCE-DRIVE-FULL-WEBSITE.zip",
+  "inputSha256": "0b3a4ddeb3c6010b37137cdc29c4d34aede363d85373ef8bb53f826e76201527",
+  "inputBytes": 20902322,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-45-ACCEPTANCE-DRIVE-Standalone.zip",
+    "sha256": "6b62368cae7d81a65ef3a4058aeac6bf54c7992b49f62a41abf90a021d79502f",
+    "bytes": 9873257
+  },
+  "evidenceSha256": "9764d25ddf94e7b8bc3b553f19e5e88b1758548ee5caa95be2d8d885d84c2bd9",
+  "verificationSha256": "a3185c4921ca5acca96668aab61bfec30cfabbbffb5cf09d3589d217f63b66c0",
+  "playIndexSha256": "7a0b9c021f454d180c5fb922c532a3680ce265b0b6207f962854ffbd6b924022",
+  "sourceTreeSha256": "cc254780f5133b8a6df2dad60d5f785140e2296eeebe72caa5acca2bdc8de31f",
+  "note": "Hashes identify the exact Pass 45 package used as the Pass 46 source baseline."
+}

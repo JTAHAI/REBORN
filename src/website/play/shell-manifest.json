@@ -1,0 +1,1061 @@
+{
+  "schema": "reborn-offline-shell-manifest-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "generation": "4b61fbc080b7de530e5b",
+  "cacheName": "pass59-full-map-4b61fbc080b7de530e5b",
+  "inventorySha256": "4b61fbc080b7de530e5b1aa74353e1e08f9343dd5b2836ebd14aa080011d72ce",
+  "entry": "index.html",
+  "assetCount": 170,
+  "totalBytes": 29876811,
+  "assets": [
+    {
+      "path": "CREDITS.md",
+      "bytes": 3692,
+      "sha256": "bdc3825f468e336881446f6e9c387876ea37ad9b2ffd3b57b776abdab0adcc3c",
+      "kind": "md"
+    },
+    {
+      "path": "EXHIBIT-B.txt",
+      "bytes": 478,
+      "sha256": "84914c7eaaedb1119659f885e848cd81e3cbdcbf2c6807e626a4d28245e7f1f0",
+      "kind": "txt"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 27364,
+      "sha256": "36262b5a00ff613a908bf962ccdc5b804aa0c003cfaf6173e88e31231d44da5e",
+      "kind": "txt"
+    },
+    {
+      "path": "MEDIA-NOTICE.txt",
+      "bytes": 5086,
+      "sha256": "8c7e0a8d3a0b8ccef42799f3498bb1b750eda91e3e1f070aa569722841e33c9f",
+      "kind": "txt"
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1278,
+      "sha256": "88b562e4c807b23a6fe41012e26cedefc829124a98e5030d3f3e98c404867509",
+      "kind": "txt"
+    },
+    {
+      "path": "START-HERE.txt",
+      "bytes": 1264,
+      "sha256": "257761acb765628a5a287870168e015afb67d22d6987b1af027a6a7c35a6bcfc",
+      "kind": "txt"
+    },
+    {
+      "path": "acceptance-drive.js",
+      "bytes": 61930,
+      "sha256": "8f65d138a418ea98c7b1a2c5956b14065fe807219a626ed3edc9bcf0c70595a3",
+      "kind": "js"
+    },
+    {
+      "path": "accessibility-system.js",
+      "bytes": 6970,
+      "sha256": "1929f6fe968f79f472b33d6f1c13a3fedd503aa6a94737f5560b0cadc31f7373",
+      "kind": "js"
+    },
+    {
+      "path": "ambience-system.js",
+      "bytes": 9466,
+      "sha256": "e9a8f19ce5dc7dbe429cb1926601dee1084c5eb591b89f95f5b1d2807519da91",
+      "kind": "js"
+    },
+    {
+      "path": "assets/NOTICE.txt",
+      "bytes": 1343,
+      "sha256": "356f5ede9ee46b3e100dcdd3e1cc63be26c6309dceeded8c5a836f7f97e83667",
+      "kind": "txt"
+    },
+    {
+      "path": "assets/icon-192.png",
+      "bytes": 8795,
+      "sha256": "6c5fc095dc6cabeb3770d5407f7b29de51f6ed4986cbd51a188cfa49e0cea7dc",
+      "kind": "png"
+    },
+    {
+      "path": "assets/icon-512.png",
+      "bytes": 20229,
+      "sha256": "d540f6271fba4db845069ed19382a46b82ac350da4d6e052ef02968f7271f40e",
+      "kind": "png"
+    },
+    {
+      "path": "assets/icon.svg",
+      "bytes": 512,
+      "sha256": "de661c79a52eb932a0e4cb22e36464bb369cf252e314d2260ebc445264b59bd9",
+      "kind": "svg"
+    },
+    {
+      "path": "assets/vehicles/jetta-mkiv/CREDITS.md",
+      "bytes": 917,
+      "sha256": "7e9352416f4a15bd10c5fbd9e437be52e129d20c78a1b90081f6d62c7842f856",
+      "kind": "md"
+    },
+    {
+      "path": "assets/vehicles/jetta-mkiv/component-oracle.json",
+      "bytes": 124155,
+      "sha256": "fc1fc95a9fb572fd9f6c713f3610f07eeaf3ed01b261b34d0b6ce1740ba7b74a",
+      "kind": "json"
+    },
+    {
+      "path": "assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb",
+      "bytes": 13367496,
+      "sha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+      "kind": "model"
+    },
+    {
+      "path": "assets/worlds/north-berwick/CREDITS.md",
+      "bytes": 2125,
+      "sha256": "bda1d6d3f28ad8df9497e4444a60ac938759ddfbcc3012e643f81f707b44233b",
+      "kind": "md"
+    },
+    {
+      "path": "assets/worlds/north-berwick/facades-atlas.json",
+      "bytes": 5500,
+      "sha256": "1de041fa57d6a69f15e5a9e7911f93a5e6e0cd5381a11ebfaa2d135f92d4ff1a",
+      "kind": "json"
+    },
+    {
+      "path": "assets/worlds/north-berwick/facades-atlas.webp",
+      "bytes": 537120,
+      "sha256": "b5bb758c9ab2a05cd8b5fef3ad7e888c770837112bcd80756b3e91fb1a550e5c",
+      "kind": "webp"
+    },
+    {
+      "path": "assets/worlds/north-berwick/provenance.json",
+      "bytes": 4619,
+      "sha256": "e0c0408150d7565f2eff4da3d15d850341d5199a05da5dff04e4c154e64866f5",
+      "kind": "json"
+    },
+    {
+      "path": "assets/worlds/north-berwick/world.json",
+      "bytes": 4174786,
+      "sha256": "3dd99f560a671248440e8610c6cbcade65e41bdb2993e9ac9f28920e854bd9c8",
+      "kind": "json"
+    },
+    {
+      "path": "audio-lab.js",
+      "bytes": 5924,
+      "sha256": "c0498397366e9fe4754eedcff1aafb6af04e5cd0b8279640a0538d7b34604f9f",
+      "kind": "js"
+    },
+    {
+      "path": "audio-lifecycle.js",
+      "bytes": 6749,
+      "sha256": "4b4544693054945cc16afe8feeeb29549b69f06bef588813707f90b6d5163685",
+      "kind": "js"
+    },
+    {
+      "path": "audio-runtime.js",
+      "bytes": 14089,
+      "sha256": "b249df9a32609b88cc2d9fc1cde86b888790f153e994428b28a1b92fefb039d1",
+      "kind": "js"
+    },
+    {
+      "path": "audio-system.js",
+      "bytes": 15809,
+      "sha256": "2863cf0bec7432b01713307b3a76200fab5503a5ed41375ba65fb9f78fd473c5",
+      "kind": "js"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-clear-day--lowerMobile.png",
+      "bytes": 153041,
+      "sha256": "ca6ea45de7813161ffc8a64ed5f602c011e0296b7acf2515de1ea36b42f4e1b7",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-clear-day--richDesktop.png",
+      "bytes": 309270,
+      "sha256": "a5db9a789dde3b6aee93acaf7e579cebd228dfd5476b009b8a0ceeaee9c079fc",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-overcast-dusk--lowerMobile.png",
+      "bytes": 125578,
+      "sha256": "7672d10f6db2d7b000b6c2e013e250f6e933e8ed7eda9198aa24229f554ddeb8",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-overcast-dusk--richDesktop.png",
+      "bytes": 250271,
+      "sha256": "ed60512499c2fd12a8ee0ef9d132fa8646ec66d73f79f097a52fef094b96f634",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-rain-night--lowerMobile.png",
+      "bytes": 59322,
+      "sha256": "8c04e56c61fb3d42605cead74ca5cad41efdec847323d3aed9029fe26599a75f",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-rain-night--richDesktop.png",
+      "bytes": 123723,
+      "sha256": "00bd06625d1695f14385aa26d2b2a44d52cab3f2078607053b7f2ae2866ee6d9",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-snow-dawn--lowerMobile.png",
+      "bytes": 65414,
+      "sha256": "94048d01e8aabc197fb41fd252e22555c7f07c6743a7239395a9ed758b6af84e",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-snow-dawn--richDesktop.png",
+      "bytes": 165123,
+      "sha256": "1fd68ce35a13bce6675146c10d8d24d9ba94b47dfd256425f174c28cf7622b1c",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-clear-day--lowerMobile.png",
+      "bytes": 132954,
+      "sha256": "8bb48d2405b660031e3b94d65e5e4274b078c60400eca0acf8fe77e6e971ac47",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-clear-day--richDesktop.png",
+      "bytes": 301555,
+      "sha256": "3cef10f40778ed9e82976af199c9dbee8daea9accfed57fe1cdae406c87ae76b",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-overcast-dusk--lowerMobile.png",
+      "bytes": 111862,
+      "sha256": "3e92469dcc9b108d1a5ca6722b85754c95562b67eb4c3890ddb900938b22c790",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-overcast-dusk--richDesktop.png",
+      "bytes": 248890,
+      "sha256": "0e35448fe20d4728e3c355650daa6410c5ade26b6ba425914bf427f1714c160c",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-rain-night--lowerMobile.png",
+      "bytes": 102098,
+      "sha256": "cc8b931e68100b9346378e03ad83276fe22f248e0f499d6071c4987a3afb1f59",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-rain-night--richDesktop.png",
+      "bytes": 237003,
+      "sha256": "8e0996425b1c9de5a9eb5cec4053fa8fab85131ff1dec8981e57900e436dc9e5",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-snow-dawn--lowerMobile.png",
+      "bytes": 95447,
+      "sha256": "ab2ea69105d177bc10620e22590e465b8c48f4c66dce449bdd6f5518c4621db2",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/atmosphere-north-snow-dawn--richDesktop.png",
+      "bytes": 190821,
+      "sha256": "fca282b034209b1514e1e5f01f1d759bd71bf0a38265eef3cf29f076fc2908fc",
+      "kind": "png"
+    },
+    {
+      "path": "audit/atmosphere-captures/canvas-compatibility/manifest.json",
+      "bytes": 92051,
+      "sha256": "51dd95c3f5b9b26045fc8537f3fa5c3bb83b41459d77708d3335530f59548582",
+      "kind": "json"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-breaker-yard--lowerMobile.png",
+      "bytes": 65756,
+      "sha256": "64744575f784464da197dceb39f56a7805d7b5d47e424afea19af3492575e2a6",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-breaker-yard--richDesktop.png",
+      "bytes": 168335,
+      "sha256": "6921b1fa6dd6654a4f6ed9c0d30fc8bdbcd22d3b27bd6e6212ec283797e9bddb",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-coast-road--lowerMobile.png",
+      "bytes": 106252,
+      "sha256": "b310a5f4aeb7e190d299687ab753488c40e272c06c7384015222ce6a51b4b106",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-coast-road--richDesktop.png",
+      "bytes": 232331,
+      "sha256": "50ddf0ea67648a61da6d1c6a633acdbf79d32690ddb4201d9262e48a42977078",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-first-light--lowerMobile.png",
+      "bytes": 138902,
+      "sha256": "afd88aac253b1c68137cfb39ccfef42b7a8f13e3c9e2a00fc85a824ad43b6b19",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-first-light--richDesktop.png",
+      "bytes": 315449,
+      "sha256": "0a2a42508d1c76d9ac41c6500447b868a790c2695c7e5bb6a7ab1a15c48edb68",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-harbor-run--lowerMobile.png",
+      "bytes": 123098,
+      "sha256": "6c32c13df854178b61bda3523ed23206bf9649d8efe366cfdcd25c4aa6db5fca",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-harbor-run--richDesktop.png",
+      "bytes": 252334,
+      "sha256": "8a28fefd6ee59a5778cb2f6f5a5e92a898f754c98b5fad8af1c078201e49d0e1",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-mill-run--lowerMobile.png",
+      "bytes": 121273,
+      "sha256": "46c8c7934f1134f09b7a7939a0321e51498a5809f5549e0d7103662567018072",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-mill-run--richDesktop.png",
+      "bytes": 250850,
+      "sha256": "24afac6bce1fcdc1648f3be6270243b3e906c17bb4c342518548469a6686e1e0",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-motorworks-intro--lowerMobile.png",
+      "bytes": 129166,
+      "sha256": "58eceaa58c761069a47c1337a962f9c4a8ae3a461862a588ae55f1541649f0f6",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-motorworks-intro--richDesktop.png",
+      "bytes": 261984,
+      "sha256": "3a66d1b46a38fd82cfbf48de308624c522b84274feef65d3a89554b6d7079222",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-pursuit-alleys--lowerMobile.png",
+      "bytes": 65471,
+      "sha256": "1e06e1fd96692ab960067eae4b629333ab8defca2453083cc71919343dab9c72",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/blackwater-pursuit-alleys--richDesktop.png",
+      "bytes": 140581,
+      "sha256": "8de8921123cbce40f81df3588b3ebeed71b22d4290dc4e47997256c7781652d7",
+      "kind": "png"
+    },
+    {
+      "path": "audit/blackwater-captures/canvas-compatibility/manifest.json",
+      "bytes": 104624,
+      "sha256": "bb58cf9ad584f21684f2094f8d09826e04277a8727183348f2f4ecc03f9ece7e",
+      "kind": "json"
+    },
+    {
+      "path": "audit/fixed-captures/canvas-compatibility/driver-side.png",
+      "bytes": 187455,
+      "sha256": "5c558d78b12240ece352ba8c6aa9f8dd5a05fa9b1d30187f841dbfaa0a40e685",
+      "kind": "png"
+    },
+    {
+      "path": "audit/fixed-captures/canvas-compatibility/front-three-quarter.png",
+      "bytes": 157713,
+      "sha256": "8e5c1f711fa540dbe957f38a0b8871f73bc77d6599cf8558d36b19335fcad9c1",
+      "kind": "png"
+    },
+    {
+      "path": "audit/fixed-captures/canvas-compatibility/manifest.json",
+      "bytes": 19406,
+      "sha256": "9587c29954e65a8ccbd1497aa2abefd1890a5d2ca9dd4debd4612f8c4b88eda9",
+      "kind": "json"
+    },
+    {
+      "path": "audit/fixed-captures/canvas-compatibility/rear-three-quarter.png",
+      "bytes": 154450,
+      "sha256": "e9ac4320b252a62ceca62363a0c8cb3cda1181f4608c2c6233c5f9b799f1a061",
+      "kind": "png"
+    },
+    {
+      "path": "audit/fixed-captures/canvas-compatibility/roof-front.png",
+      "bytes": 194049,
+      "sha256": "a33489eba87147a1ca284ceab1064b11028eb80aff4cae7af2c68f0408fe470b",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/manifest.json",
+      "bytes": 72872,
+      "sha256": "91039de2ce25476d3c63256be53c6de176883b6e891085fbe4ac38818fb9b94a",
+      "kind": "json"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-commercial-hannaford--lowerMobile.png",
+      "bytes": 85438,
+      "sha256": "d998ca48ce714cc7100e2d87735605a698feff9b2e88ed9ff82920b770190dcf",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-commercial-hannaford--richDesktop.png",
+      "bytes": 199209,
+      "sha256": "489b0889eca532f4254ffdf074161ed8e28d88c9da59fe880e3f43fe99c974ab",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-neighborhood-market--lowerMobile.png",
+      "bytes": 102582,
+      "sha256": "cde6f10ae66d94405d71da87efdbd1f18d9707ed875cb9d1ee693d99eb931e91",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-neighborhood-market--richDesktop.png",
+      "bytes": 237192,
+      "sha256": "4ab10c557ace33500c1cf58a265925961de29f086d180b2918fcc05e044da05b",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-return-downtown--lowerMobile.png",
+      "bytes": 117397,
+      "sha256": "cdce2734540c2844f6658294f34df3866aca9cdc9c9b87e2b3e25369880c7af3",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-return-downtown--richDesktop.png",
+      "bytes": 220837,
+      "sha256": "b85410fbe0ec9f344a2492ef228bb99c0dd80fdf9070a74f419486d0957231a1",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-rural-riverside--lowerMobile.png",
+      "bytes": 133194,
+      "sha256": "9a3fd72d7f378de9d597cdfbeb0172c8578c54405ebcc732ee48e8762ffed8dd",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-rural-riverside--richDesktop.png",
+      "bytes": 297961,
+      "sha256": "dfe285a76d93bc5ad15ae990d40a227597f122515e9f36ac516f4284c1728738",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-town-mill--lowerMobile.png",
+      "bytes": 104493,
+      "sha256": "ec0e99156c3b956c5dfc21fe3a478ac1c33cd2be5df0db5edc4eaa542cf94c41",
+      "kind": "png"
+    },
+    {
+      "path": "audit/route-captures/canvas-compatibility/slice-town-mill--richDesktop.png",
+      "bytes": 237590,
+      "sha256": "75bec24b252fb48f8c8035e976a658b33666e1106eb15fef70ba7ebf0be1f26a",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/manifest.json",
+      "bytes": 97116,
+      "sha256": "d08d8565d898c9f4382f4ba002c95e225fc4c21fb38eb5c2d3c32723867c9cb8",
+      "kind": "json"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-cumberland-farms--lowerMobile.png",
+      "bytes": 101609,
+      "sha256": "4a70e3a76b4e709ccb5a8ca02093e65fd45899103baaf52135e1e5361714666c",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-cumberland-farms--richDesktop.png",
+      "bytes": 198911,
+      "sha256": "f2391e4bc4019492f8146d05e97b48f1cd21f1a994b956d99c5a9dab362d8fe1",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-fire-department--lowerMobile.png",
+      "bytes": 93905,
+      "sha256": "8abc7c7bb4c9545e8a13be430b649d020bd366ad4bec73b4b7e7e6079e4958f2",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-fire-department--richDesktop.png",
+      "bytes": 186440,
+      "sha256": "f8b0237f3bb1ccf36d8c3d52a6f345774a9f33e3858c8b15f8e5b1a3bc1ba8ed",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-hurd-manor--lowerMobile.png",
+      "bytes": 110055,
+      "sha256": "a22dc1ea0ac8b1cd40e520dfd5c17d5542131dafa6d60c83b60c53173bb5c265",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-hurd-manor--richDesktop.png",
+      "bytes": 244526,
+      "sha256": "902e5dbbf06793226df60a87a688a49464036bbcaaa71a74ffd8c071c82a8b6b",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-mary-hurd-academy--lowerMobile.png",
+      "bytes": 118592,
+      "sha256": "64ee7ceffe13333342226eccfbd7db3c38223f397a0f0661a5d19d6d4e234b9e",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-mary-hurd-academy--richDesktop.png",
+      "bytes": 244063,
+      "sha256": "9734b9e10272cb486f2fa4a2a435fadd4773c4d0fa7aa2e8462a11e8bd8f59f4",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-noble-high-school--lowerMobile.png",
+      "bytes": 58268,
+      "sha256": "cad807aaade6142947e36902b581d0eef9a0cbe46fda2f3f7544887290cc4f27",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-noble-high-school--richDesktop.png",
+      "bytes": 136473,
+      "sha256": "eaf4f29b23f247a4b5a83907ab72dde9a84f3566f1dffd312539431e56d6b3f7",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-pratt-whitney--lowerMobile.png",
+      "bytes": 99861,
+      "sha256": "0c7ac03f814d38fb6bab8ceed212cbca20d49e9ae6f0cd4d58fa0a58ba2561ff",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-pratt-whitney--richDesktop.png",
+      "bytes": 238615,
+      "sha256": "b407f89c8a5c86ee0dd9a697401f5ec29cc923991b55ef1e535d6d1edba2d8b4",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-town-office-police--lowerMobile.png",
+      "bytes": 100293,
+      "sha256": "a3902f20d296bb2224ae1d8f36083f453148b91c5424d873aa49a8d15ac62094",
+      "kind": "png"
+    },
+    {
+      "path": "audit/world-captures/canvas-compatibility/world-town-office-police--richDesktop.png",
+      "bytes": 206974,
+      "sha256": "c4d6890447cf77503ca29dc735c81481443d2fce2c6f7a7c28d20a11030340cc",
+      "kind": "png"
+    },
+    {
+      "path": "battery-governor.js",
+      "bytes": 3871,
+      "sha256": "17db519c75f94127189d2fbe3d1a7264901a21da55d017526535062c72b79449",
+      "kind": "js"
+    },
+    {
+      "path": "blackwater-presentation.js",
+      "bytes": 31303,
+      "sha256": "e13cfb23bfa973905509a7b88ef7c987585967598e648d6bd32d2a526a634460",
+      "kind": "js"
+    },
+    {
+      "path": "buttercup-finish.js",
+      "bytes": 17584,
+      "sha256": "0d69221af85c0a27f031777cd49dc7a298167ee15361782f813d5c707cfa1f5f",
+      "kind": "js"
+    },
+    {
+      "path": "completion-audit.js",
+      "bytes": 9361,
+      "sha256": "0c3644c755b424bfb19d8545d5e53fde1d4d72b86b3b74dd80e473c6d7460440",
+      "kind": "js"
+    },
+    {
+      "path": "contracts/acceptance-drive-contract.json",
+      "bytes": 5901,
+      "sha256": "b2af740d5f2097ae950552f9d914c68b5d020327fdffceab799d6049c5bc7f8c",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/accessibility-contract.json",
+      "bytes": 2123,
+      "sha256": "7c70feed33208efde7a6873b9fc04d7611e00593a467036c267f85b12165806d",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/ambience-mix-contract.json",
+      "bytes": 2544,
+      "sha256": "05fc7fc6c20c1d0e1dcb9235a10348ed448e4c20d82c0b7e9a3c41a509886e25",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/audio-lifecycle-contract.json",
+      "bytes": 1285,
+      "sha256": "d38e849f39d9e3fdc85d259caceee0e7d65ad713008f0cd4f39c10ca9109d12a",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/audio-provenance-contract.json",
+      "bytes": 8817,
+      "sha256": "f853b1bd7a0595583635722a2f339162f2f0800346212af7c12111c8408dcbce",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/blackwater-captures.json",
+      "bytes": 4127,
+      "sha256": "f212d09facd68be8e5589709716e4648c65dfc77db58ff4c70217a726562f8f4",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/blackwater-presentation-contract.json",
+      "bytes": 3142,
+      "sha256": "01576ecf8bd03ad0b6bd068813316fc0a51c060dfa5612fe426c28db411d4c51",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/buttercup-finish-contract.json",
+      "bytes": 1938,
+      "sha256": "58442ddbdd1e116407967fda0a59755434618e1a067b5c8d3e4bae7cfbd73d95",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/buttercup-owner-reference.json",
+      "bytes": 2100,
+      "sha256": "1a383e68fa19b1654026d7a4bcdaf91a2464e19f06a4a63ab4dc972d86afa03a",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/buttercup-production-contract.json",
+      "bytes": 2743,
+      "sha256": "081183fd517dfcbbec799a3927d29c1c6206693a9e74c9644e2ababb6654b2ef",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/content-completion-contract.json",
+      "bytes": 2385,
+      "sha256": "7ca814d9fed8391b1fd1c88ff51247adfa9dd72da1d3d78fe999d8f7e55477a1",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/data-lifecycle-contract.json",
+      "bytes": 2105,
+      "sha256": "82004bd0e45ddc47f179bdcec55e100d00e329b3d296005c46091817049e49c1",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/driving-camera-target.json",
+      "bytes": 1562,
+      "sha256": "450cbfc450ccdddc03eda05c605ff2abc5b0379b72ba82b445ffd0cf2d4041d7",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/driving-characterization.json",
+      "bytes": 1259,
+      "sha256": "aa47f159cf98c59e31a9b69bce342071f641c8ccd19d46c0c24f3c94841decbb",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/driving-input-tune.json",
+      "bytes": 1437,
+      "sha256": "cb0cd6dbe419660af95cdd9b050be37d418409404e72db099d7662b46a93e255",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/experience-lifecycle-contract.json",
+      "bytes": 1671,
+      "sha256": "4ba128acbde8f6c484766d59bd04831a0444c20a71ab1ff6c785f84d65391926",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/hosting-contract.json",
+      "bytes": 1768,
+      "sha256": "d38c27bccbcc4fbe7002a8b0ed42fa62ca6c8e5747b9e9dc3c9b49f7dfa86c9e",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/input-customization-contract.json",
+      "bytes": 1917,
+      "sha256": "e9d543554b5d6661158a964091272bcbb5fc3b07be64ffb0f0e662efd1da2777",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/load-recovery-contract.json",
+      "bytes": 2568,
+      "sha256": "271f44ac52d2269b5f201ad5ed6e6554b4e28b8534f516b814e8302b7606bb67",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/north-berwick-presentation-contract.json",
+      "bytes": 3310,
+      "sha256": "53cdba1b4f22c2a7442f5992b16f736b61ae20c2fe2531cc435f27d9d8023c6e",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/north-berwick-route-captures.json",
+      "bytes": 5085,
+      "sha256": "c3fda3d3d6134bccc9f469286d3d50cff59a3fe9d091195c0db7b5ed771cd927",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/north-berwick-vertical-slice.json",
+      "bytes": 2976,
+      "sha256": "a37ee68b6012648a53ab3e9a03e77dcbf03bee2804ee2a43d303940727759f5c",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/north-berwick-world-captures.json",
+      "bytes": 4403,
+      "sha256": "ac214dcd31364f89ea8dcf8272105eef99717832ae7390cd85a5e7aa162c8549",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/north-berwick-world-contract.json",
+      "bytes": 4222,
+      "sha256": "b8b5eae43955deb7be5923a0ec4d7c1d6ff330ab26fff6320ea0ac1fa0baf2b7",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/photo-mode-contract.json",
+      "bytes": 2174,
+      "sha256": "5c13366b07833064a944a39b36a58d18ad541b0d9edb1dcd2148b3fbaf7450fa",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/player-flow-contract.json",
+      "bytes": 8366,
+      "sha256": "a29e3a5016418975b0b6ff0aa2db0793414f4e79175c06859414897fe14d3214",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/qualification-contract.json",
+      "bytes": 9300,
+      "sha256": "c0cdb97f82b4cf4cfcc595820a6d6aae7fcac3bbb1ee6622209a192fd037c4a9",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/retained-content-contract.json",
+      "bytes": 4771,
+      "sha256": "f9c22fa4348a1502e246adef62dc24320a18ec9b2dc9027cede936006806cd34",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/save-lifecycle-contract.json",
+      "bytes": 1684,
+      "sha256": "a23038ba168a6ee910457b4fb403ee50e0229a0a9e7aad185ebafa87b1d1f12d",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/save-ownership-contract.json",
+      "bytes": 1408,
+      "sha256": "1daa45832ea1600f2337dc937720fb781cb9f658a9a9161e7c0f5e45b470ed6d",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/source-boundaries-contract.json",
+      "bytes": 16599,
+      "sha256": "b2c1354df956655d6fe0a484a8f6cb71610f68c3fc551f94d36931e286058ecf",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/world-atmosphere-captures.json",
+      "bytes": 5341,
+      "sha256": "ccea370b19d60b4f1e399b0a9e8214b1ef4bd81b67079c73b27277b93d3e48df",
+      "kind": "json"
+    },
+    {
+      "path": "contracts/world-atmosphere-contract.json",
+      "bytes": 2361,
+      "sha256": "7724624d2a6cb2fadb64f38f37005c987538730fc61bb8573f10f2b398fc3288",
+      "kind": "json"
+    },
+    {
+      "path": "core-simulation.js",
+      "bytes": 178526,
+      "sha256": "4a0a24b181554450018252441efbce6e9f42a5faaaf2fdeb059f62249097f2b0",
+      "kind": "js"
+    },
+    {
+      "path": "data-lifecycle.js",
+      "bytes": 9107,
+      "sha256": "fd120a22f4719012087cc70f0ee5ad541264767830f89c4f46ebbcdb1ac91417",
+      "kind": "js"
+    },
+    {
+      "path": "experience-lifecycle.js",
+      "bytes": 8908,
+      "sha256": "15727c866f86a5ee560dcee344c3509aa2384367ea6f9c543b1f9173e5ec07d6",
+      "kind": "js"
+    },
+    {
+      "path": "frame-pacer.js",
+      "bytes": 3538,
+      "sha256": "d348da1b102bd41363be646899f0930231fe5c9f6c7496d206568b6779b20b28",
+      "kind": "js"
+    },
+    {
+      "path": "full-map-collision.js",
+      "bytes": 2991,
+      "sha256": "c14ec97aca4ef8aa6807aa9649b8ce69c4c82b835c10628fbeeb9d4949889d55",
+      "kind": "js"
+    },
+    {
+      "path": "full-map-runtime.js",
+      "bytes": 41943,
+      "sha256": "269e3aaa0eaa710891ce88977cbec2b4c3c947771f1f99405b52cb30b1f3471a",
+      "kind": "js"
+    },
+    {
+      "path": "game-runtime.js",
+      "bytes": 314940,
+      "sha256": "1ce6cc20d2f8c6c916a3ff7c4cb673226cefbc3769580ea4614527b871a189e1",
+      "kind": "js"
+    },
+    {
+      "path": "gpu-governor.js",
+      "bytes": 13489,
+      "sha256": "55807a90dec0a315f010622059e8a972ce5844fa116a1291ac7001c54bdae5d4",
+      "kind": "js"
+    },
+    {
+      "path": "hosting-policy.js",
+      "bytes": 5826,
+      "sha256": "725aa1c7a44920d72a39f20aee0aba06662619d6a55d4079cd7e5559495b90e9",
+      "kind": "js"
+    },
+    {
+      "path": "index.html",
+      "bytes": 162497,
+      "sha256": "f97b4bbc99f384e1b009d8823e47d8ef5fea6571e50457fa9ad8e05d5a42e3bd",
+      "kind": "html"
+    },
+    {
+      "path": "input-customization.js",
+      "bytes": 8310,
+      "sha256": "98c3afc71828fd7492064eb8638b514f0b60633a5fb26143338e4bbf7062f506",
+      "kind": "js"
+    },
+    {
+      "path": "input-lab.js",
+      "bytes": 5783,
+      "sha256": "ea54fd56775274e700ff5848deb92510cd2c37a93e9f19709c34cac82a67b977",
+      "kind": "js"
+    },
+    {
+      "path": "input-runtime.js",
+      "bytes": 6435,
+      "sha256": "618c61849860ab7598da2005f93804c191dcf50601121c9abe6daf241a48a53f",
+      "kind": "js"
+    },
+    {
+      "path": "load-recovery.js",
+      "bytes": 9306,
+      "sha256": "1b5b00daeee50f3022bc0d15cc95813bba13d9a48a7278347969f2b21156e174",
+      "kind": "js"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 820,
+      "sha256": "d8a80a3d75e8a7f23de5dfab8a0021cffaee5325503fcd617dafcaf43279c2bf",
+      "kind": "json"
+    },
+    {
+      "path": "memorial.css",
+      "bytes": 2630,
+      "sha256": "3f5e9f744f094fe13a69294a84355a1171ff08726f1b2212cf51f264e1c75c1e",
+      "kind": "css"
+    },
+    {
+      "path": "memorial.js",
+      "bytes": 3337,
+      "sha256": "404adc520391013c46e5430c20fab8ccd3e5a6c95c726a4a7dc6a9e83b05b199",
+      "kind": "js"
+    },
+    {
+      "path": "memory-governor.js",
+      "bytes": 4123,
+      "sha256": "526a3027984b0fd5a32bcc2bffa836ab4b0e3ca52a9e05f9cba4bb5a9065b69f",
+      "kind": "js"
+    },
+    {
+      "path": "north-berwick-presentation.js",
+      "bytes": 22441,
+      "sha256": "a4291978b54be0d66ff9f5a7f8f37da21004db7ab2762b474c4711a48c1e679b",
+      "kind": "js"
+    },
+    {
+      "path": "north-berwick-world-expansion.js",
+      "bytes": 24044,
+      "sha256": "1b10bae6c2ff2e9589804e73b855dff0c6b92c09345204e8653a36ba05e372d5",
+      "kind": "js"
+    },
+    {
+      "path": "offline-shell-client.js",
+      "bytes": 8234,
+      "sha256": "e6f70b2abb2b54f422f0159cb6e3363d3d0ed6011aaad3ce03b7d9a8403fac30",
+      "kind": "js"
+    },
+    {
+      "path": "offline-shell.js",
+      "bytes": 6689,
+      "sha256": "9f4a4ad9159009d7506bc0673a7edec7306a0b8aa412a445db0dfb1db80557e2",
+      "kind": "js"
+    },
+    {
+      "path": "performance-lab.js",
+      "bytes": 7343,
+      "sha256": "bf67db4db5651543fab520d378e80e78831c997636456ac75b5a65476307ba09",
+      "kind": "js"
+    },
+    {
+      "path": "photo-mode.js",
+      "bytes": 26231,
+      "sha256": "08b45ced1708ab2f9d5f85f3e5640275e0c5e50e9ddde4f89adcae69e9e55a03",
+      "kind": "js"
+    },
+    {
+      "path": "player-flow.js",
+      "bytes": 18630,
+      "sha256": "d7b26f184cfb80d1aca22b7c95fefbd80cf653bd9027821165b31abca85f8ea9",
+      "kind": "js"
+    },
+    {
+      "path": "qualification-lab.js",
+      "bytes": 10009,
+      "sha256": "714a013598066679e73adbce15fe22977488c443b08834d477b29b723733aec8",
+      "kind": "js"
+    },
+    {
+      "path": "qualification-recorder.js",
+      "bytes": 23735,
+      "sha256": "16a0f98208f5a5cc431ca66213a40dbf943d3fab698ccb7c9fa44269e977ac4a",
+      "kind": "js"
+    },
+    {
+      "path": "reflection-capture.js",
+      "bytes": 3050,
+      "sha256": "a65e410824c0ffd3fd2a85f4648ca82534709208009f34dfca5d12c7cb142f1a",
+      "kind": "js"
+    },
+    {
+      "path": "release-client.js",
+      "bytes": 3461,
+      "sha256": "43cc6b71779767a0379342e6f28023deb974018bac5337d27a3548d8cd8a7c99",
+      "kind": "js"
+    },
+    {
+      "path": "release.json",
+      "bytes": 52557,
+      "sha256": "96fe5a30b2f115222fd4c3d1b436493c21f518cf355921774798972773f66c2a",
+      "kind": "json"
+    },
+    {
+      "path": "render-optimizer.js",
+      "bytes": 3730,
+      "sha256": "6dbf8ba946d72e8f289fb3f2764466b5c57e059a327757df096baabc8cb6e224",
+      "kind": "js"
+    },
+    {
+      "path": "renderer-runtime.js",
+      "bytes": 83463,
+      "sha256": "fbb370d75faf4bb87bb3284c2aab43de5ceefc10fb870d53e6ef9e2e0c68f869",
+      "kind": "js"
+    },
+    {
+      "path": "retained-content.js",
+      "bytes": 23812,
+      "sha256": "a694e7298278dae289455806af0dcdc2ee7ecfe7614963e9018d3c1429b4224b",
+      "kind": "js"
+    },
+    {
+      "path": "runtime-integrity.js",
+      "bytes": 11965,
+      "sha256": "031379f6b42d7d51eea6e5a10d35c59b8b79aaad2e329cde1b6e6bbeaf8994c4",
+      "kind": "js"
+    },
+    {
+      "path": "save-lifecycle.js",
+      "bytes": 12104,
+      "sha256": "d005084c5ded3cdc4e6f1d53e4dc1ae715533630cdb2fc8a3f34f1eea84766f9",
+      "kind": "js"
+    },
+    {
+      "path": "save-ownership.js",
+      "bytes": 8884,
+      "sha256": "1130ef666f3e8c27f47fb726d8cda68469c7fa96cb638c90920c66f0cbedb933",
+      "kind": "js"
+    },
+    {
+      "path": "scene-dressing.js",
+      "bytes": 5157,
+      "sha256": "68ba49ea338632e41f036d4d19c7df51c29449689387a7722e17201eaae13872",
+      "kind": "js"
+    },
+    {
+      "path": "source-boundaries.js",
+      "bytes": 1333,
+      "sha256": "35f836a1ad072cb1ccaff87d78de82355c39450675a0f1fa6299de73276a8205",
+      "kind": "js"
+    },
+    {
+      "path": "story-runtime.js",
+      "bytes": 9231,
+      "sha256": "e55f9fc5b42b4ce6ef40b5420d3a8f3f1a04c9af0b5c169f04ec514ab354d938",
+      "kind": "js"
+    },
+    {
+      "path": "thermal-governor.js",
+      "bytes": 3689,
+      "sha256": "a389ea6b7c45faf16e8170bf5e1fb24c2be6b0e5a2a01f4535e795085f29d94c",
+      "kind": "js"
+    },
+    {
+      "path": "vehicle-runtime.js",
+      "bytes": 43552,
+      "sha256": "d553981830ce9b9a3626f5901e4d06e5bf1e925429e8d639e08869f306dc6f5c",
+      "kind": "js"
+    },
+    {
+      "path": "vertical-slice.js",
+      "bytes": 16263,
+      "sha256": "833fdc82eaa54e63a0eb722dd7c8a754357926575669dee178f6f4142868d639",
+      "kind": "js"
+    },
+    {
+      "path": "visual-upgrade.js",
+      "bytes": 4287,
+      "sha256": "c946651cfa71909b64c196d98e892cd41a8d57c176bd076b99d370c830644917",
+      "kind": "js"
+    },
+    {
+      "path": "world-atmosphere.js",
+      "bytes": 16268,
+      "sha256": "7bffa9b768ce5ace6b10380b87368c558f4123d23bd21625d226b4ad8b63888f",
+      "kind": "js"
+    },
+    {
+      "path": "world-scene.js",
+      "bytes": 52565,
+      "sha256": "30c546516e4d446325c73b7b67a5515d38065c14c60c7d1181dfce06e3b3aa52",
+      "kind": "js"
+    }
+  ],
+  "policy": {
+    "completeStaticShell": true,
+    "preserveSaveData": true,
+    "explicitRepair": true,
+    "allTabsIdleActivation": true,
+    "previousGenerationFallback": true,
+    "automaticSaveReset": false,
+    "automaticReloadDuringDrive": false,
+    "maximumRetainedGenerations": 2,
+    "explicitRollback": true,
+    "returnToCurrent": true,
+    "controlPointerSeparateFromGenerations": true,
+    "cacheClearSeparatedFromSaveDelete": true,
+    "localStorageMutation": false
+  },
+  "excludedGeneratedFiles": [
+    "release-source.json",
+    "shell-manifest.json",
+    "sw.js"
+  ],
+  "streamedPackages": [
+    {
+      "prefix": "assets/worlds/north-berwick/full-map/",
+      "installationPrefetch": false,
+      "offlineAvailability": "browser HTTP cache only; an initial network connection is required"
+    }
+  ]
+}

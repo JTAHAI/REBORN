@@ -1,0 +1,14 @@
+{
+  "schema": "reborn-ambience-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/ambience-mix-contract.json",
+  "layers": 8,
+  "worlds": [
+    "north-berwick",
+    "blackwater"
+  ],
+  "physicalAudioApproval": "pending",
+  "networkRequired": false
+}

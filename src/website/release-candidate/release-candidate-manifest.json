@@ -1,0 +1,39 @@
+{
+  "name": "99½ REBORN Release Candidate Kit",
+  "build": "Build 042 / Pass 33",
+  "version": "0.64.0-world-atmosphere-p067",
+  "purpose": "local static-site release-candidate checklist, deployment runbook, rollback plan, and public launch go/no-go notes",
+  "freeToPlayPromise": [
+    "no account",
+    "no ads",
+    "no microtransactions",
+    "no telemetry",
+    "no cloud-save dependency"
+  ],
+  "includedRoutes": [
+    "/play/",
+    "/launch-check/",
+    "/repair/",
+    "/free-play/",
+    "/store-kit/",
+    "/creator-kit/",
+    "/playtest/",
+    "/feedback/",
+    "/roadmap/",
+    "/accessibility/",
+    "/compatibility/",
+    "/privacy/",
+    "/terms/",
+    "/credits/",
+    "/pro-tier/"
+  ],
+  "newArtifacts": [
+    "go-no-go-checklist.md",
+    "deploy-runbook.md",
+    "rollback-plan.md"
+  ],
+  "deploymentStatus": "not deployed by this package",
+  "storefrontStatus": "not submitted, approved, certified, or listed on any storefront",
+  "certificationStatus": "not legal, accessibility, performance, physical-device, or storefront certification",
+  "notes": "Use this as a launch-readiness hub before publishing the full website ZIP contents to the existing static host."
+}

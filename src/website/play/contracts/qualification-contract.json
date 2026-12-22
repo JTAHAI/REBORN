@@ -1,0 +1,290 @@
+{
+  "schema": "reborn-qualification-contract-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "purpose": "Fail-closed aggregate release gate plus a local-only, bounded evidence contract for the proposed support matrix and later physical-device qualification. It does not infer owner approval or manufacture hardware results.",
+  "workOrders": {
+    "J01": {
+      "status": "engineering-complete",
+      "acceptance": [
+        "one canonical registry owns every executable automated suite",
+        "the aggregate runner rejects unregistered test files",
+        "fresh suite transcripts and declared machine evidence are required",
+        "any failed, missing, stale, duplicated or silently skipped required suite fails the gate",
+        "the release builder consumes the exact aggregate-gate report rather than a second hard-coded suite list"
+      ]
+    },
+    "J02": {
+      "status": "engineering-policy-locked-pending-owner-matrix-approval",
+      "ownerApprovalRequired": true,
+      "ownerApproved": false
+    },
+    "J03": {
+      "status": "evidence-workflow-ready-no-physical-results",
+      "physicalEvidenceRequired": true,
+      "physicalEvidencePresent": false
+    }
+  },
+  "aggregateGate": {
+    "schema": "reborn-ga-gate-registry-v1",
+    "registryPath": "tests/ga-gate-registry.json",
+    "runnerPath": "tools/run_ga_gate.py",
+    "reportPath": "evidence/ga-gate-run.json",
+    "transcriptPath": "evidence/ga-gate-run.txt",
+    "freshEvidenceRequired": true,
+    "unregisteredExecutableTestsAllowed": false,
+    "inheritedEvidenceMayCountAsFresh": false,
+    "requiredSuiteFailureIsFatal": true,
+    "blockedEnvironmentGateMustRemainSeparate": true
+  },
+  "supportPolicy": {
+    "status": "proposed-and-code-locked-pending-owner-approval",
+    "requiredProfiles": [
+      "desktopChromiumIntegrated",
+      "desktopChromiumDiscrete",
+      "androidChromeMidrangeTouch"
+    ],
+    "bestEffortProfiles": [
+      "desktopFirefox",
+      "desktopSafari",
+      "iosSafari"
+    ],
+    "scopeRules": {
+      "requiredSupportCannotExpandSilently": true,
+      "thresholdsCannotMoveSilently": true,
+      "hardwareFloorRequiresOwnerApproval": true,
+      "bestEffortDoesNotBlockGaUnlessExplicitlyPromoted": true
+    }
+  },
+  "profiles": {
+    "desktopChromiumIntegrated": {
+      "label": "Desktop Chromium · integrated GPU · keyboard or controller",
+      "tier": "required-proposed",
+      "targetPresentedFps": 60,
+      "minimumAverageRatio": 0.95,
+      "maximumP95PeriodMultiplier": 1.25,
+      "maximumP99PeriodMultiplier": 2.0,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 7200,
+      "requiredInputs": [
+        "keyboard"
+      ],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "pending-owner-approval"
+    },
+    "desktopChromiumDiscrete": {
+      "label": "Desktop Chromium · discrete GPU · keyboard or controller",
+      "tier": "required-proposed",
+      "targetPresentedFps": 60,
+      "minimumAverageRatio": 0.95,
+      "maximumP95PeriodMultiplier": 1.25,
+      "maximumP99PeriodMultiplier": 2.0,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 7200,
+      "requiredInputs": [
+        "controller"
+      ],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "pending-owner-approval"
+    },
+    "androidChromeMidrangeTouch": {
+      "label": "Android Chrome · representative midrange device · landscape touch",
+      "tier": "required-proposed",
+      "targetPresentedFps": 30,
+      "minimumAverageRatio": 0.95,
+      "maximumP95PeriodMultiplier": 1.25,
+      "maximumP99PeriodMultiplier": 2.0,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 0,
+      "requiredInputs": [
+        "touch"
+      ],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "pending-owner-approval"
+    },
+    "desktopFirefox": {
+      "label": "Desktop Firefox",
+      "tier": "best-effort",
+      "targetPresentedFps": 60,
+      "minimumAverageRatio": 0.0,
+      "maximumP95PeriodMultiplier": 99,
+      "maximumP99PeriodMultiplier": 99,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 0,
+      "minimumSoakSeconds": 0,
+      "requiredInputs": [],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "not-required"
+    },
+    "desktopSafari": {
+      "label": "Desktop Safari",
+      "tier": "best-effort",
+      "targetPresentedFps": 60,
+      "minimumAverageRatio": 0.0,
+      "maximumP95PeriodMultiplier": 99,
+      "maximumP99PeriodMultiplier": 99,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 0,
+      "minimumSoakSeconds": 0,
+      "requiredInputs": [],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "not-required"
+    },
+    "iosSafari": {
+      "label": "iOS Safari",
+      "tier": "best-effort",
+      "targetPresentedFps": 30,
+      "minimumAverageRatio": 0.0,
+      "maximumP95PeriodMultiplier": 99,
+      "maximumP99PeriodMultiplier": 99,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 0,
+      "minimumSoakSeconds": 0,
+      "requiredInputs": [],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "not-required"
+    },
+    "exploratory": {
+      "label": "Exploratory / unlisted device",
+      "tier": "exploratory",
+      "targetPresentedFps": 30,
+      "minimumAverageRatio": 0.0,
+      "maximumP95PeriodMultiplier": 99,
+      "maximumP99PeriodMultiplier": 99,
+      "longFrameThresholdMs": 100,
+      "minimumMixedWeatherSeconds": 0,
+      "minimumSoakSeconds": 0,
+      "requiredInputs": [],
+      "hardwareFloor": null,
+      "hardwareFloorStatus": "not-applicable"
+    }
+  },
+  "sessionKinds": {
+    "mixedWeather30": {
+      "minimumSecondsField": "minimumMixedWeatherSeconds",
+      "performanceThresholdsApply": true,
+      "requiredChecks": [
+        "clear-weather-driving",
+        "rain-driving",
+        "night-driving",
+        "quality-transition-observed",
+        "save-resume",
+        "offline-reload-or-explicitly-not-applicable",
+        "long-frame-review"
+      ]
+    },
+    "desktopSoak120": {
+      "minimumSecondsField": "minimumSoakSeconds",
+      "performanceThresholdsApply": true,
+      "requiredChecks": [
+        "mixed-weather",
+        "quality-transition-observed",
+        "save-resume",
+        "long-frame-review"
+      ]
+    },
+    "coldLaunch": {
+      "minimumSecondsField": null,
+      "performanceThresholdsApply": false,
+      "requiredChecks": [
+        "launch-ready-time-recorded",
+        "launch-result-reviewed"
+      ]
+    },
+    "warmLaunch": {
+      "minimumSecondsField": null,
+      "performanceThresholdsApply": false,
+      "requiredChecks": [
+        "launch-ready-time-recorded",
+        "launch-result-reviewed"
+      ]
+    },
+    "interruption": {
+      "minimumSecondsField": null,
+      "performanceThresholdsApply": false,
+      "requiredChecks": [
+        "interruption-recorded",
+        "state-restored",
+        "result-reviewed"
+      ]
+    }
+  },
+  "measurement": {
+    "frameSource": "admitted presented frames from the production frame scheduler",
+    "activePhase": "steady-driving",
+    "excludedPhases": [
+      "loading",
+      "menu",
+      "paused",
+      "shader-compilation",
+      "hidden",
+      "photo-mode",
+      "unknown"
+    ],
+    "histogram": {
+      "binWidthMs": 0.25,
+      "maximumBinnedMs": 250,
+      "overflowBin": true
+    },
+    "maximumLongFrameSamples": 500,
+    "maximumTransitionsPerType": 250,
+    "separateReporting": [
+      "loading",
+      "user-paused",
+      "shader-compilation",
+      "intentional-menu-cap",
+      "hidden-tab",
+      "context-loss-and-recovery"
+    ]
+  },
+  "physicalEvidence": {
+    "sessionSchema": "reborn-device-qualification-session-v1",
+    "bundleSchema": "reborn-device-qualification-bundle-v1",
+    "summarySchema": "reborn-device-qualification-summary-v1",
+    "storageKey": "995.reborn.qualification.v1",
+    "importsKey": "995.reborn.qualification.imports.v1",
+    "localOnly": true,
+    "networkUpload": false,
+    "explicitExportOnly": true,
+    "maximumImportedSessions": 16,
+    "attestationRequired": true,
+    "requiredAttestationFields": [
+      "reviewer",
+      "deviceModel",
+      "osVersion",
+      "browserVersion",
+      "physicalDevice"
+    ],
+    "syntheticEvidenceMayClosePhysicalGate": false
+  },
+  "qualificationClosure": {
+    "J02": [
+      "owner approves exact required profiles and hardware floors",
+      "support and performance thresholds remain pinned in the exact candidate"
+    ],
+    "J03": [
+      "qualifying 30-minute mixed-weather session on every required profile",
+      "qualifying two-hour desktop soak",
+      "cold and warm launch records on every required profile",
+      "required interruption tests",
+      "every steady-driving frame over 100 ms reviewed",
+      "physical-device attestations present",
+      "exact candidate runtime matches every record"
+    ]
+  },
+  "claims": {
+    "J01EngineeringComplete": true,
+    "J02OwnerApproved": false,
+    "J03PhysicalEvidenceComplete": false,
+    "ownerVisualApproval": false,
+    "ownerDrivingApproval": false,
+    "physicalDeviceCertification": false,
+    "rc": false,
+    "ga": false
+  }
+}

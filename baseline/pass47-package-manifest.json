@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 47,
+  "build": 56,
+  "runtime": "0.53.0-player-flow-p056",
+  "inputFilename": "REBORN-PASS-47-PLAYER-FLOW-FULL-WEBSITE.zip",
+  "inputSha256": "6b53a79eb1161ccea2ade0843e3336557fbd4dcbed0b1d3075629cd883edd2f9",
+  "inputBytes": 20969771,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-47-PLAYER-FLOW-Standalone.zip",
+    "sha256": "cb3108c5eefcacdca60ea02e0d4fac5349d8268e42b7074db50e67de4cadc348",
+    "bytes": 9903600
+  },
+  "evidenceSha256": "56fcb7dbca01ddf34b994d55cdf287bf6d8dbed9e01fe78490a951a586e9e57c",
+  "verificationSha256": "1457686cb539e20b959352b37844a71f8d95932f266b8c1be43dff25a94ed881",
+  "playIndexSha256": "0b6964e0263698a0815d55a632bbc4a21ae9c42530d9f962bcd20eba5a70b83b",
+  "sourceTreeSha256": "dd5f58220f7e020efb1fbd3ab590389b39f7862103af1b73a4532b2dda53ff59",
+  "note": "Hashes identify the exact Pass 47 package used as the Pass 48 source baseline."
+}

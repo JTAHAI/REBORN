@@ -1,0 +1,4431 @@
+{
+  "schema": "reborn-mkiv-component-oracle-v1",
+  "project": "99½ REBORN",
+  "purpose": "Independent expected manifest for the reviewed MkIV source components; this proves structural presence, not owner visual approval.",
+  "source": {
+    "path": "assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb",
+    "bytes": 13367496,
+    "sha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+    "glbVersion": 2
+  },
+  "contract": {
+    "axisMap": "source (X lateral, Y longitudinal, Z vertical) -> game (X, Z-0.134, Y)",
+    "componentOrder": [
+      "BoraVR6_body",
+      "BoraVR6_bumper_F",
+      "BoraVR6_bumper_R",
+      "BoraVR6_door_RL",
+      "BoraVR6_door_RR",
+      "BoraVR6_door_FL",
+      "BoraVR6_door_FR",
+      "BoraVR6_roof_plain",
+      "BoraVR6_trunk",
+      "BoraVR6_windshield",
+      "BoraVR6_hood",
+      "BoraVR6_doorglass_FL",
+      "BoraVR6_doorglass_FR",
+      "BoraVR6_doorglass_RL",
+      "BoraVR6_doorglass_RR",
+      "BoraVR6_headlightframe_L",
+      "BoraVR6_headlightframe_R",
+      "BoraVR6_taillightframe_L",
+      "BoraVR6_taillightframe_R",
+      "BoraVR6_taillightglass_L",
+      "BoraVR6_taillightglass_R",
+      "BoraVR6_mirror_L",
+      "BoraVR6_mirror_R",
+      "BoraVR6_fender_L",
+      "BoraVR6_fender_R",
+      "BoraVR6_dno",
+      "BoraVR6_interior",
+      "BoraVR6_backlight",
+      "BoraVR6_headlightglass_L",
+      "BoraVR6_headlightglass_R"
+    ],
+    "criticalComponents": [
+      "BoraVR6_backlight",
+      "BoraVR6_body",
+      "BoraVR6_bumper_F",
+      "BoraVR6_bumper_R",
+      "BoraVR6_door_FL",
+      "BoraVR6_door_FR",
+      "BoraVR6_door_RL",
+      "BoraVR6_door_RR",
+      "BoraVR6_fender_L",
+      "BoraVR6_fender_R",
+      "BoraVR6_hood",
+      "BoraVR6_roof_plain",
+      "BoraVR6_trunk",
+      "BoraVR6_windshield"
+    ],
+    "symmetryPairs": [
+      [
+        "BoraVR6_door_FL",
+        "BoraVR6_door_FR"
+      ],
+      [
+        "BoraVR6_door_RL",
+        "BoraVR6_door_RR"
+      ],
+      [
+        "BoraVR6_doorglass_FL",
+        "BoraVR6_doorglass_FR"
+      ],
+      [
+        "BoraVR6_doorglass_RL",
+        "BoraVR6_doorglass_RR"
+      ],
+      [
+        "BoraVR6_headlightframe_L",
+        "BoraVR6_headlightframe_R"
+      ],
+      [
+        "BoraVR6_headlightglass_L",
+        "BoraVR6_headlightglass_R"
+      ],
+      [
+        "BoraVR6_taillightframe_L",
+        "BoraVR6_taillightframe_R"
+      ],
+      [
+        "BoraVR6_taillightglass_L",
+        "BoraVR6_taillightglass_R"
+      ],
+      [
+        "BoraVR6_mirror_L",
+        "BoraVR6_mirror_R"
+      ],
+      [
+        "BoraVR6_fender_L",
+        "BoraVR6_fender_R"
+      ]
+    ],
+    "excluded": [
+      {
+        "component": "BoraVR6_trunk",
+        "nodeIndex": 158,
+        "meshIndex": 96,
+        "reason": "Bora trunk badge omitted for Jetta identity"
+      }
+    ],
+    "expectedMaterialBatchesAfterRuntimeMerge": 6
+  },
+  "totals": {
+    "componentCount": 30,
+    "sourcePrimitiveCount": 107,
+    "vertexCount": 120933,
+    "triangleCount": 147954,
+    "gameBounds": {
+      "min": [
+        -1.064321,
+        -0.028371,
+        -2.231049
+      ],
+      "max": [
+        1.064321,
+        1.410393,
+        2.322142
+      ]
+    }
+  },
+  "components": [
+    {
+      "id": "BoraVR6_body",
+      "critical": true,
+      "primitiveCount": 5,
+      "vertexCount": 11728,
+      "triangleCount": 13886,
+      "gameBounds": {
+        "min": [
+          -0.900148,
+          0.000601,
+          -1.239057
+        ],
+        "max": [
+          0.900148,
+          1.410393,
+          2.278455
+        ]
+      },
+      "componentSha256": "c2a38c5413067826ae8c462a9c77cc19eb821a8805870103a855b317db4b7ae7",
+      "primitives": [
+        {
+          "nodeIndex": 176,
+          "nodeName": "etk800-material",
+          "meshIndex": 110,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 546,
+          "normalAccessor": 547,
+          "indexAccessor": 550,
+          "vertexCount": 4348,
+          "indexCount": 13194,
+          "triangleCount": 4398,
+          "gameBounds": {
+            "min": [
+              -0.763291,
+              0.710075,
+              -1.239057
+            ],
+            "max": [
+              0.763291,
+              1.410393,
+              1.82949
+            ]
+          },
+          "geometrySha256": "8a9fffa29b78fc983928559723a940398f8871e122d9dbe2a18161e3444c0b1e",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_body",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 111,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 551,
+          "normalAccessor": 552,
+          "indexAccessor": 555,
+          "vertexCount": 5026,
+          "indexCount": 23391,
+          "triangleCount": 7797,
+          "gameBounds": {
+            "min": [
+              -0.900148,
+              0.000601,
+              -0.982575
+            ],
+            "max": [
+              0.900148,
+              1.292794,
+              2.167544
+            ]
+          },
+          "geometrySha256": "aef9350e70b3514495534a5e79f0f57241ea8f400fa655d610f3245486f7bdd4",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_body",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 178,
+          "nodeName": "BoraVR6_nodamage-material",
+          "meshIndex": 112,
+          "meshName": "BoraVR6_nodamage-material",
+          "primitiveIndex": 0,
+          "materialIndex": 16,
+          "materialName": "BoraVR6_nodamage",
+          "positionAccessor": 556,
+          "normalAccessor": 557,
+          "indexAccessor": 560,
+          "vertexCount": 140,
+          "indexCount": 381,
+          "triangleCount": 127,
+          "gameBounds": {
+            "min": [
+              -0.634589,
+              0.321315,
+              1.718077
+            ],
+            "max": [
+              0.634589,
+              0.917406,
+              2.222121
+            ]
+          },
+          "geometrySha256": "b166d9a376750df86786ab54cc683568ae47b1e0cb91d5b2faac0c43f8340d3b",
+          "lineage": [
+            "BoraVR6_nodamage-material",
+            "BoraVR6_body",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 179,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 113,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 561,
+          "normalAccessor": 562,
+          "indexAccessor": 565,
+          "vertexCount": 1220,
+          "indexCount": 2844,
+          "triangleCount": 948,
+          "gameBounds": {
+            "min": [
+              -0.876999,
+              0.095576,
+              -0.986085
+            ],
+            "max": [
+              0.876999,
+              1.256774,
+              2.201009
+            ]
+          },
+          "geometrySha256": "f3c56b47e3406dc6c6ac3abb60f5277922b2df04abdc7fa7bb6137eb5467ba18",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_body",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 180,
+          "nodeName": "BoraVR6_frame-material",
+          "meshIndex": 114,
+          "meshName": "BoraVR6_frame-material",
+          "primitiveIndex": 0,
+          "materialIndex": 25,
+          "materialName": "BoraVR6_frame",
+          "positionAccessor": 566,
+          "normalAccessor": 567,
+          "indexAccessor": 570,
+          "vertexCount": 994,
+          "indexCount": 1848,
+          "triangleCount": 616,
+          "gameBounds": {
+            "min": [
+              -0.803412,
+              0.111411,
+              1.653691
+            ],
+            "max": [
+              0.803411,
+              0.454179,
+              2.278455
+            ]
+          },
+          "geometrySha256": "f1c2b411855b049e9c937d714b85bdb24aa68b1cede36831d5e1d7d64a0eba8c",
+          "lineage": [
+            "BoraVR6_frame-material",
+            "BoraVR6_body",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_bumper_F",
+      "critical": true,
+      "primitiveCount": 4,
+      "vertexCount": 15229,
+      "triangleCount": 21842,
+      "gameBounds": {
+        "min": [
+          -0.882532,
+          -0.028371,
+          -2.231049
+        ],
+        "max": [
+          0.882533,
+          0.553965,
+          -1.595871
+        ]
+      },
+      "componentSha256": "667b064436b0da20b5f5eff7a9b0d409f0056ce3f3a6b31190daa42ef39f6d6a",
+      "primitives": [
+        {
+          "nodeIndex": 138,
+          "nodeName": "etk800-material",
+          "meshIndex": 79,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 413,
+          "normalAccessor": 414,
+          "indexAccessor": 416,
+          "vertexCount": 4756,
+          "indexCount": 17436,
+          "triangleCount": 5812,
+          "gameBounds": {
+            "min": [
+              -0.831492,
+              -0.028371,
+              -2.205325
+            ],
+            "max": [
+              0.831493,
+              0.19867,
+              -1.698393
+            ]
+          },
+          "geometrySha256": "6d8ebc112ff8dc5a48b8dd6952a1a5c40d194030c78cf02025cd0f806618d1c8",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_bumper_F",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 139,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 80,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 417,
+          "normalAccessor": 418,
+          "indexAccessor": 420,
+          "vertexCount": 9024,
+          "indexCount": 44076,
+          "triangleCount": 14692,
+          "gameBounds": {
+            "min": [
+              -0.882532,
+              0.09359,
+              -2.231049
+            ],
+            "max": [
+              0.882533,
+              0.553965,
+              -1.595871
+            ]
+          },
+          "geometrySha256": "2d841cefa27fdd2f6f265c306268de5664dcc23dbeb5d58cebac1f752bf8e4ba",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_bumper_F",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 140,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 81,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 421,
+          "normalAccessor": 422,
+          "indexAccessor": 424,
+          "vertexCount": 646,
+          "indexCount": 1932,
+          "triangleCount": 644,
+          "gameBounds": {
+            "min": [
+              -0.833485,
+              0.318501,
+              -1.855828
+            ],
+            "max": [
+              0.833486,
+              0.352733,
+              -1.729463
+            ]
+          },
+          "geometrySha256": "b4868ba4f29f1f6e9d52cb09ac5411737553a5cd3cf4ac45065b4be4bf0eb931",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_bumper_F",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 141,
+          "nodeName": "BoraVR6_nodamage-material",
+          "meshIndex": 82,
+          "meshName": "BoraVR6_nodamage-material",
+          "primitiveIndex": 0,
+          "materialIndex": 16,
+          "materialName": "BoraVR6_nodamage",
+          "positionAccessor": 425,
+          "normalAccessor": 426,
+          "indexAccessor": 428,
+          "vertexCount": 803,
+          "indexCount": 2082,
+          "triangleCount": 694,
+          "gameBounds": {
+            "min": [
+              -0.06978,
+              0.422754,
+              -2.192378
+            ],
+            "max": [
+              0.06978,
+              0.548651,
+              -2.116764
+            ]
+          },
+          "geometrySha256": "5c3582e8a404ca81dc34ef525714281821be9d40fb4b4fb0e58b5f92dfad553f",
+          "lineage": [
+            "BoraVR6_nodamage-material",
+            "BoraVR6_bumper_F",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_bumper_R",
+      "critical": true,
+      "primitiveCount": 2,
+      "vertexCount": 7368,
+      "triangleCount": 12674,
+      "gameBounds": {
+        "min": [
+          -0.887893,
+          0.029075,
+          1.547453
+        ],
+        "max": [
+          0.887893,
+          0.51084,
+          2.322142
+        ]
+      },
+      "componentSha256": "be9613cf53776daeaf1953cdb2023cad3f5cf6ec1611900aabcac4001497abd2",
+      "primitives": [
+        {
+          "nodeIndex": 192,
+          "nodeName": "etk800-material",
+          "meshIndex": 123,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 603,
+          "normalAccessor": 604,
+          "indexAccessor": 606,
+          "vertexCount": 1936,
+          "indexCount": 9774,
+          "triangleCount": 3258,
+          "gameBounds": {
+            "min": [
+              -0.830377,
+              0.029075,
+              1.66878
+            ],
+            "max": [
+              0.830377,
+              0.187314,
+              2.281499
+            ]
+          },
+          "geometrySha256": "f138aa484df8056d520ad3e66d0f90ac865670ae1088336dbd43028ad9c18a4b",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_bumper_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 124,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 607,
+          "normalAccessor": 608,
+          "indexAccessor": 610,
+          "vertexCount": 5432,
+          "indexCount": 28248,
+          "triangleCount": 9416,
+          "gameBounds": {
+            "min": [
+              -0.887893,
+              0.167298,
+              1.547453
+            ],
+            "max": [
+              0.887893,
+              0.51084,
+              2.322142
+            ]
+          },
+          "geometrySha256": "6329ec5ac8863e0487e199beb3619be23a11ad4d5181ba140d7be9b3d5705f77",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_bumper_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_door_RL",
+      "critical": true,
+      "primitiveCount": 7,
+      "vertexCount": 6078,
+      "triangleCount": 8425,
+      "gameBounds": {
+        "min": [
+          0.531884,
+          0.103786,
+          0.215077
+        ],
+        "max": [
+          0.87905,
+          1.258671,
+          1.336203
+        ]
+      },
+      "componentSha256": "31f1a90a2db61f128110ca3e1a8ece876bb088194bcbe481a74071ae95980729",
+      "primitives": [
+        {
+          "nodeIndex": 130,
+          "nodeName": "etk800-material",
+          "meshIndex": 72,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 385,
+          "normalAccessor": 386,
+          "indexAccessor": 388,
+          "vertexCount": 1088,
+          "indexCount": 3750,
+          "triangleCount": 1250,
+          "gameBounds": {
+            "min": [
+              0.598197,
+              0.754252,
+              0.315635
+            ],
+            "max": [
+              0.816101,
+              1.209279,
+              1.283517
+            ]
+          },
+          "geometrySha256": "30021c01fb5be04913eca0adcf084d351f90ecfb82db8798b5c49087a28e9c79",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 131,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 73,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 389,
+          "normalAccessor": 390,
+          "indexAccessor": 392,
+          "vertexCount": 3965,
+          "indexCount": 18288,
+          "triangleCount": 6096,
+          "gameBounds": {
+            "min": [
+              0.531884,
+              0.103786,
+              0.215077
+            ],
+            "max": [
+              0.87905,
+              1.258671,
+              1.336203
+            ]
+          },
+          "geometrySha256": "30791f10e5cda9452a19863f992c0fe20560ebe94532cf13d933236a4b7b717e",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 132,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 74,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 393,
+          "normalAccessor": 394,
+          "indexAccessor": 396,
+          "vertexCount": 55,
+          "indexCount": 75,
+          "triangleCount": 25,
+          "gameBounds": {
+            "min": [
+              0.791234,
+              0.767963,
+              0.347847
+            ],
+            "max": [
+              0.796963,
+              0.778789,
+              0.353641
+            ]
+          },
+          "geometrySha256": "85e358aa9332694aeb023d0e1b26fc38632ba431d86e11c66b5c5dcba13fcbc5",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 133,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 75,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 397,
+          "normalAccessor": 398,
+          "indexAccessor": 400,
+          "vertexCount": 220,
+          "indexCount": 585,
+          "triangleCount": 195,
+          "gameBounds": {
+            "min": [
+              0.602099,
+              0.193386,
+              0.318437
+            ],
+            "max": [
+              0.805803,
+              1.185144,
+              0.572494
+            ]
+          },
+          "geometrySha256": "e0a65ce5690ebdceda10fc4ce5d75517708b4f0cc81a987d54998e9c69090779",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 134,
+          "nodeName": "BoraVR6_chrome-material",
+          "meshIndex": 76,
+          "meshName": "BoraVR6_chrome-material",
+          "primitiveIndex": 0,
+          "materialIndex": 9,
+          "materialName": "BoraVR6_chrome",
+          "positionAccessor": 401,
+          "normalAccessor": 402,
+          "indexAccessor": 404,
+          "vertexCount": 71,
+          "indexCount": 147,
+          "triangleCount": 49,
+          "gameBounds": {
+            "min": [
+              0.750072,
+              0.717061,
+              0.41457
+            ],
+            "max": [
+              0.77022,
+              0.756671,
+              0.482784
+            ]
+          },
+          "geometrySha256": "ef4da9414ed107ab0d6edd3698f43b5fcdcc7ec94eaae5fd9b9d42e917bca607",
+          "lineage": [
+            "BoraVR6_chrome-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 135,
+          "nodeName": "BoraVR6_salon-material",
+          "meshIndex": 77,
+          "meshName": "BoraVR6_salon-material",
+          "primitiveIndex": 0,
+          "materialIndex": 10,
+          "materialName": "BoraVR6_salon",
+          "positionAccessor": 405,
+          "normalAccessor": 406,
+          "indexAccessor": 408,
+          "vertexCount": 106,
+          "indexCount": 429,
+          "triangleCount": 143,
+          "gameBounds": {
+            "min": [
+              0.732182,
+              0.687277,
+              0.308539
+            ],
+            "max": [
+              0.805803,
+              0.797653,
+              1.270334
+            ]
+          },
+          "geometrySha256": "44e569ef171271ab1fb8336ba1bb658383f7ad6a927e8d9245d4af220fe17e0c",
+          "lineage": [
+            "BoraVR6_salon-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 136,
+          "nodeName": "BoraVR6_salon3-material",
+          "meshIndex": 78,
+          "meshName": "BoraVR6_salon3-material",
+          "primitiveIndex": 0,
+          "materialIndex": 11,
+          "materialName": "BoraVR6_salon3",
+          "positionAccessor": 409,
+          "normalAccessor": 410,
+          "indexAccessor": 412,
+          "vertexCount": 573,
+          "indexCount": 2001,
+          "triangleCount": 667,
+          "gameBounds": {
+            "min": [
+              0.699113,
+              0.144978,
+              0.297846
+            ],
+            "max": [
+              0.786485,
+              0.795686,
+              1.275792
+            ]
+          },
+          "geometrySha256": "18f1b4820cb746226ed3cd4351138aa8811ec736093b8e0408138a65c1c121fd",
+          "lineage": [
+            "BoraVR6_salon3-material",
+            "BoraVR6_door_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_door_RR",
+      "critical": true,
+      "primitiveCount": 7,
+      "vertexCount": 6038,
+      "triangleCount": 8395,
+      "gameBounds": {
+        "min": [
+          -0.87905,
+          0.103786,
+          0.215076
+        ],
+        "max": [
+          -0.531884,
+          1.258671,
+          1.336203
+        ]
+      },
+      "componentSha256": "8a8695892ad6c6ff00daf02f92d4ec00cb6ea741f86563239664c67cde75b7d3",
+      "primitives": [
+        {
+          "nodeIndex": 182,
+          "nodeName": "etk800-material",
+          "meshIndex": 115,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 571,
+          "normalAccessor": 572,
+          "indexAccessor": 574,
+          "vertexCount": 1088,
+          "indexCount": 3750,
+          "triangleCount": 1250,
+          "gameBounds": {
+            "min": [
+              -0.816101,
+              0.754252,
+              0.315635
+            ],
+            "max": [
+              -0.598197,
+              1.209279,
+              1.283517
+            ]
+          },
+          "geometrySha256": "52e62632e01614a93e52053efba164c362bc328212a889c3b1b027afc481932f",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 183,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 116,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 575,
+          "normalAccessor": 576,
+          "indexAccessor": 578,
+          "vertexCount": 3940,
+          "indexCount": 18198,
+          "triangleCount": 6066,
+          "gameBounds": {
+            "min": [
+              -0.87905,
+              0.103786,
+              0.215076
+            ],
+            "max": [
+              -0.531884,
+              1.258671,
+              1.336203
+            ]
+          },
+          "geometrySha256": "a2cbf2b1b91fcea4d304d0192191928a83f56deba768ca6569b7e041bfe2d3cc",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 184,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 117,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 579,
+          "normalAccessor": 580,
+          "indexAccessor": 582,
+          "vertexCount": 51,
+          "indexCount": 75,
+          "triangleCount": 25,
+          "gameBounds": {
+            "min": [
+              -0.796782,
+              0.767992,
+              0.347855
+            ],
+            "max": [
+              -0.791053,
+              0.778776,
+              0.353643
+            ]
+          },
+          "geometrySha256": "aaf9f534863a3010eb7803089a52b36c6cead1e82671732bd72a4495d239b976",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 185,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 118,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 583,
+          "normalAccessor": 584,
+          "indexAccessor": 586,
+          "vertexCount": 215,
+          "indexCount": 585,
+          "triangleCount": 195,
+          "gameBounds": {
+            "min": [
+              -0.805621,
+              0.193386,
+              0.318487
+            ],
+            "max": [
+              -0.602299,
+              1.185144,
+              0.572494
+            ]
+          },
+          "geometrySha256": "f0ad1ecb94bf3e199fbbefab3b6d5dcecddf17b8c83f701c9685b785d1c5370e",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "BoraVR6_chrome-material",
+          "meshIndex": 119,
+          "meshName": "BoraVR6_chrome-material",
+          "primitiveIndex": 0,
+          "materialIndex": 9,
+          "materialName": "BoraVR6_chrome",
+          "positionAccessor": 587,
+          "normalAccessor": 588,
+          "indexAccessor": 590,
+          "vertexCount": 62,
+          "indexCount": 138,
+          "triangleCount": 46,
+          "gameBounds": {
+            "min": [
+              -0.770541,
+              0.717037,
+              0.414547
+            ],
+            "max": [
+              -0.750395,
+              0.756671,
+              0.48274
+            ]
+          },
+          "geometrySha256": "4f2edf79d8a833c7d8b8f440f9560f6603337ca8cef80c938bedee9402a930b5",
+          "lineage": [
+            "BoraVR6_chrome-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 187,
+          "nodeName": "BoraVR6_salon-material",
+          "meshIndex": 120,
+          "meshName": "BoraVR6_salon-material",
+          "primitiveIndex": 0,
+          "materialIndex": 10,
+          "materialName": "BoraVR6_salon",
+          "positionAccessor": 591,
+          "normalAccessor": 592,
+          "indexAccessor": 594,
+          "vertexCount": 106,
+          "indexCount": 429,
+          "triangleCount": 143,
+          "gameBounds": {
+            "min": [
+              -0.805621,
+              0.687276,
+              0.308586
+            ],
+            "max": [
+              -0.732001,
+              0.797653,
+              1.270334
+            ]
+          },
+          "geometrySha256": "5441f255aa564aa53f66acf4648344cd9115fb8c9ea70bf15e334945eb042ef1",
+          "lineage": [
+            "BoraVR6_salon-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 188,
+          "nodeName": "BoraVR6_salon3-material",
+          "meshIndex": 121,
+          "meshName": "BoraVR6_salon3-material",
+          "primitiveIndex": 0,
+          "materialIndex": 11,
+          "materialName": "BoraVR6_salon3",
+          "positionAccessor": 595,
+          "normalAccessor": 596,
+          "indexAccessor": 598,
+          "vertexCount": 576,
+          "indexCount": 2010,
+          "triangleCount": 670,
+          "gameBounds": {
+            "min": [
+              -0.786304,
+              0.144978,
+              0.297846
+            ],
+            "max": [
+              -0.699409,
+              0.795686,
+              1.276566
+            ]
+          },
+          "geometrySha256": "deb46fae1197ce1fa198236be0330656f284e990011bb2874e764055885521df",
+          "lineage": [
+            "BoraVR6_salon3-material",
+            "BoraVR6_door_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_door_FL",
+      "critical": true,
+      "primitiveCount": 8,
+      "vertexCount": 8414,
+      "triangleCount": 10410,
+      "gameBounds": {
+        "min": [
+          0.5431,
+          0.096703,
+          -0.888053
+        ],
+        "max": [
+          0.882615,
+          1.258606,
+          0.350332
+        ]
+      },
+      "componentSha256": "541487ac1a0bda5679979072e503862af84b8dd2389139c99edbcf6b1b5fade5",
+      "primitives": [
+        {
+          "nodeIndex": 284,
+          "nodeName": "etk800-material",
+          "meshIndex": 187,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 875,
+          "normalAccessor": 876,
+          "indexAccessor": 878,
+          "vertexCount": 592,
+          "indexCount": 2436,
+          "triangleCount": 812,
+          "gameBounds": {
+            "min": [
+              0.603456,
+              0.718693,
+              -0.759361
+            ],
+            "max": [
+              0.825385,
+              1.208115,
+              0.292218
+            ]
+          },
+          "geometrySha256": "19f06d9d26f401f9fe6a6b70e6a7817f3ec4ea83caab0e631a350ea1fdcee729",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 285,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 188,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 879,
+          "normalAccessor": 880,
+          "indexAccessor": 882,
+          "vertexCount": 4545,
+          "indexCount": 18738,
+          "triangleCount": 6246,
+          "gameBounds": {
+            "min": [
+              0.5431,
+              0.096703,
+              -0.888053
+            ],
+            "max": [
+              0.882615,
+              1.258606,
+              0.350332
+            ]
+          },
+          "geometrySha256": "238fd81f0e6e8f2bc6296e95c8d2fa303db898530a5f924d58750bd97500e20e",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 286,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 189,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 883,
+          "normalAccessor": 884,
+          "indexAccessor": 886,
+          "vertexCount": 32,
+          "indexCount": 66,
+          "triangleCount": 22,
+          "gameBounds": {
+            "min": [
+              0.735391,
+              0.200769,
+              -0.035864
+            ],
+            "max": [
+              0.74915,
+              0.245589,
+              0.07646
+            ]
+          },
+          "geometrySha256": "94ca399d61111afbbef8edd0d094f8e35b8e26937919ede5312b5daf938226d3",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 287,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 190,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 887,
+          "normalAccessor": 888,
+          "indexAccessor": 890,
+          "vertexCount": 83,
+          "indexCount": 141,
+          "triangleCount": 47,
+          "gameBounds": {
+            "min": [
+              0.747333,
+              0.648671,
+              -0.43686
+            ],
+            "max": [
+              0.804461,
+              0.775972,
+              0.185705
+            ]
+          },
+          "geometrySha256": "ae6f405c6a97aa7531ffab543792e5dfb8c9596331e9bef2a0dd88d13e28807e",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 288,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 191,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 891,
+          "normalAccessor": 892,
+          "indexAccessor": 894,
+          "vertexCount": 898,
+          "indexCount": 2517,
+          "triangleCount": 839,
+          "gameBounds": {
+            "min": [
+              0.604917,
+              0.157106,
+              -0.80528
+            ],
+            "max": [
+              0.812235,
+              1.188209,
+              0.284453
+            ]
+          },
+          "geometrySha256": "0cc830a6553b76c68e25f61cf5fb549b71fff9f50510d06d209a004e5abcd377",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 289,
+          "nodeName": "BoraVR6_chrome-material",
+          "meshIndex": 192,
+          "meshName": "BoraVR6_chrome-material",
+          "primitiveIndex": 0,
+          "materialIndex": 9,
+          "materialName": "BoraVR6_chrome",
+          "positionAccessor": 895,
+          "normalAccessor": 896,
+          "indexAccessor": 898,
+          "vertexCount": 181,
+          "indexCount": 480,
+          "triangleCount": 160,
+          "gameBounds": {
+            "min": [
+              0.763353,
+              0.66461,
+              -0.409502
+            ],
+            "max": [
+              0.771682,
+              0.705133,
+              -0.333963
+            ]
+          },
+          "geometrySha256": "da5ad82893df3943a09444832b4faa8cf4ad35ac1475fb3324c8b2d2e2210b4b",
+          "lineage": [
+            "BoraVR6_chrome-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 290,
+          "nodeName": "BoraVR6_salon-material",
+          "meshIndex": 193,
+          "meshName": "BoraVR6_salon-material",
+          "primitiveIndex": 0,
+          "materialIndex": 10,
+          "materialName": "BoraVR6_salon",
+          "positionAccessor": 899,
+          "normalAccessor": 900,
+          "indexAccessor": 902,
+          "vertexCount": 153,
+          "indexCount": 648,
+          "triangleCount": 216,
+          "gameBounds": {
+            "min": [
+              0.747333,
+              0.613014,
+              -0.683115
+            ],
+            "max": [
+              0.808039,
+              0.768195,
+              0.185453
+            ]
+          },
+          "geometrySha256": "01e564094ef0ee129ddcf92d58998536fcf02557f62f59f28a7bd693a208d3bb",
+          "lineage": [
+            "BoraVR6_salon-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 291,
+          "nodeName": "BoraVR6_salon3-material",
+          "meshIndex": 194,
+          "meshName": "BoraVR6_salon3-material",
+          "primitiveIndex": 0,
+          "materialIndex": 11,
+          "materialName": "BoraVR6_salon3",
+          "positionAccessor": 903,
+          "normalAccessor": 904,
+          "indexAccessor": 906,
+          "vertexCount": 1930,
+          "indexCount": 6204,
+          "triangleCount": 2068,
+          "gameBounds": {
+            "min": [
+              0.727748,
+              0.124658,
+              -0.883421
+            ],
+            "max": [
+              0.811825,
+              0.654595,
+              0.173776
+            ]
+          },
+          "geometrySha256": "72fc7a2946ae4d2b71517f8e99d37d8bbc8cc39d388d17a4a9dfbfd1e8fd6d03",
+          "lineage": [
+            "BoraVR6_salon3-material",
+            "BoraVR6_door_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_door_FR",
+      "critical": true,
+      "primitiveCount": 8,
+      "vertexCount": 6690,
+      "triangleCount": 8724,
+      "gameBounds": {
+        "min": [
+          -0.882615,
+          0.096703,
+          -0.888053
+        ],
+        "max": [
+          -0.5431,
+          1.258606,
+          0.350331
+        ]
+      },
+      "componentSha256": "0c0ad49d3517df01c6b2e1ca3d26474090fbb76c1ab783b5246394dfa0d482e3",
+      "primitives": [
+        {
+          "nodeIndex": 143,
+          "nodeName": "etk800-material",
+          "meshIndex": 83,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 429,
+          "normalAccessor": 430,
+          "indexAccessor": 432,
+          "vertexCount": 601,
+          "indexCount": 2454,
+          "triangleCount": 818,
+          "gameBounds": {
+            "min": [
+              -0.825395,
+              0.718693,
+              -0.759361
+            ],
+            "max": [
+              -0.603456,
+              1.208115,
+              0.292218
+            ]
+          },
+          "geometrySha256": "43042ffc4a06743dad86742f01bcb8bf8723f30d4eb830ea0b1c98011de8ea52",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 144,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 84,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 433,
+          "normalAccessor": 434,
+          "indexAccessor": 436,
+          "vertexCount": 4144,
+          "indexCount": 17370,
+          "triangleCount": 5790,
+          "gameBounds": {
+            "min": [
+              -0.882615,
+              0.096703,
+              -0.888053
+            ],
+            "max": [
+              -0.5431,
+              1.258606,
+              0.350331
+            ]
+          },
+          "geometrySha256": "39b71bd9ab44802ab375303941ce52eefce710ad4de000980760053e1f2a0093",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 145,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 85,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 437,
+          "normalAccessor": 438,
+          "indexAccessor": 440,
+          "vertexCount": 36,
+          "indexCount": 66,
+          "triangleCount": 22,
+          "gameBounds": {
+            "min": [
+              -0.746414,
+              0.200594,
+              -0.035821
+            ],
+            "max": [
+              -0.733102,
+              0.24565,
+              0.076509
+            ]
+          },
+          "geometrySha256": "e2b77547b6f12b46987c44198f8aad897847bbbd326e940e46a3115915b99aba",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 146,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 86,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 441,
+          "normalAccessor": 442,
+          "indexAccessor": 444,
+          "vertexCount": 624,
+          "indexCount": 1602,
+          "triangleCount": 534,
+          "gameBounds": {
+            "min": [
+              -0.809632,
+              0.613599,
+              -0.797436
+            ],
+            "max": [
+              -0.604736,
+              1.188209,
+              0.2845
+            ]
+          },
+          "geometrySha256": "77f698b6fe77e0bdf37e9309d65dbe1882be4c71398ff407cc2f10ffb35b8a29",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 147,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 87,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 445,
+          "normalAccessor": 446,
+          "indexAccessor": 448,
+          "vertexCount": 109,
+          "indexCount": 216,
+          "triangleCount": 72,
+          "gameBounds": {
+            "min": [
+              -0.804732,
+              0.128271,
+              -0.847977
+            ],
+            "max": [
+              -0.730352,
+              0.848939,
+              0.185439
+            ]
+          },
+          "geometrySha256": "e893feb0805daec9933d950dcd562e61ec2305d9cd7245c99c7203004980f54c",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 148,
+          "nodeName": "BoraVR6_chrome-material",
+          "meshIndex": 88,
+          "meshName": "BoraVR6_chrome-material",
+          "primitiveIndex": 0,
+          "materialIndex": 9,
+          "materialName": "BoraVR6_chrome",
+          "positionAccessor": 449,
+          "normalAccessor": 450,
+          "indexAccessor": 452,
+          "vertexCount": 60,
+          "indexCount": 120,
+          "triangleCount": 40,
+          "gameBounds": {
+            "min": [
+              -0.766966,
+              0.668023,
+              -0.408929
+            ],
+            "max": [
+              -0.759576,
+              0.707721,
+              -0.333438
+            ]
+          },
+          "geometrySha256": "ddbc1dd60246051f214a301f7b3af2bb09b284f947941e97936c8ddd4cd0ea48",
+          "lineage": [
+            "BoraVR6_chrome-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 149,
+          "nodeName": "BoraVR6_salon-material",
+          "meshIndex": 89,
+          "meshName": "BoraVR6_salon-material",
+          "primitiveIndex": 0,
+          "materialIndex": 10,
+          "materialName": "BoraVR6_salon",
+          "positionAccessor": 453,
+          "normalAccessor": 454,
+          "indexAccessor": 456,
+          "vertexCount": 151,
+          "indexCount": 633,
+          "triangleCount": 211,
+          "gameBounds": {
+            "min": [
+              -0.799281,
+              0.613898,
+              -0.647352
+            ],
+            "max": [
+              -0.741861,
+              0.769698,
+              0.185439
+            ]
+          },
+          "geometrySha256": "c81b3105a3acabf46f2590421065645992b72cf815f8e4a3a0f2c410a679dbfc",
+          "lineage": [
+            "BoraVR6_salon-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 150,
+          "nodeName": "BoraVR6_salon3-material",
+          "meshIndex": 90,
+          "meshName": "BoraVR6_salon3-material",
+          "primitiveIndex": 0,
+          "materialIndex": 11,
+          "materialName": "BoraVR6_salon3",
+          "positionAccessor": 457,
+          "normalAccessor": 458,
+          "indexAccessor": 460,
+          "vertexCount": 965,
+          "indexCount": 3711,
+          "triangleCount": 1237,
+          "gameBounds": {
+            "min": [
+              -0.799051,
+              0.126839,
+              -0.886477
+            ],
+            "max": [
+              -0.716501,
+              0.65985,
+              0.176157
+            ]
+          },
+          "geometrySha256": "193e978891a41ed72b9af3f7640ce1323a5f3a2a2db2d4209ed7944e45c9d7c0",
+          "lineage": [
+            "BoraVR6_salon3-material",
+            "BoraVR6_door_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_roof_plain",
+      "critical": true,
+      "primitiveCount": 3,
+      "vertexCount": 421,
+      "triangleCount": 417,
+      "gameBounds": {
+        "min": [
+          -0.450009,
+          1.192245,
+          -0.095243
+        ],
+        "max": [
+          0.450191,
+          1.292844,
+          0.405692
+        ]
+      },
+      "componentSha256": "3a4191e298e6cabb4fcc0a26e5edee70e335d2990ea6ef8dfc7638f17c7c59f3",
+      "primitives": [
+        {
+          "nodeIndex": 152,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 91,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 461,
+          "normalAccessor": 462,
+          "indexAccessor": 464,
+          "vertexCount": 110,
+          "indexCount": 450,
+          "triangleCount": 150,
+          "gameBounds": {
+            "min": [
+              -0.447401,
+              1.25511,
+              -0.085416
+            ],
+            "max": [
+              0.447401,
+              1.292844,
+              0.392574
+            ]
+          },
+          "geometrySha256": "577eed660ee18b55b574ac5531dd6576537b5925da23d800d66665d610e19628",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_roof_plain",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 153,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 92,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 465,
+          "normalAccessor": 466,
+          "indexAccessor": 468,
+          "vertexCount": 203,
+          "indexCount": 405,
+          "triangleCount": 135,
+          "gameBounds": {
+            "min": [
+              -0.378128,
+              1.192245,
+              -0.067383
+            ],
+            "max": [
+              0.377947,
+              1.206072,
+              -0.013626
+            ]
+          },
+          "geometrySha256": "b14afb76a35b868f119710f63cd610204f29473b377bf4a96c456bcaccca63b1",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_roof_plain",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 154,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 93,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 469,
+          "normalAccessor": 470,
+          "indexAccessor": 472,
+          "vertexCount": 108,
+          "indexCount": 396,
+          "triangleCount": 132,
+          "gameBounds": {
+            "min": [
+              -0.450009,
+              1.198263,
+              -0.095243
+            ],
+            "max": [
+              0.450191,
+              1.247145,
+              0.405692
+            ]
+          },
+          "geometrySha256": "01f9856076f6903fe4b57a2e2da9dd727ef89bb768bc76cd53067667d30f6ca3",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_roof_plain",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_trunk",
+      "critical": true,
+      "primitiveCount": 3,
+      "vertexCount": 1205,
+      "triangleCount": 1846,
+      "gameBounds": {
+        "min": [
+          -0.633228,
+          0.457889,
+          1.718577
+        ],
+        "max": [
+          0.633228,
+          0.924576,
+          2.224149
+        ]
+      },
+      "componentSha256": "adf029322aa0b4519ba9793593326808a157753986f76aadea8728f02add2a03",
+      "primitives": [
+        {
+          "nodeIndex": 156,
+          "nodeName": "etk800-material",
+          "meshIndex": 94,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 473,
+          "normalAccessor": 474,
+          "indexAccessor": 476,
+          "vertexCount": 80,
+          "indexCount": 240,
+          "triangleCount": 80,
+          "gameBounds": {
+            "min": [
+              -0.051497,
+              0.744046,
+              2.188703
+            ],
+            "max": [
+              0.051497,
+              0.844169,
+              2.217448
+            ]
+          },
+          "geometrySha256": "68e3fa542ff35a7afb7f8e453fcd9fd987fd04c62ae0bfbdf8986dda1ddc5fd0",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_trunk",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 157,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 95,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 477,
+          "normalAccessor": 478,
+          "indexAccessor": 480,
+          "vertexCount": 1013,
+          "indexCount": 4956,
+          "triangleCount": 1652,
+          "gameBounds": {
+            "min": [
+              -0.633228,
+              0.457889,
+              1.718577
+            ],
+            "max": [
+              0.633228,
+              0.924576,
+              2.224149
+            ]
+          },
+          "geometrySha256": "83b36b86d0168e2b831f77368ba2e2fc58e8c4de6fdcc5cad3992223e8cbd620",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_trunk",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 159,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 97,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 485,
+          "normalAccessor": 486,
+          "indexAccessor": 488,
+          "vertexCount": 112,
+          "indexCount": 342,
+          "triangleCount": 114,
+          "gameBounds": {
+            "min": [
+              -0.633228,
+              0.457889,
+              1.718577
+            ],
+            "max": [
+              0.633228,
+              0.917404,
+              2.219533
+            ]
+          },
+          "geometrySha256": "3157b6fd78abc7a6d6aea73c7b4d6ace28e8e2a90eb53c8a11bac29fc285a113",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_trunk",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_windshield",
+      "critical": true,
+      "primitiveCount": 2,
+      "vertexCount": 229,
+      "triangleCount": 282,
+      "gameBounds": {
+        "min": [
+          -0.751013,
+          0.78087,
+          -1.073686
+        ],
+        "max": [
+          0.751013,
+          1.203439,
+          -0.274788
+        ]
+      },
+      "componentSha256": "2a409b1c884ffd1b7909ccbfef8586efa492a8984800a61715a0b8800d74dc5a",
+      "primitives": [
+        {
+          "nodeIndex": 173,
+          "nodeName": "etk800-material",
+          "meshIndex": 108,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 538,
+          "normalAccessor": 539,
+          "indexAccessor": 541,
+          "vertexCount": 116,
+          "indexCount": 348,
+          "triangleCount": 116,
+          "gameBounds": {
+            "min": [
+              -0.751013,
+              0.78087,
+              -1.073686
+            ],
+            "max": [
+              0.751013,
+              1.203439,
+              -0.274788
+            ]
+          },
+          "geometrySha256": "77e6cc5cc909dea62e926e45b823fc97ede6de3cc2acb95d254e2abb19fea500",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_windshield",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 174,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 109,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 542,
+          "normalAccessor": 543,
+          "indexAccessor": 545,
+          "vertexCount": 113,
+          "indexCount": 498,
+          "triangleCount": 166,
+          "gameBounds": {
+            "min": [
+              -0.719892,
+              0.80402,
+              -1.030314
+            ],
+            "max": [
+              0.719892,
+              1.194719,
+              -0.305797
+            ]
+          },
+          "geometrySha256": "64f05591aa736bda9828432d5f1835185a93d148c2723450bec8036c24fda4ca",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_windshield",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_hood",
+      "critical": true,
+      "primitiveCount": 2,
+      "vertexCount": 1195,
+      "triangleCount": 1962,
+      "gameBounds": {
+        "min": [
+          -0.749915,
+          0.549684,
+          -2.11679
+        ],
+        "max": [
+          0.749915,
+          0.8031,
+          -0.984167
+        ]
+      },
+      "componentSha256": "9355b1719eee87ae9b035d3008facfe51dc14eadd36ddd8c6e31c9dfa62f3248",
+      "primitives": [
+        {
+          "nodeIndex": 204,
+          "nodeName": "etk800-material",
+          "meshIndex": 132,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 639,
+          "normalAccessor": 640,
+          "indexAccessor": 642,
+          "vertexCount": 134,
+          "indexCount": 408,
+          "triangleCount": 136,
+          "gameBounds": {
+            "min": [
+              -0.749915,
+              0.549684,
+              -2.11679
+            ],
+            "max": [
+              0.749915,
+              0.798345,
+              -0.984167
+            ]
+          },
+          "geometrySha256": "94aa8498130706f36a492ec05ebce21afea57351dc0dc7760e89b7dc9d5a00cc",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_hood",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 205,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 133,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 643,
+          "normalAccessor": 644,
+          "indexAccessor": 646,
+          "vertexCount": 1061,
+          "indexCount": 5478,
+          "triangleCount": 1826,
+          "gameBounds": {
+            "min": [
+              -0.749915,
+              0.549703,
+              -2.11679
+            ],
+            "max": [
+              0.749915,
+              0.8031,
+              -0.984167
+            ]
+          },
+          "geometrySha256": "5ce4cacef7cefe3d3752de1e3a027c5ef48d736c15016c114423ab6ddd7672ec",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_hood",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_doorglass_FL",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 56,
+      "triangleCount": 66,
+      "gameBounds": {
+        "min": [
+          0.604146,
+          0.739829,
+          -0.60404
+        ],
+        "max": [
+          0.807784,
+          1.190867,
+          0.26917
+        ]
+      },
+      "componentSha256": "85399ba1758c0803a2f3ab161aa3936993cfd33308c5ac3f9f885c46a924f5b9",
+      "primitives": [
+        {
+          "nodeIndex": 217,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 140,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 671,
+          "normalAccessor": 672,
+          "indexAccessor": 674,
+          "vertexCount": 56,
+          "indexCount": 198,
+          "triangleCount": 66,
+          "gameBounds": {
+            "min": [
+              0.604146,
+              0.739829,
+              -0.60404
+            ],
+            "max": [
+              0.807784,
+              1.190867,
+              0.26917
+            ]
+          },
+          "geometrySha256": "1c333a7d2a1b4d20a72eee7a20119163b3043b0f96e2b12ac031d1543b9f44e4",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_doorglass_FL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_doorglass_FR",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 58,
+      "triangleCount": 66,
+      "gameBounds": {
+        "min": [
+          -0.807783,
+          0.739829,
+          -0.60404
+        ],
+        "max": [
+          -0.604146,
+          1.190867,
+          0.26917
+        ]
+      },
+      "componentSha256": "76032859e4350ccb9e2bad24a81f5cee2ee4fda7486b934e2c2ca805881a5bb5",
+      "primitives": [
+        {
+          "nodeIndex": 219,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 141,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 675,
+          "normalAccessor": 676,
+          "indexAccessor": 678,
+          "vertexCount": 58,
+          "indexCount": 198,
+          "triangleCount": 66,
+          "gameBounds": {
+            "min": [
+              -0.807783,
+              0.739829,
+              -0.60404
+            ],
+            "max": [
+              -0.604146,
+              1.190867,
+              0.26917
+            ]
+          },
+          "geometrySha256": "982ca1e8409ce3ef59765f8e330b5874b15cab87bcad005ec230db9ed3de8c0f",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_doorglass_FR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_doorglass_RL",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 134,
+      "triangleCount": 153,
+      "gameBounds": {
+        "min": [
+          0.598151,
+          0.770917,
+          0.337815
+        ],
+        "max": [
+          0.80363,
+          1.190808,
+          1.266193
+        ]
+      },
+      "componentSha256": "52971778445594cc17ff0009617a317f734cfcea1b35d8448f22b2162fd8360d",
+      "primitives": [
+        {
+          "nodeIndex": 221,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 142,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 679,
+          "normalAccessor": 680,
+          "indexAccessor": 682,
+          "vertexCount": 134,
+          "indexCount": 459,
+          "triangleCount": 153,
+          "gameBounds": {
+            "min": [
+              0.598151,
+              0.770917,
+              0.337815
+            ],
+            "max": [
+              0.80363,
+              1.190808,
+              1.266193
+            ]
+          },
+          "geometrySha256": "def64df6f845dd67a65abf26bc2dee40c9a245d4e4a2d112b8c102c100ac0a4c",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_doorglass_RL",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_doorglass_RR",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 134,
+      "triangleCount": 153,
+      "gameBounds": {
+        "min": [
+          -0.80363,
+          0.770917,
+          0.337815
+        ],
+        "max": [
+          -0.598151,
+          1.190808,
+          1.266191
+        ]
+      },
+      "componentSha256": "b65836ac9b7f484f41ef748a704efc0df10b884ce1756aa307cc9c17864e596a",
+      "primitives": [
+        {
+          "nodeIndex": 223,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 143,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 683,
+          "normalAccessor": 684,
+          "indexAccessor": 686,
+          "vertexCount": 134,
+          "indexCount": 459,
+          "triangleCount": 153,
+          "gameBounds": {
+            "min": [
+              -0.80363,
+              0.770917,
+              0.337815
+            ],
+            "max": [
+              -0.598151,
+              1.190808,
+              1.266191
+            ]
+          },
+          "geometrySha256": "e224ed14e6261e3b70fcaf0bd9c320bf5a1bf634472d2b7f10c4bb2f968d98c9",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_doorglass_RR",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_headlightframe_L",
+      "critical": false,
+      "primitiveCount": 5,
+      "vertexCount": 3138,
+      "triangleCount": 3518,
+      "gameBounds": {
+        "min": [
+          0.386833,
+          0.427293,
+          -2.107877
+        ],
+        "max": [
+          0.721435,
+          0.569475,
+          -1.798472
+        ]
+      },
+      "componentSha256": "174e2e27fc8659672161d4c738c065a885d03abe3a2cb194184debc475e96054",
+      "primitives": [
+        {
+          "nodeIndex": 227,
+          "nodeName": "etk800-material",
+          "meshIndex": 145,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 691,
+          "normalAccessor": 692,
+          "indexAccessor": 694,
+          "vertexCount": 56,
+          "indexCount": 156,
+          "triangleCount": 52,
+          "gameBounds": {
+            "min": [
+              0.386833,
+              0.427293,
+              -2.107877
+            ],
+            "max": [
+              0.721435,
+              0.569475,
+              -1.798472
+            ]
+          },
+          "geometrySha256": "600e01c2b72f33708f78ab8662f20406f611ca8c8e2d4301ffc8a5b5cfcf2659",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_headlightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 228,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 146,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 695,
+          "normalAccessor": 696,
+          "indexAccessor": 698,
+          "vertexCount": 1676,
+          "indexCount": 6417,
+          "triangleCount": 2139,
+          "gameBounds": {
+            "min": [
+              0.386833,
+              0.427293,
+              -2.107877
+            ],
+            "max": [
+              0.721435,
+              0.568268,
+              -1.907668
+            ]
+          },
+          "geometrySha256": "d7f900ae3c392a9daae8bc6352e440c40152f03a6804845784b0562e2ab99ee5",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_headlightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 229,
+          "nodeName": "BoraVR6_signal_L-material",
+          "meshIndex": 147,
+          "meshName": "BoraVR6_signal_L-material",
+          "primitiveIndex": 0,
+          "materialIndex": 14,
+          "materialName": "BoraVR6_signal_L",
+          "positionAccessor": 699,
+          "normalAccessor": 700,
+          "indexAccessor": 702,
+          "vertexCount": 61,
+          "indexCount": 240,
+          "triangleCount": 80,
+          "gameBounds": {
+            "min": [
+              0.448414,
+              0.503602,
+              -2.012536
+            ],
+            "max": [
+              0.501664,
+              0.55667,
+              -1.999423
+            ]
+          },
+          "geometrySha256": "8c7d85d2f58b65e7d1dc4f1d680f067ad56a702df1b2d49e6e6cebce5fc7d5ef",
+          "lineage": [
+            "BoraVR6_signal_L-material",
+            "BoraVR6_headlightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 230,
+          "nodeName": "BoraVR6_highbeam-material",
+          "meshIndex": 148,
+          "meshName": "BoraVR6_highbeam-material",
+          "primitiveIndex": 0,
+          "materialIndex": 23,
+          "materialName": "BoraVR6_highbeam",
+          "positionAccessor": 703,
+          "normalAccessor": 704,
+          "indexAccessor": 706,
+          "vertexCount": 61,
+          "indexCount": 240,
+          "triangleCount": 80,
+          "gameBounds": {
+            "min": [
+              0.436072,
+              0.438519,
+              -2.014746
+            ],
+            "max": [
+              0.493131,
+              0.495638,
+              -2.002203
+            ]
+          },
+          "geometrySha256": "61c79f8a1d2f5b6edf0b6d8e3318899d7550ac02987bbd54d9849ae7a21241cd",
+          "lineage": [
+            "BoraVR6_highbeam-material",
+            "BoraVR6_headlightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 231,
+          "nodeName": "BoraVR6_headlight-material",
+          "meshIndex": 149,
+          "meshName": "BoraVR6_headlight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 24,
+          "materialName": "BoraVR6_headlight",
+          "positionAccessor": 707,
+          "normalAccessor": 708,
+          "indexAccessor": 710,
+          "vertexCount": 1284,
+          "indexCount": 3501,
+          "triangleCount": 1167,
+          "gameBounds": {
+            "min": [
+              0.507906,
+              0.439617,
+              -1.993648
+            ],
+            "max": [
+              0.688567,
+              0.561979,
+              -1.898195
+            ]
+          },
+          "geometrySha256": "232ab448fb92381b3acf39d7d5850d79fbbf615c65efac3323bf409f84b4e17a",
+          "lineage": [
+            "BoraVR6_headlight-material",
+            "BoraVR6_headlightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_headlightframe_R",
+      "critical": false,
+      "primitiveCount": 5,
+      "vertexCount": 3132,
+      "triangleCount": 3518,
+      "gameBounds": {
+        "min": [
+          -0.721434,
+          0.427293,
+          -2.107877
+        ],
+        "max": [
+          -0.386833,
+          0.569475,
+          -1.798472
+        ]
+      },
+      "componentSha256": "f2ca2454d6bf3e5900ec3e80122fd044da7cd12fde3d2be4a1d9a6fbecfc5c25",
+      "primitives": [
+        {
+          "nodeIndex": 233,
+          "nodeName": "etk800-material",
+          "meshIndex": 150,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 711,
+          "normalAccessor": 712,
+          "indexAccessor": 714,
+          "vertexCount": 56,
+          "indexCount": 156,
+          "triangleCount": 52,
+          "gameBounds": {
+            "min": [
+              -0.721434,
+              0.427293,
+              -2.107877
+            ],
+            "max": [
+              -0.386833,
+              0.569475,
+              -1.798472
+            ]
+          },
+          "geometrySha256": "8005f1c4403d87a5b39e524c80651fec3347bfc774ed5435e707bc8e46aa44a0",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_headlightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 234,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 151,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 715,
+          "normalAccessor": 716,
+          "indexAccessor": 718,
+          "vertexCount": 1676,
+          "indexCount": 6417,
+          "triangleCount": 2139,
+          "gameBounds": {
+            "min": [
+              -0.721434,
+              0.427293,
+              -2.107877
+            ],
+            "max": [
+              -0.386833,
+              0.568268,
+              -1.907668
+            ]
+          },
+          "geometrySha256": "f5079ad26a0b2a261b29812f7aada208561b0d8c7d895da46a85f47ad2d6244a",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_headlightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 235,
+          "nodeName": "BoraVR6_signal_R-material",
+          "meshIndex": 152,
+          "meshName": "BoraVR6_signal_R-material",
+          "primitiveIndex": 0,
+          "materialIndex": 15,
+          "materialName": "BoraVR6_signal_R",
+          "positionAccessor": 719,
+          "normalAccessor": 720,
+          "indexAccessor": 722,
+          "vertexCount": 61,
+          "indexCount": 240,
+          "triangleCount": 80,
+          "gameBounds": {
+            "min": [
+              -0.501664,
+              0.503602,
+              -2.012536
+            ],
+            "max": [
+              -0.448413,
+              0.55667,
+              -1.999423
+            ]
+          },
+          "geometrySha256": "b53a19a72ddb5f2dd44f030ec961037ed0228d4d37f9fbc368b7b6f7b7fed7e3",
+          "lineage": [
+            "BoraVR6_signal_R-material",
+            "BoraVR6_headlightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 236,
+          "nodeName": "BoraVR6_highbeam-material",
+          "meshIndex": 153,
+          "meshName": "BoraVR6_highbeam-material",
+          "primitiveIndex": 0,
+          "materialIndex": 23,
+          "materialName": "BoraVR6_highbeam",
+          "positionAccessor": 723,
+          "normalAccessor": 724,
+          "indexAccessor": 726,
+          "vertexCount": 61,
+          "indexCount": 240,
+          "triangleCount": 80,
+          "gameBounds": {
+            "min": [
+              -0.49313,
+              0.438518,
+              -2.014746
+            ],
+            "max": [
+              -0.436072,
+              0.495637,
+              -2.002203
+            ]
+          },
+          "geometrySha256": "af21ce314c2fac649984dedcc88e3e1db9e6bf5e8c56ac21d1858ab3bef12f5b",
+          "lineage": [
+            "BoraVR6_highbeam-material",
+            "BoraVR6_headlightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 237,
+          "nodeName": "BoraVR6_headlight-material",
+          "meshIndex": 154,
+          "meshName": "BoraVR6_headlight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 24,
+          "materialName": "BoraVR6_headlight",
+          "positionAccessor": 727,
+          "normalAccessor": 728,
+          "indexAccessor": 730,
+          "vertexCount": 1278,
+          "indexCount": 3501,
+          "triangleCount": 1167,
+          "gameBounds": {
+            "min": [
+              -0.688566,
+              0.439617,
+              -1.993648
+            ],
+            "max": [
+              -0.507905,
+              0.561979,
+              -1.898195
+            ]
+          },
+          "geometrySha256": "41112c91a943a63d65590d931a8118913b8242295e297384c6846d006dba5c50",
+          "lineage": [
+            "BoraVR6_headlight-material",
+            "BoraVR6_headlightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_taillightframe_L",
+      "critical": false,
+      "primitiveCount": 6,
+      "vertexCount": 1199,
+      "triangleCount": 1124,
+      "gameBounds": {
+        "min": [
+          0.472501,
+          0.510207,
+          1.96329
+        ],
+        "max": [
+          0.769567,
+          0.765819,
+          2.19572
+        ]
+      },
+      "componentSha256": "dffa03c0fa3b83e85e1520e5965a67d78c9195ab8aa7b357ad20466a89452527",
+      "primitives": [
+        {
+          "nodeIndex": 239,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 155,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 731,
+          "normalAccessor": 732,
+          "indexAccessor": 734,
+          "vertexCount": 834,
+          "indexCount": 2061,
+          "triangleCount": 687,
+          "gameBounds": {
+            "min": [
+              0.472501,
+              0.510207,
+              2.003867
+            ],
+            "max": [
+              0.769567,
+              0.765819,
+              2.19572
+            ]
+          },
+          "geometrySha256": "eedd8eacd5444f89242cea53356c23529065bb218b0c9514193643fb87f5491d",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 240,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 156,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 735,
+          "normalAccessor": 736,
+          "indexAccessor": 738,
+          "vertexCount": 69,
+          "indexCount": 159,
+          "triangleCount": 53,
+          "gameBounds": {
+            "min": [
+              0.472501,
+              0.510207,
+              1.96329
+            ],
+            "max": [
+              0.769567,
+              0.765819,
+              2.194098
+            ]
+          },
+          "geometrySha256": "97bd103644cc46ce1b789bda6ef05a6e20f574f0345ed7f586f988d52b023da3",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 241,
+          "nodeName": "BoraVR6_chmsl-material",
+          "meshIndex": 157,
+          "meshName": "BoraVR6_chmsl-material",
+          "primitiveIndex": 0,
+          "materialIndex": 20,
+          "materialName": "BoraVR6_chmsl",
+          "positionAccessor": 739,
+          "normalAccessor": 740,
+          "indexAccessor": 742,
+          "vertexCount": 72,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              0.504645,
+              0.576705,
+              2.092288
+            ],
+            "max": [
+              0.6986,
+              0.631924,
+              2.160037
+            ]
+          },
+          "geometrySha256": "3ecb9cb72d05110a88ee7fa205fb2704582745d8d55f3acd4ff9dc460c87f304",
+          "lineage": [
+            "BoraVR6_chmsl-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 242,
+          "nodeName": "BoraVR6_reverselight-material",
+          "meshIndex": 158,
+          "meshName": "BoraVR6_reverselight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 21,
+          "materialName": "BoraVR6_reverselight",
+          "positionAccessor": 743,
+          "normalAccessor": 744,
+          "indexAccessor": 746,
+          "vertexCount": 79,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              0.489735,
+              0.519101,
+              2.138485
+            ],
+            "max": [
+              0.588193,
+              0.571996,
+              2.167472
+            ]
+          },
+          "geometrySha256": "33f3d4d0f0a0e085cccd2b64dd40277a0239e3394aa4aecde1ac531a7a187e62",
+          "lineage": [
+            "BoraVR6_reverselight-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 243,
+          "nodeName": "BoraVR6_taillight-material",
+          "meshIndex": 159,
+          "meshName": "BoraVR6_taillight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 22,
+          "materialName": "BoraVR6_taillight",
+          "positionAccessor": 747,
+          "normalAccessor": 748,
+          "indexAccessor": 750,
+          "vertexCount": 73,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              0.543005,
+              0.704906,
+              2.105397
+            ],
+            "max": [
+              0.676504,
+              0.759465,
+              2.149606
+            ]
+          },
+          "geometrySha256": "fc8f033e70d28c4cac9f6b4c66f520db439fbf9b6f68933a2806c89c332caf5b",
+          "lineage": [
+            "BoraVR6_taillight-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 244,
+          "nodeName": "BoraVR6_signal_L-material",
+          "meshIndex": 160,
+          "meshName": "BoraVR6_signal_L-material",
+          "primitiveIndex": 0,
+          "materialIndex": 14,
+          "materialName": "BoraVR6_signal_L",
+          "positionAccessor": 751,
+          "normalAccessor": 752,
+          "indexAccessor": 754,
+          "vertexCount": 72,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              0.524048,
+              0.63885,
+              2.104048
+            ],
+            "max": [
+              0.69502,
+              0.697834,
+              2.154412
+            ]
+          },
+          "geometrySha256": "3a262fcfed911859e0127ea4b3f76b7e9b3cf19dbfe499da3a77f72ab14824b6",
+          "lineage": [
+            "BoraVR6_signal_L-material",
+            "BoraVR6_taillightframe_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_taillightframe_R",
+      "critical": false,
+      "primitiveCount": 6,
+      "vertexCount": 1193,
+      "triangleCount": 1124,
+      "gameBounds": {
+        "min": [
+          -0.769568,
+          0.510207,
+          1.96329
+        ],
+        "max": [
+          -0.472501,
+          0.765819,
+          2.19572
+        ]
+      },
+      "componentSha256": "a9b7d15938e3ee35fbf1f4b326e5e252900ad9f7035cda6534939a8a9e195d68",
+      "primitives": [
+        {
+          "nodeIndex": 197,
+          "nodeName": "BoraVR6_lights_misc-material",
+          "meshIndex": 126,
+          "meshName": "BoraVR6_lights_misc-material",
+          "primitiveIndex": 0,
+          "materialIndex": 8,
+          "materialName": "BoraVR6_lights_misc",
+          "positionAccessor": 615,
+          "normalAccessor": 616,
+          "indexAccessor": 618,
+          "vertexCount": 828,
+          "indexCount": 2061,
+          "triangleCount": 687,
+          "gameBounds": {
+            "min": [
+              -0.769568,
+              0.510207,
+              2.003867
+            ],
+            "max": [
+              -0.472501,
+              0.765819,
+              2.19572
+            ]
+          },
+          "geometrySha256": "468deb8002e297332bb95e0bc86abe60946eece845f3f85837f18cd5ab005a9b",
+          "lineage": [
+            "BoraVR6_lights_misc-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 198,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 127,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 619,
+          "normalAccessor": 620,
+          "indexAccessor": 622,
+          "vertexCount": 69,
+          "indexCount": 159,
+          "triangleCount": 53,
+          "gameBounds": {
+            "min": [
+              -0.769568,
+              0.510207,
+              1.96329
+            ],
+            "max": [
+              -0.472501,
+              0.765819,
+              2.194098
+            ]
+          },
+          "geometrySha256": "c6ce8bc1127df654da92ad30a2b3086598f6ae22af82deae94bc238e4730bccb",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 199,
+          "nodeName": "BoraVR6_signal_R-material",
+          "meshIndex": 128,
+          "meshName": "BoraVR6_signal_R-material",
+          "primitiveIndex": 0,
+          "materialIndex": 15,
+          "materialName": "BoraVR6_signal_R",
+          "positionAccessor": 623,
+          "normalAccessor": 624,
+          "indexAccessor": 626,
+          "vertexCount": 72,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              -0.695021,
+              0.63885,
+              2.104048
+            ],
+            "max": [
+              -0.524049,
+              0.697834,
+              2.154412
+            ]
+          },
+          "geometrySha256": "c419eae375fde35b7eea86d45b1737e843a6d2f20a8e5f93a116dd8935400515",
+          "lineage": [
+            "BoraVR6_signal_R-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 200,
+          "nodeName": "BoraVR6_chmsl-material",
+          "meshIndex": 129,
+          "meshName": "BoraVR6_chmsl-material",
+          "primitiveIndex": 0,
+          "materialIndex": 20,
+          "materialName": "BoraVR6_chmsl",
+          "positionAccessor": 627,
+          "normalAccessor": 628,
+          "indexAccessor": 630,
+          "vertexCount": 72,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              -0.6986,
+              0.576704,
+              2.092288
+            ],
+            "max": [
+              -0.504645,
+              0.631924,
+              2.160037
+            ]
+          },
+          "geometrySha256": "9bfcf074c2a8d65d3827a49d4aa26b22df9b3d948cd1199a6f9c501f52bcebf5",
+          "lineage": [
+            "BoraVR6_chmsl-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 201,
+          "nodeName": "BoraVR6_reverselight-material",
+          "meshIndex": 130,
+          "meshName": "BoraVR6_reverselight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 21,
+          "materialName": "BoraVR6_reverselight",
+          "positionAccessor": 631,
+          "normalAccessor": 632,
+          "indexAccessor": 634,
+          "vertexCount": 79,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              -0.588193,
+              0.519101,
+              2.138485
+            ],
+            "max": [
+              -0.489736,
+              0.571996,
+              2.167472
+            ]
+          },
+          "geometrySha256": "2d633a3f2ffc9cb801e123d5d861c4531f9664bbe2e2a8b94103b9f67eb134a1",
+          "lineage": [
+            "BoraVR6_reverselight-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "BoraVR6_taillight-material",
+          "meshIndex": 131,
+          "meshName": "BoraVR6_taillight-material",
+          "primitiveIndex": 0,
+          "materialIndex": 22,
+          "materialName": "BoraVR6_taillight",
+          "positionAccessor": 635,
+          "normalAccessor": 636,
+          "indexAccessor": 638,
+          "vertexCount": 73,
+          "indexCount": 288,
+          "triangleCount": 96,
+          "gameBounds": {
+            "min": [
+              -0.676504,
+              0.704905,
+              2.105397
+            ],
+            "max": [
+              -0.543006,
+              0.759464,
+              2.149606
+            ]
+          },
+          "geometrySha256": "5a6115f5df34b520d56c9110ee4d0b1ce96bfd35685542460a579588ef6cf5d7",
+          "lineage": [
+            "BoraVR6_taillight-material",
+            "BoraVR6_taillightframe_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_taillightglass_L",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 358,
+      "triangleCount": 1244,
+      "gameBounds": {
+        "min": [
+          0.472489,
+          0.510213,
+          2.003823
+        ],
+        "max": [
+          0.772995,
+          0.765844,
+          2.198776
+        ]
+      },
+      "componentSha256": "276acc6624d856a437bc234a06dd58cac273af3ad343bdaf49dc5d3a3135205e",
+      "primitives": [
+        {
+          "nodeIndex": 207,
+          "nodeName": "BoraVR6_lights_glass-material",
+          "meshIndex": 134,
+          "meshName": "BoraVR6_lights_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 18,
+          "materialName": "BoraVR6_lights_glass",
+          "positionAccessor": 647,
+          "normalAccessor": 648,
+          "indexAccessor": 650,
+          "vertexCount": 358,
+          "indexCount": 3732,
+          "triangleCount": 1244,
+          "gameBounds": {
+            "min": [
+              0.472489,
+              0.510213,
+              2.003823
+            ],
+            "max": [
+              0.772995,
+              0.765844,
+              2.198776
+            ]
+          },
+          "geometrySha256": "a038376e038fe29639ec3c60c0bf111c95b405bdbe07197d31e0ffdd2a9cc744",
+          "lineage": [
+            "BoraVR6_lights_glass-material",
+            "BoraVR6_taillightglass_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_taillightglass_R",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 357,
+      "triangleCount": 1244,
+      "gameBounds": {
+        "min": [
+          -0.772995,
+          0.510213,
+          2.003823
+        ],
+        "max": [
+          -0.472489,
+          0.765844,
+          2.198776
+        ]
+      },
+      "componentSha256": "a9b08a403aa0f079211a738237da206b2f9f8896c38162e854bc847b157f3786",
+      "primitives": [
+        {
+          "nodeIndex": 255,
+          "nodeName": "BoraVR6_lights_glass-material",
+          "meshIndex": 166,
+          "meshName": "BoraVR6_lights_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 18,
+          "materialName": "BoraVR6_lights_glass",
+          "positionAccessor": 775,
+          "normalAccessor": 776,
+          "indexAccessor": 778,
+          "vertexCount": 357,
+          "indexCount": 3732,
+          "triangleCount": 1244,
+          "gameBounds": {
+            "min": [
+              -0.772995,
+              0.510213,
+              2.003823
+            ],
+            "max": [
+              -0.472489,
+              0.765844,
+              2.198776
+            ]
+          },
+          "geometrySha256": "4b7d15ff5921800399fa4007c200cc8f1cf14e61033d3895d8c517e88c271047",
+          "lineage": [
+            "BoraVR6_lights_glass-material",
+            "BoraVR6_taillightglass_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_mirror_L",
+      "critical": false,
+      "primitiveCount": 4,
+      "vertexCount": 2349,
+      "triangleCount": 2937,
+      "gameBounds": {
+        "min": [
+          0.801092,
+          0.731114,
+          -0.72005
+        ],
+        "max": [
+          1.064321,
+          0.88701,
+          -0.48926
+        ]
+      },
+      "componentSha256": "0820cc7087cc569cbcc5d24bce02f264a7e02290764514f6f1f2deb06690a88f",
+      "primitives": [
+        {
+          "nodeIndex": 257,
+          "nodeName": "etk800-material",
+          "meshIndex": 167,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 779,
+          "normalAccessor": 780,
+          "indexAccessor": 782,
+          "vertexCount": 976,
+          "indexCount": 3081,
+          "triangleCount": 1027,
+          "gameBounds": {
+            "min": [
+              0.801092,
+              0.731114,
+              -0.72005
+            ],
+            "max": [
+              1.060937,
+              0.879523,
+              -0.504521
+            ]
+          },
+          "geometrySha256": "b9b2326ee2b1605128cbc2177f6b6902b6b949e88948f76c9193befb2bc3a8fc",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_mirror_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 258,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 168,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 783,
+          "normalAccessor": 784,
+          "indexAccessor": 786,
+          "vertexCount": 1160,
+          "indexCount": 5325,
+          "triangleCount": 1775,
+          "gameBounds": {
+            "min": [
+              0.811963,
+              0.752041,
+              -0.689033
+            ],
+            "max": [
+              1.064321,
+              0.88701,
+              -0.48926
+            ]
+          },
+          "geometrySha256": "8712876d261b5a4f25aeb27bd662c1d07f85216b1836af28bc5b6ac8996199bf",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_mirror_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 259,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 169,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 787,
+          "normalAccessor": 788,
+          "indexAccessor": 790,
+          "vertexCount": 105,
+          "indexCount": 243,
+          "triangleCount": 81,
+          "gameBounds": {
+            "min": [
+              0.811963,
+              0.748378,
+              -0.688159
+            ],
+            "max": [
+              0.880947,
+              0.805907,
+              -0.588886
+            ]
+          },
+          "geometrySha256": "d22ab5d654eb108e012cbe79869818a63de8272805688b6b5dd6d06bc151dfb3",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_mirror_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 260,
+          "nodeName": "BoraVR6_mirrors-material",
+          "meshIndex": 170,
+          "meshName": "BoraVR6_mirrors-material",
+          "primitiveIndex": 0,
+          "materialIndex": 17,
+          "materialName": "BoraVR6_mirrors",
+          "positionAccessor": 791,
+          "normalAccessor": 792,
+          "indexAccessor": 794,
+          "vertexCount": 108,
+          "indexCount": 162,
+          "triangleCount": 54,
+          "gameBounds": {
+            "min": [
+              0.857809,
+              0.76787,
+              -0.581111
+            ],
+            "max": [
+              1.055336,
+              0.87629,
+              -0.505338
+            ]
+          },
+          "geometrySha256": "6e54398234cd29165b5af14ccd06c5064a95b10bc991931052f04c0cd155feec",
+          "lineage": [
+            "BoraVR6_mirrors-material",
+            "BoraVR6_mirror_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_mirror_R",
+      "critical": false,
+      "primitiveCount": 4,
+      "vertexCount": 2344,
+      "triangleCount": 2931,
+      "gameBounds": {
+        "min": [
+          -1.064321,
+          0.733877,
+          -0.72005
+        ],
+        "max": [
+          -0.801092,
+          0.88701,
+          -0.489262
+        ]
+      },
+      "componentSha256": "d8f8af4c9c5e3eb582f91877c6cbe851d4833568d44fa25c18c128f8014d6c16",
+      "primitives": [
+        {
+          "nodeIndex": 262,
+          "nodeName": "etk800-material",
+          "meshIndex": 171,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 795,
+          "normalAccessor": 796,
+          "indexAccessor": 798,
+          "vertexCount": 973,
+          "indexCount": 3063,
+          "triangleCount": 1021,
+          "gameBounds": {
+            "min": [
+              -1.060937,
+              0.733877,
+              -0.72005
+            ],
+            "max": [
+              -0.801092,
+              0.879523,
+              -0.504521
+            ]
+          },
+          "geometrySha256": "9b03196cea186596eb3c45332d4a132fede7b4b91b488ae92d7ed11d5a7403fa",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_mirror_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 263,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 172,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 799,
+          "normalAccessor": 800,
+          "indexAccessor": 802,
+          "vertexCount": 1160,
+          "indexCount": 5325,
+          "triangleCount": 1775,
+          "gameBounds": {
+            "min": [
+              -1.064321,
+              0.752041,
+              -0.689033
+            ],
+            "max": [
+              -0.811963,
+              0.88701,
+              -0.489262
+            ]
+          },
+          "geometrySha256": "32a777f0a63aa02517d59d1c6039ebda8d3f6cd656716b6d50f16c1a81430a96",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_mirror_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 264,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 173,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 803,
+          "normalAccessor": 804,
+          "indexAccessor": 806,
+          "vertexCount": 105,
+          "indexCount": 243,
+          "triangleCount": 81,
+          "gameBounds": {
+            "min": [
+              -0.880947,
+              0.748378,
+              -0.688159
+            ],
+            "max": [
+              -0.811963,
+              0.805907,
+              -0.588887
+            ]
+          },
+          "geometrySha256": "6c6a0687fa5757a38f43f718f178e755282d9d16ad3e686545f470dc871cef84",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_mirror_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 265,
+          "nodeName": "BoraVR6_mirrors-material",
+          "meshIndex": 174,
+          "meshName": "BoraVR6_mirrors-material",
+          "primitiveIndex": 0,
+          "materialIndex": 17,
+          "materialName": "BoraVR6_mirrors",
+          "positionAccessor": 807,
+          "normalAccessor": 808,
+          "indexAccessor": 810,
+          "vertexCount": 106,
+          "indexCount": 162,
+          "triangleCount": 54,
+          "gameBounds": {
+            "min": [
+              -1.055336,
+              0.76787,
+              -0.581111
+            ],
+            "max": [
+              -0.857809,
+              0.87629,
+              -0.505338
+            ]
+          },
+          "geometrySha256": "6b357cb44a5c5379ceda40621231234664dd38e575b9af30c1b7d7233e474dea",
+          "lineage": [
+            "BoraVR6_mirrors-material",
+            "BoraVR6_mirror_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_fender_L",
+      "critical": true,
+      "primitiveCount": 3,
+      "vertexCount": 6451,
+      "triangleCount": 6452,
+      "gameBounds": {
+        "min": [
+          0.706339,
+          0.11469,
+          -1.998647
+        ],
+        "max": [
+          0.898035,
+          0.823031,
+          -0.853815
+        ]
+      },
+      "componentSha256": "a24198351361c92305d8843ca6275fed799548d2cd12704e54c137cb9a6bcf64",
+      "primitives": [
+        {
+          "nodeIndex": 275,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 180,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 831,
+          "normalAccessor": 832,
+          "indexAccessor": 834,
+          "vertexCount": 2534,
+          "indexCount": 11820,
+          "triangleCount": 3940,
+          "gameBounds": {
+            "min": [
+              0.706339,
+              0.11469,
+              -1.998647
+            ],
+            "max": [
+              0.898035,
+              0.823031,
+              -0.853815
+            ]
+          },
+          "geometrySha256": "854d1c7ed939daa72fad5c70546abb5776e122aa13b16c853dd661cc512e7543",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_fender_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 276,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 181,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 835,
+          "normalAccessor": 836,
+          "indexAccessor": 838,
+          "vertexCount": 143,
+          "indexCount": 618,
+          "triangleCount": 206,
+          "gameBounds": {
+            "min": [
+              0.85621,
+              0.593754,
+              -1.011932
+            ],
+            "max": [
+              0.869826,
+              0.62638,
+              -0.922228
+            ]
+          },
+          "geometrySha256": "12852fca2165c81b4103b7c39c11250742c80478a4e343dbe60858f7812ae61a",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_fender_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 277,
+          "nodeName": "BoraVR6_signal_L-material",
+          "meshIndex": 182,
+          "meshName": "BoraVR6_signal_L-material",
+          "primitiveIndex": 0,
+          "materialIndex": 14,
+          "materialName": "BoraVR6_signal_L",
+          "positionAccessor": 839,
+          "normalAccessor": 840,
+          "indexAccessor": 842,
+          "vertexCount": 3774,
+          "indexCount": 6918,
+          "triangleCount": 2306,
+          "gameBounds": {
+            "min": [
+              0.844678,
+              0.593754,
+              -1.011932
+            ],
+            "max": [
+              0.868514,
+              0.62638,
+              -0.922228
+            ]
+          },
+          "geometrySha256": "d45c60cfb48ba2cede315f828a6e3f48f8010caf75af5e544262330422ab85df",
+          "lineage": [
+            "BoraVR6_signal_L-material",
+            "BoraVR6_fender_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_fender_R",
+      "critical": true,
+      "primitiveCount": 3,
+      "vertexCount": 6456,
+      "triangleCount": 6452,
+      "gameBounds": {
+        "min": [
+          -0.898035,
+          0.11469,
+          -1.998647
+        ],
+        "max": [
+          -0.706338,
+          0.823031,
+          -0.853815
+        ]
+      },
+      "componentSha256": "fde308ad3fa073e0c26f2841dc1018de286e9338f11894783a58418f908e8981",
+      "primitives": [
+        {
+          "nodeIndex": 271,
+          "nodeName": "BoraVR6-material",
+          "meshIndex": 177,
+          "meshName": "BoraVR6-material",
+          "primitiveIndex": 0,
+          "materialIndex": 7,
+          "materialName": "BoraVR6",
+          "positionAccessor": 819,
+          "normalAccessor": 820,
+          "indexAccessor": 822,
+          "vertexCount": 2539,
+          "indexCount": 11820,
+          "triangleCount": 3940,
+          "gameBounds": {
+            "min": [
+              -0.898035,
+              0.11469,
+              -1.998647
+            ],
+            "max": [
+              -0.706338,
+              0.823031,
+              -0.853815
+            ]
+          },
+          "geometrySha256": "2ca9d2d4432ddd76dfc54aeae66632b4187d2f1ab7119eaf4b0ddc057bc73635",
+          "lineage": [
+            "BoraVR6-material",
+            "BoraVR6_fender_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 272,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 178,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 823,
+          "normalAccessor": 824,
+          "indexAccessor": 826,
+          "vertexCount": 143,
+          "indexCount": 618,
+          "triangleCount": 206,
+          "gameBounds": {
+            "min": [
+              -0.869825,
+              0.593754,
+              -1.011932
+            ],
+            "max": [
+              -0.85621,
+              0.62638,
+              -0.922228
+            ]
+          },
+          "geometrySha256": "669f8d9a3b16fb6d77602a59eb31544e4d619b153f80e4cb71ba4d1f6a3421a7",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_fender_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 273,
+          "nodeName": "BoraVR6_signal_R-material",
+          "meshIndex": 179,
+          "meshName": "BoraVR6_signal_R-material",
+          "primitiveIndex": 0,
+          "materialIndex": 15,
+          "materialName": "BoraVR6_signal_R",
+          "positionAccessor": 827,
+          "normalAccessor": 828,
+          "indexAccessor": 830,
+          "vertexCount": 3774,
+          "indexCount": 6918,
+          "triangleCount": 2306,
+          "gameBounds": {
+            "min": [
+              -0.868514,
+              0.593754,
+              -1.011932
+            ],
+            "max": [
+              -0.844678,
+              0.62638,
+              -0.922228
+            ]
+          },
+          "geometrySha256": "1bca3350314af99adcc55bf89f93b2a60bb3d69d91f249e1b79238565c87bd7f",
+          "lineage": [
+            "BoraVR6_signal_R-material",
+            "BoraVR6_fender_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_dno",
+      "critical": false,
+      "primitiveCount": 4,
+      "vertexCount": 3551,
+      "triangleCount": 2526,
+      "gameBounds": {
+        "min": [
+          -0.889714,
+          0.024919,
+          -2.019685
+        ],
+        "max": [
+          0.880536,
+          0.828917,
+          2.129703
+        ]
+      },
+      "componentSha256": "15dfae95116eb59a6e544fbe82c939943d3f3b2ad7b82fdc238e60e5f1cbea08",
+      "primitives": [
+        {
+          "nodeIndex": 279,
+          "nodeName": "etk800-material",
+          "meshIndex": 183,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 843,
+          "normalAccessor": 844,
+          "indexAccessor": 850,
+          "vertexCount": 2405,
+          "indexCount": 5394,
+          "triangleCount": 1798,
+          "gameBounds": {
+            "min": [
+              -0.889714,
+              0.024919,
+              -2.019685
+            ],
+            "max": [
+              0.880536,
+              0.828917,
+              2.129703
+            ]
+          },
+          "geometrySha256": "3fc703f4bedcc86719f759451f0160dabcf4ef2c1a17486161579b68692544a3",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_dno",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 280,
+          "nodeName": "etk_wheel_03a-material",
+          "meshIndex": 184,
+          "meshName": "etk_wheel_03a-material",
+          "primitiveIndex": 0,
+          "materialIndex": 2,
+          "materialName": "etk_wheel_03a",
+          "positionAccessor": 851,
+          "normalAccessor": 852,
+          "indexAccessor": 858,
+          "vertexCount": 116,
+          "indexCount": 504,
+          "triangleCount": 168,
+          "gameBounds": {
+            "min": [
+              -0.430411,
+              0.681653,
+              -1.426905
+            ],
+            "max": [
+              0.442335,
+              0.719356,
+              -1.394068
+            ]
+          },
+          "geometrySha256": "dd68a966881ee126b5e892edee1df75bd4b1beb697a34234e8ffe986c9fae1a6",
+          "lineage": [
+            "etk_wheel_03a-material",
+            "BoraVR6_dno",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 281,
+          "nodeName": "BoraVR6_chrome-material",
+          "meshIndex": 185,
+          "meshName": "BoraVR6_chrome-material",
+          "primitiveIndex": 0,
+          "materialIndex": 9,
+          "materialName": "BoraVR6_chrome",
+          "positionAccessor": 859,
+          "normalAccessor": 860,
+          "indexAccessor": 866,
+          "vertexCount": 758,
+          "indexCount": 1128,
+          "triangleCount": 376,
+          "gameBounds": {
+            "min": [
+              -0.504437,
+              0.673001,
+              -1.429892
+            ],
+            "max": [
+              0.51636,
+              0.700031,
+              -1.392052
+            ]
+          },
+          "geometrySha256": "046bb9837f027d0a9524362f1088473e6012c8b1502286be3aed5f224ca4c4cc",
+          "lineage": [
+            "BoraVR6_chrome-material",
+            "BoraVR6_dno",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 282,
+          "nodeName": "BoraVR6_black-material",
+          "meshIndex": 186,
+          "meshName": "BoraVR6_black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 12,
+          "materialName": "BoraVR6_black",
+          "positionAccessor": 867,
+          "normalAccessor": 868,
+          "indexAccessor": 874,
+          "vertexCount": 272,
+          "indexCount": 552,
+          "triangleCount": 184,
+          "gameBounds": {
+            "min": [
+              -0.654262,
+              0.664115,
+              -1.525025
+            ],
+            "max": [
+              0.666185,
+              0.694795,
+              -1.364784
+            ]
+          },
+          "geometrySha256": "e904ec2c40ca60280692a561095a8a1b657b0fbe4ebb58336ffce2cd83de308d",
+          "lineage": [
+            "BoraVR6_black-material",
+            "BoraVR6_dno",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_interior",
+      "critical": false,
+      "primitiveCount": 7,
+      "vertexCount": 24871,
+      "triangleCount": 24705,
+      "gameBounds": {
+        "min": [
+          -0.876555,
+          0.083292,
+          -1.073043
+        ],
+        "max": [
+          0.876555,
+          1.292779,
+          1.811505
+        ]
+      },
+      "componentSha256": "cc11e3a257000043785cb2923ff99ba15c31373d38dcc5e24eceb69ac01048f5",
+      "primitives": [
+        {
+          "nodeIndex": 165,
+          "nodeName": "etk800-material",
+          "meshIndex": 101,
+          "meshName": "etk800-material",
+          "primitiveIndex": 0,
+          "materialIndex": 6,
+          "materialName": "etk800",
+          "positionAccessor": 510,
+          "normalAccessor": 511,
+          "indexAccessor": 513,
+          "vertexCount": 1453,
+          "indexCount": 3084,
+          "triangleCount": 1028,
+          "gameBounds": {
+            "min": [
+              -0.714734,
+              0.33127,
+              -0.617642
+            ],
+            "max": [
+              0.724879,
+              0.729893,
+              -0.497191
+            ]
+          },
+          "geometrySha256": "dfab657c894f969833602d8ef2b9b2320057dcb1304f6db25b3bb375d8172ee6",
+          "lineage": [
+            "etk800-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 166,
+          "nodeName": "BoraVR6_interior-material",
+          "meshIndex": 102,
+          "meshName": "BoraVR6_interior-material",
+          "primitiveIndex": 0,
+          "materialIndex": 0,
+          "materialName": "BoraVR6_interior",
+          "positionAccessor": 514,
+          "normalAccessor": 515,
+          "indexAccessor": 517,
+          "vertexCount": 12691,
+          "indexCount": 37572,
+          "triangleCount": 12524,
+          "gameBounds": {
+            "min": [
+              -0.837286,
+              0.083292,
+              -0.999504
+            ],
+            "max": [
+              0.837513,
+              1.199354,
+              1.797139
+            ]
+          },
+          "geometrySha256": "3f14d5cb0bdad01ee861ec292d73e7621b4c500b122a38b1aaabe22d053f3a3f",
+          "lineage": [
+            "BoraVR6_interior-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 167,
+          "nodeName": "BoraVR6_interior2-material",
+          "meshIndex": 103,
+          "meshName": "BoraVR6_interior2-material",
+          "primitiveIndex": 0,
+          "materialIndex": 1,
+          "materialName": "BoraVR6_interior2",
+          "positionAccessor": 518,
+          "normalAccessor": 519,
+          "indexAccessor": 521,
+          "vertexCount": 4309,
+          "indexCount": 10572,
+          "triangleCount": 3524,
+          "gameBounds": {
+            "min": [
+              -0.876555,
+              0.083292,
+              -1.002494
+            ],
+            "max": [
+              0.876555,
+              1.292779,
+              1.811505
+            ]
+          },
+          "geometrySha256": "88ad4bd998865eb0803a6b4ed8d71bee10cd36479b7b76ea2657dc9a87cb26d9",
+          "lineage": [
+            "BoraVR6_interior2-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 168,
+          "nodeName": "BoraVR6_knopki-material",
+          "meshIndex": 104,
+          "meshName": "BoraVR6_knopki-material",
+          "primitiveIndex": 0,
+          "materialIndex": 26,
+          "materialName": "BoraVR6_knopki",
+          "positionAccessor": 522,
+          "normalAccessor": 523,
+          "indexAccessor": 525,
+          "vertexCount": 284,
+          "indexCount": 699,
+          "triangleCount": 233,
+          "gameBounds": {
+            "min": [
+              -0.101137,
+              0.354097,
+              -0.666897
+            ],
+            "max": [
+              0.683243,
+              0.799667,
+              -0.449567
+            ]
+          },
+          "geometrySha256": "c0534003f06380f7b339822ea345c3ea6c318fbc298d2d5861b6902f53bad8f0",
+          "lineage": [
+            "BoraVR6_knopki-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 169,
+          "nodeName": "BoraVR6_salon-material",
+          "meshIndex": 105,
+          "meshName": "BoraVR6_salon-material",
+          "primitiveIndex": 0,
+          "materialIndex": 10,
+          "materialName": "BoraVR6_salon",
+          "positionAccessor": 526,
+          "normalAccessor": 527,
+          "indexAccessor": 529,
+          "vertexCount": 1518,
+          "indexCount": 5964,
+          "triangleCount": 1988,
+          "gameBounds": {
+            "min": [
+              -0.74956,
+              0.527278,
+              -1.073043
+            ],
+            "max": [
+              0.749294,
+              0.865436,
+              -0.431771
+            ]
+          },
+          "geometrySha256": "c280261abda0ee0d069e68ae162500a3344a4f31d6191b3891ec9063169fd245",
+          "lineage": [
+            "BoraVR6_salon-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 170,
+          "nodeName": "BoraVR6_salon3-material",
+          "meshIndex": 106,
+          "meshName": "BoraVR6_salon3-material",
+          "primitiveIndex": 0,
+          "materialIndex": 11,
+          "materialName": "BoraVR6_salon3",
+          "positionAccessor": 530,
+          "normalAccessor": 531,
+          "indexAccessor": 533,
+          "vertexCount": 4391,
+          "indexCount": 15627,
+          "triangleCount": 5209,
+          "gameBounds": {
+            "min": [
+              -0.760095,
+              0.154803,
+              -0.838486
+            ],
+            "max": [
+              0.752684,
+              1.009631,
+              1.295563
+            ]
+          },
+          "geometrySha256": "e4f663e8b0140786e9667f4382e894fe03a8a64dc58b0da105abce37af987697",
+          "lineage": [
+            "BoraVR6_salon3-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        },
+        {
+          "nodeIndex": 171,
+          "nodeName": "black-material",
+          "meshIndex": 107,
+          "meshName": "black-material",
+          "primitiveIndex": 0,
+          "materialIndex": 3,
+          "materialName": "black",
+          "positionAccessor": 534,
+          "normalAccessor": 535,
+          "indexAccessor": 537,
+          "vertexCount": 225,
+          "indexCount": 597,
+          "triangleCount": 199,
+          "gameBounds": {
+            "min": [
+              -0.101137,
+              0.354097,
+              -0.669503
+            ],
+            "max": [
+              0.555235,
+              0.799667,
+              -0.498307
+            ]
+          },
+          "geometrySha256": "a3d93327bd96191965190336519d23e8248f5671c9b3508ae6e2a4aba3262776",
+          "lineage": [
+            "black-material",
+            "BoraVR6_interior",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_backlight",
+      "critical": true,
+      "primitiveCount": 1,
+      "vertexCount": 143,
+      "triangleCount": 218,
+      "gameBounds": {
+        "min": [
+          -0.595997,
+          0.915936,
+          1.100402
+        ],
+        "max": [
+          0.595997,
+          1.217334,
+          1.812119
+        ]
+      },
+      "componentSha256": "4471159ed34713d36a75284517fa319fc94d94889ba1951c8f06cd4f03657623",
+      "primitives": [
+        {
+          "nodeIndex": 246,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 161,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 755,
+          "normalAccessor": 756,
+          "indexAccessor": 758,
+          "vertexCount": 143,
+          "indexCount": 654,
+          "triangleCount": 218,
+          "gameBounds": {
+            "min": [
+              -0.595997,
+              0.915936,
+              1.100402
+            ],
+            "max": [
+              0.595997,
+              1.217334,
+              1.812119
+            ]
+          },
+          "geometrySha256": "e0b675815119a3ab242dc7a59a874bf1b1cfcd926edc29da8b691a856f658f8c",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_backlight",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_headlightglass_L",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 206,
+      "triangleCount": 329,
+      "gameBounds": {
+        "min": [
+          0.386849,
+          0.427182,
+          -2.110348
+        ],
+        "max": [
+          0.721366,
+          0.568251,
+          -1.922269
+        ]
+      },
+      "componentSha256": "deb09af6efa8bb832feb75e3e1c9907b8856d19fdb20fd558c8c50dcde833caf",
+      "primitives": [
+        {
+          "nodeIndex": 251,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 164,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 767,
+          "normalAccessor": 768,
+          "indexAccessor": 770,
+          "vertexCount": 206,
+          "indexCount": 987,
+          "triangleCount": 329,
+          "gameBounds": {
+            "min": [
+              0.386849,
+              0.427182,
+              -2.110348
+            ],
+            "max": [
+              0.721366,
+              0.568251,
+              -1.922269
+            ]
+          },
+          "geometrySha256": "0c8af67149c065bb34180b8186b9bbc097b7d558ae696579be36d2da109bb328",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_headlightglass_L",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BoraVR6_headlightglass_R",
+      "critical": false,
+      "primitiveCount": 1,
+      "vertexCount": 208,
+      "triangleCount": 331,
+      "gameBounds": {
+        "min": [
+          -0.721366,
+          0.427217,
+          -2.110348
+        ],
+        "max": [
+          -0.386849,
+          0.568252,
+          -1.922269
+        ]
+      },
+      "componentSha256": "2bfce3a8aff49b60bc2811438b5a4527e2544a6f63f52dbdb57eeab1ad796b51",
+      "primitives": [
+        {
+          "nodeIndex": 253,
+          "nodeName": "etk800_glass-material",
+          "meshIndex": 165,
+          "meshName": "etk800_glass-material",
+          "primitiveIndex": 0,
+          "materialIndex": 13,
+          "materialName": "etk800_glass",
+          "positionAccessor": 771,
+          "normalAccessor": 772,
+          "indexAccessor": 774,
+          "vertexCount": 208,
+          "indexCount": 993,
+          "triangleCount": 331,
+          "gameBounds": {
+            "min": [
+              -0.721366,
+              0.427217,
+              -2.110348
+            ],
+            "max": [
+              -0.386849,
+              0.568252,
+              -1.922269
+            ]
+          },
+          "geometrySha256": "7458a9536f3b3c1d89fafbef6a114fc800c295c8ef49e519426ecf3177125f1e",
+          "lineage": [
+            "etk800_glass-material",
+            "BoraVR6_headlightglass_R",
+            "Collada visual scene group",
+            "Sketchfab_model"
+          ]
+        }
+      ]
+    }
+  ]
+}

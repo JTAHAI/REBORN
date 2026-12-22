@@ -1,0 +1,47 @@
+{
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "kit": "terms-kit",
+  "route": "/terms/",
+  "status": "local static launch materials only; not legal advice; not storefront certification; not deployment",
+  "freeToPlayPromise": {
+    "noAccountRequired": true,
+    "noAds": true,
+    "noMicrotransactions": true,
+    "noPremiumCurrency": true,
+    "noCloudSaveDependency": true,
+    "noTelemetry": true
+  },
+  "playerData": "Player saves, route memories, reports and exports are local browser files/data until the player chooses to copy, download, upload or send them elsewhere.",
+  "coveredRoutes": [
+    "/terms/",
+    "/privacy/",
+    "/feedback/",
+    "/playtest/",
+    "/free-play/",
+    "/store-kit/",
+    "/creator-kit/",
+    "/launch-check/",
+    "/play/"
+  ],
+  "documents": [
+    {
+      "path": "/terms/terms-summary.md",
+      "purpose": "Plain-language terms summary draft"
+    },
+    {
+      "path": "/terms/player-guidelines.md",
+      "purpose": "Public playtest guidelines and conduct notes"
+    },
+    {
+      "path": "/terms/terms-manifest.json",
+      "purpose": "Machine-readable terms kit manifest"
+    }
+  ],
+  "limits": [
+    "This is not legal advice.",
+    "This is not a storefront approval, certification or submission.",
+    "The game remains playable pre-alpha.",
+    "The browser may clear local storage; players should export important saves."
+  ]
+}

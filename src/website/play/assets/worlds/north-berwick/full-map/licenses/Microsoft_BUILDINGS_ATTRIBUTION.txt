@@ -1,0 +1,9 @@
+Source: Microsoft GlobalMLBuildingFootprints
+Source README: https://github.com/microsoft/GlobalMLBuildingFootprints/blob/main/README.md
+Data license: Community Data License Agreement - Permissive - Version 2.0
+Microsoft README license statement: "This data is licensed by Microsoft under the CDLA Permissive 2.0."
+Full agreement is included as buildings_LICENSE.txt.
+Derived subset: footprints geometrically clipped to the supplied North Berwick, Maine municipal boundary.
+All present height values are ML estimates in meters above ground, not survey or lidar measurements.
+Index version: 2026-11-12. This date is not the imagery acquisition date.
+Processing and individual source URLs: buildings_microsoft_provenance.json

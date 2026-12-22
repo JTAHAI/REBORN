@@ -1,0 +1,362 @@
+{
+  "schema": "reborn-audio-provenance-contract-v2",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "architecture": "local-procedural-web-audio",
+  "sourcePolicy": {
+    "downloadedAudioFiles": false,
+    "runtimeAudioRequests": false,
+    "microphoneAccess": false,
+    "telemetry": false,
+    "account": false,
+    "claimExactButtercupEngineRecording": false,
+    "reason": "The exact engine and transmission remain unconfirmed. Current sound is explicitly synthesized game audio, not a recording or dynamometer model of Buttercup."
+  },
+  "noise": {
+    "generator": "mulberry32-filtered-noise-v1",
+    "seed": 995059,
+    "seconds": 2,
+    "channels": 1,
+    "deterministic": true
+  },
+  "buses": [
+    {
+      "id": "master",
+      "kind": "gain",
+      "purpose": "All game audio",
+      "source": "Web Audio API"
+    },
+    {
+      "id": "vehicle",
+      "kind": "logical",
+      "purpose": "Engine, intake, exhaust, drivetrain, road and mechanical cues",
+      "source": "Web Audio API"
+    },
+    {
+      "id": "world",
+      "kind": "logical",
+      "purpose": "Echo Roads and authored ambience",
+      "source": "Web Audio API"
+    },
+    {
+      "id": "events",
+      "kind": "logical",
+      "purpose": "Checkpoints, impacts, pickups, shifts and completion cues",
+      "source": "Web Audio API"
+    },
+    {
+      "id": "voice",
+      "kind": "logical",
+      "purpose": "Passenger/dialogue priority and future voiced cues; currently drives ducking without downloaded speech",
+      "source": "Web Audio API"
+    }
+  ],
+  "continuousLayers": [
+    {
+      "id": "engine-primary",
+      "kind": "oscillator",
+      "waveform": "sawtooth",
+      "source": "procedural",
+      "bus": "vehicle"
+    },
+    {
+      "id": "engine-sub",
+      "kind": "oscillator",
+      "waveform": "triangle",
+      "source": "procedural",
+      "bus": "vehicle"
+    },
+    {
+      "id": "engine-intake",
+      "kind": "oscillator-filter",
+      "waveform": "square",
+      "source": "procedural-load-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "engine-exhaust",
+      "kind": "oscillator-filter",
+      "waveform": "sawtooth",
+      "source": "procedural-load-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "drivetrain",
+      "kind": "oscillator",
+      "waveform": "triangle",
+      "source": "procedural-speed-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "road-asphalt",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-surface-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "road-concrete",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-surface-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "road-gravel",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-surface-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "road-grass",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-surface-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "road-wet",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-weather-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "tire-slip",
+      "kind": "seeded-buffer-noise",
+      "source": "procedural-dynamics-layer",
+      "bus": "vehicle"
+    },
+    {
+      "id": "bearing",
+      "kind": "oscillator",
+      "waveform": "sine",
+      "source": "procedural-diagnostic",
+      "bus": "vehicle"
+    },
+    {
+      "id": "charging",
+      "kind": "oscillator",
+      "waveform": "sine",
+      "source": "procedural-diagnostic",
+      "bus": "vehicle"
+    },
+    {
+      "id": "cooling",
+      "kind": "oscillator",
+      "waveform": "triangle",
+      "source": "procedural-diagnostic",
+      "bus": "vehicle"
+    },
+    {
+      "id": "clutch",
+      "kind": "oscillator",
+      "waveform": "sawtooth",
+      "source": "procedural-diagnostic",
+      "bus": "vehicle"
+    },
+    {
+      "id": "brakes",
+      "kind": "oscillator",
+      "waveform": "square",
+      "source": "procedural-diagnostic",
+      "bus": "vehicle"
+    },
+    {
+      "id": "echo-low",
+      "kind": "oscillator",
+      "waveform": "triangle",
+      "source": "procedural-memory-soundscape",
+      "bus": "world"
+    },
+    {
+      "id": "echo-mid",
+      "kind": "oscillator",
+      "waveform": "sine",
+      "source": "procedural-memory-soundscape",
+      "bus": "world"
+    },
+    {
+      "id": "echo-high",
+      "kind": "oscillator",
+      "waveform": "sine",
+      "source": "procedural-memory-soundscape",
+      "bus": "world"
+    },
+    {
+      "id": "amb-town",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-rural",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-water",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-industrial",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-night",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-rain",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-snow",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    },
+    {
+      "id": "amb-memory",
+      "kind": "seeded-noise-or-oscillator",
+      "source": "procedural-world-ambience",
+      "bus": "world"
+    }
+  ],
+  "eventCues": [
+    {
+      "id": "transform",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "pulse",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "hit",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "checkpoint",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "pickup",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "finish",
+      "source": "procedural-tone",
+      "bus": "events"
+    },
+    {
+      "id": "starter",
+      "source": "procedural-diagnostic-tone",
+      "bus": "vehicle"
+    },
+    {
+      "id": "bearing-event",
+      "source": "procedural-diagnostic-tone",
+      "bus": "vehicle"
+    },
+    {
+      "id": "cooling-event",
+      "source": "procedural-diagnostic-tone",
+      "bus": "vehicle"
+    },
+    {
+      "id": "shift-up",
+      "source": "procedural-transient",
+      "bus": "vehicle"
+    },
+    {
+      "id": "shift-down",
+      "source": "procedural-transient",
+      "bus": "vehicle"
+    },
+    {
+      "id": "surface-change",
+      "source": "procedural-transient",
+      "bus": "vehicle"
+    },
+    {
+      "id": "tire-slip-event",
+      "source": "procedural-transient",
+      "bus": "vehicle"
+    }
+  ],
+  "productionMix": {
+    "schema": "reborn-vehicle-mix-v1",
+    "fixedInputRateHz": 120,
+    "gearCount": 5,
+    "rpmRange": [
+      900,
+      6200
+    ],
+    "surfaces": [
+      "asphalt",
+      "concrete",
+      "gravel",
+      "grass"
+    ],
+    "wetLayerSeparate": true,
+    "inputs": [
+      "forwardSpeed",
+      "lateralSpeed",
+      "throttle",
+      "brake",
+      "handbrake",
+      "boosting",
+      "surface",
+      "wetness",
+      "health"
+    ],
+    "deterministicForSameInput": true,
+    "boundedOutputs": true,
+    "shiftsRequireGearTransition": true,
+    "doesNotClaimPhysicalEngineSimulation": true
+  },
+  "lifecycle": {
+    "startsAfterUserGesture": true,
+    "muteUsesGainRamp": true,
+    "drivingWithoutAudioAllowed": true,
+    "hiddenOrPausedSimulationDoesNotRequireAudio": true,
+    "contextFailureIsNonFatal": true
+  },
+  "provenance": {
+    "owner": "Justin Tahai / 99½ REBORN",
+    "implementation": "Original procedural synthesis in the packaged source",
+    "thirdPartyAudioAssets": [],
+    "licenseNote": "No third-party audio recording is distributed by this package."
+  },
+  "acceptance": {
+    "inventoryMustMatchRuntime": true,
+    "noiseMustRepeatForSameSeed": true,
+    "mixMustBeDeterministicAndBounded": true,
+    "surfaceLayersMustBeMutuallyExclusiveBeforeWetBlend": true,
+    "externalAudioFileCount": 0,
+    "physicalDeviceAudioApproval": "pending",
+    "exactCarAuthenticity": "pending-confirmed-engine-and-owner-approval",
+    "worldAmbienceContract": "reborn-ambience-mix-contract-v1"
+  },
+  "finalMix": {
+    "contract": "ambience-mix-contract.json",
+    "boundedBusGains": true,
+    "voicePriorityDucking": true,
+    "eventPriorityDucking": true,
+    "smoothedWorldWeatherTransitions": true,
+    "staleLayerClear": true,
+    "headroomDb": -3
+  }
+}

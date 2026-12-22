@@ -1,0 +1,153 @@
+{
+  "schema": "reborn-north-berwick-world-v1",
+  "id": "north-berwick-world-coherence-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "purpose": "Deterministic production-world expansion for the seven major North Berwick districts not fully covered by the five-scene Buttercup Drive presentation. It expands the actual playable hometown while preserving explicit owner and physical-device acceptance gates.",
+  "sourceWorld": {
+    "name": "North Berwick, Maine",
+    "format": "REBORN_WORLD_V2",
+    "runtimeNetworkRequired": false
+  },
+  "districtCoverage": [
+    "town-office-police",
+    "cumberland-farms",
+    "fire-department",
+    "hurd-manor",
+    "olde-woolen-mill",
+    "allards-market",
+    "mary-hurd-academy",
+    "hannaford",
+    "pratt-whitney",
+    "noble-high-school",
+    "riverside-farm-stand"
+  ],
+  "routeCoveredDistricts": [
+    "olde-woolen-mill",
+    "allards-market",
+    "hannaford",
+    "riverside-farm-stand"
+  ],
+  "expansionClusters": [
+    {
+      "id": "town-office-police",
+      "label": "Town Office / Police Department",
+      "requiredFeatures": [
+        "civic facade rhythm",
+        "entry and steps",
+        "municipal sign",
+        "flagpole",
+        "parking and practical lighting"
+      ]
+    },
+    {
+      "id": "cumberland-farms",
+      "label": "Cumberland Farms",
+      "requiredFeatures": [
+        "storefront glazing",
+        "fuel canopy",
+        "pump islands",
+        "price sign",
+        "parking and bollards"
+      ]
+    },
+    {
+      "id": "fire-department",
+      "label": "William Hill Fire Station",
+      "requiredFeatures": [
+        "apparatus bays",
+        "apron markings",
+        "station sign",
+        "response vehicles",
+        "flagpole and lighting"
+      ]
+    },
+    {
+      "id": "hurd-manor",
+      "label": "Hurd Manor / The Lady Mary Inn",
+      "requiredFeatures": [
+        "historic window rhythm",
+        "front porch",
+        "turret",
+        "grounds and hedges",
+        "driveway lighting"
+      ]
+    },
+    {
+      "id": "mary-hurd-academy",
+      "label": "Mary Hurd Academy",
+      "requiredFeatures": [
+        "classroom glazing",
+        "main entry",
+        "bus loop",
+        "parking",
+        "field edge and lighting"
+      ]
+    },
+    {
+      "id": "pratt-whitney",
+      "label": "Pratt & Whitney campus",
+      "requiredFeatures": [
+        "industrial facade",
+        "loading bays",
+        "employee parking",
+        "security gateway",
+        "campus utilities and lighting"
+      ]
+    },
+    {
+      "id": "noble-high-school",
+      "label": "Noble High School",
+      "requiredFeatures": [
+        "school facade",
+        "main entry",
+        "bus staging",
+        "athletic field",
+        "parking and campus lighting"
+      ]
+    }
+  ],
+  "tiers": {
+    "richDesktop": {
+      "minimumProps": 3000,
+      "secondaryDetailRate": 1.0,
+      "mayDropWorldCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    },
+    "balanced": {
+      "minimumProps": 1400,
+      "secondaryDetailRate": 0.42,
+      "mayDropWorldCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    },
+    "lowerMobile": {
+      "minimumProps": 300,
+      "secondaryDetailRate": 0.0,
+      "mayDropWorldCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    }
+  },
+  "truthfulness": {
+    "surveyClaim": false,
+    "scanAssetClaim": false,
+    "ownerReferenceReplacement": false,
+    "description": "District details are deterministic authored presentation layered over the existing attributed town geometry. They do not claim survey-perfect dimensions or replace future owner-supplied street-level references."
+  },
+  "acceptance": {
+    "allElevenMappedDistrictsRepresented": true,
+    "allSevenExpansionClustersPresent": true,
+    "balancedTierDeterministic": true,
+    "lowerMobilePreservesWorldCriticalObjects": true,
+    "independentPixelComparisonRequired": true
+  },
+  "approval": {
+    "engineeringCandidate": "active",
+    "ownerVisualApproval": "pending",
+    "d04OwnerAcceptance": "pending",
+    "d05WorldExpansion": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

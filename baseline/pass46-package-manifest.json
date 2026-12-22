@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 46,
+  "build": 55,
+  "runtime": "0.52.0-photo-mode-p055",
+  "inputFilename": "REBORN-PASS-46-PHOTO-MODE-FULL-WEBSITE.zip",
+  "inputSha256": "317da75d9c63ba1242f71be136c9e12ddb860eb6c63eece2e9da63e0f67adc57",
+  "inputBytes": 20923738,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-46-PHOTO-MODE-Standalone.zip",
+    "sha256": "a12fd425226a7d5ff51d99835641fcd13b5616b37e2c2c944614380f0a5dca59",
+    "bytes": 9883823
+  },
+  "evidenceSha256": "0c6b74f0ee1f21790bf02fd4bce566422070b377b499389cb40a3a314784d669",
+  "verificationSha256": "dc5fd5660ef4ebaec39cea3db089f86e9301eb4f741f238c118f13ded30789f3",
+  "playIndexSha256": "62d161c41cb94e97f1b2a1e3ea10bcec769067ae1c035cef2eba0dbea2679260",
+  "sourceTreeSha256": "ab01d252c0d7bc28b1c87114480282c935d4cfe3e308ba24bc1c61763a173f5e",
+  "note": "Hashes identify the exact Pass 46 package used as the Pass 47 source baseline."
+}

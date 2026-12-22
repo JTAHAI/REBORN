@@ -1,0 +1,26 @@
+{
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": 60,
+  "pass": 51,
+  "kit": "privacy-and-local-data",
+  "routes": [
+    "/privacy/",
+    "/local-data/",
+    "/privacy/privacy-manifest.json",
+    "/privacy/data-inventory.json"
+  ],
+  "claims": {
+    "noAccountRequired": true,
+    "noTelemetry": true,
+    "noAnalyticsSdk": true,
+    "noCloudSave": true,
+    "noAds": true,
+    "noMicrotransactions": true,
+    "manualExportsOnly": true,
+    "exactOwnedKeysOnly": true,
+    "localStorageClearForbidden": true,
+    "cacheAndSaveDeletionSeparated": true,
+    "notLegalAdvice": true
+  },
+  "contract": "reborn-data-lifecycle-contract-v1"
+}

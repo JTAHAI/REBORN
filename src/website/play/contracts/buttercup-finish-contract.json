@@ -1,0 +1,59 @@
+{
+  "schema": "reborn-buttercup-finish-contract-v1",
+  "project": "99½ REBORN",
+  "productionContractSchema": "reborn-buttercup-production-contract-v1",
+  "sourceModelSha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+  "purpose": "Finish the reviewed imported MkIV shell without replacing it, inventing owner details, or sacrificing protected geometry on lower tiers.",
+  "geometry": {
+    "protectedComponentCount": 30,
+    "runtimeMaterialBatches": 6,
+    "frontTreatment": "owner-specific front-only lower overlay",
+    "genericSedanSubstitutionAllowed": false
+  },
+  "materials": {
+    "roles": [
+      "paint",
+      "glass",
+      "headlamp",
+      "taillamp",
+      "metal",
+      "rubber"
+    ],
+    "blackPaint": "layered dielectric clearcoat; not chrome",
+    "glass": "dark tinted exterior glass with readable highlights",
+    "lamps": "clear front optics and smoked-red rear optics",
+    "sourceTextureClaim": false
+  },
+  "animation": {
+    "wheelSpinSource": "simulation-distance",
+    "steering": "speed-aware Ackermann approximation",
+    "suspension": "bounded deterministic per-wheel travel",
+    "bodyMotion": "bounded pitch, roll and heave from simulation state",
+    "inventedPanelAnimationAllowed": false
+  },
+  "qualityTiers": {
+    "richDesktop": {
+      "protectedComponentCount": 30,
+      "runtimeMaterialBatches": 6,
+      "mayDropFactoryPanels": false,
+      "mayDropFrontTreatment": false
+    },
+    "balanced": {
+      "protectedComponentCount": 30,
+      "runtimeMaterialBatches": 6,
+      "mayDropFactoryPanels": false,
+      "mayDropFrontTreatment": false
+    },
+    "lowerMobile": {
+      "protectedComponentCount": 30,
+      "runtimeMaterialBatches": 6,
+      "mayDropFactoryPanels": false,
+      "mayDropFrontTreatment": false
+    }
+  },
+  "approval": {
+    "engineeringContract": "active",
+    "ownerVisualApproval": "pending",
+    "ownerDrivingApproval": "pending"
+  }
+}

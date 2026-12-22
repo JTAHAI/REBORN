@@ -1,0 +1,303 @@
+{
+  "schema": "reborn-static-artifacts-v1",
+  "version": "pass58-historical-artifacts",
+  "description": "Historical public downloads and audit captures excluded from source control; their original labels are preserved. These files are not Pass59 acceptance evidence.",
+  "files": [
+    {
+      "path": "downloads/REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+      "bytes": 17423551,
+      "sha256": "56ccd755129fbd2afe210cd146b34c4122768060752a2f7bdaede34c58fe975c"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-clear-day--lowerMobile.png",
+      "bytes": 153041,
+      "sha256": "ca6ea45de7813161ffc8a64ed5f602c011e0296b7acf2515de1ea36b42f4e1b7"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-clear-day--richDesktop.png",
+      "bytes": 309270,
+      "sha256": "a5db9a789dde3b6aee93acaf7e579cebd228dfd5476b009b8a0ceeaee9c079fc"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-overcast-dusk--lowerMobile.png",
+      "bytes": 125578,
+      "sha256": "7672d10f6db2d7b000b6c2e013e250f6e933e8ed7eda9198aa24229f554ddeb8"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-overcast-dusk--richDesktop.png",
+      "bytes": 250271,
+      "sha256": "ed60512499c2fd12a8ee0ef9d132fa8646ec66d73f79f097a52fef094b96f634"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-rain-night--lowerMobile.png",
+      "bytes": 59322,
+      "sha256": "8c04e56c61fb3d42605cead74ca5cad41efdec847323d3aed9029fe26599a75f"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-rain-night--richDesktop.png",
+      "bytes": 123723,
+      "sha256": "00bd06625d1695f14385aa26d2b2a44d52cab3f2078607053b7f2ae2866ee6d9"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-snow-dawn--lowerMobile.png",
+      "bytes": 65414,
+      "sha256": "94048d01e8aabc197fb41fd252e22555c7f07c6743a7239395a9ed758b6af84e"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-blackwater-snow-dawn--richDesktop.png",
+      "bytes": 165123,
+      "sha256": "1fd68ce35a13bce6675146c10d8d24d9ba94b47dfd256425f174c28cf7622b1c"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-clear-day--lowerMobile.png",
+      "bytes": 132954,
+      "sha256": "8bb48d2405b660031e3b94d65e5e4274b078c60400eca0acf8fe77e6e971ac47"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-clear-day--richDesktop.png",
+      "bytes": 301555,
+      "sha256": "3cef10f40778ed9e82976af199c9dbee8daea9accfed57fe1cdae406c87ae76b"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-overcast-dusk--lowerMobile.png",
+      "bytes": 111862,
+      "sha256": "3e92469dcc9b108d1a5ca6722b85754c95562b67eb4c3890ddb900938b22c790"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-overcast-dusk--richDesktop.png",
+      "bytes": 248890,
+      "sha256": "0e35448fe20d4728e3c355650daa6410c5ade26b6ba425914bf427f1714c160c"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-rain-night--lowerMobile.png",
+      "bytes": 102098,
+      "sha256": "cc8b931e68100b9346378e03ad83276fe22f248e0f499d6071c4987a3afb1f59"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-rain-night--richDesktop.png",
+      "bytes": 237003,
+      "sha256": "8e0996425b1c9de5a9eb5cec4053fa8fab85131ff1dec8981e57900e436dc9e5"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-snow-dawn--lowerMobile.png",
+      "bytes": 95447,
+      "sha256": "ab2ea69105d177bc10620e22590e465b8c48f4c66dce449bdd6f5518c4621db2"
+    },
+    {
+      "path": "play/audit/atmosphere-captures/canvas-compatibility/atmosphere-north-snow-dawn--richDesktop.png",
+      "bytes": 190821,
+      "sha256": "fca282b034209b1514e1e5f01f1d759bd71bf0a38265eef3cf29f076fc2908fc"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-breaker-yard--lowerMobile.png",
+      "bytes": 65756,
+      "sha256": "64744575f784464da197dceb39f56a7805d7b5d47e424afea19af3492575e2a6"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-breaker-yard--richDesktop.png",
+      "bytes": 168335,
+      "sha256": "6921b1fa6dd6654a4f6ed9c0d30fc8bdbcd22d3b27bd6e6212ec283797e9bddb"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-coast-road--lowerMobile.png",
+      "bytes": 106252,
+      "sha256": "b310a5f4aeb7e190d299687ab753488c40e272c06c7384015222ce6a51b4b106"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-coast-road--richDesktop.png",
+      "bytes": 232331,
+      "sha256": "50ddf0ea67648a61da6d1c6a633acdbf79d32690ddb4201d9262e48a42977078"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-first-light--lowerMobile.png",
+      "bytes": 138902,
+      "sha256": "afd88aac253b1c68137cfb39ccfef42b7a8f13e3c9e2a00fc85a824ad43b6b19"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-first-light--richDesktop.png",
+      "bytes": 315449,
+      "sha256": "0a2a42508d1c76d9ac41c6500447b868a790c2695c7e5bb6a7ab1a15c48edb68"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-harbor-run--lowerMobile.png",
+      "bytes": 123098,
+      "sha256": "6c32c13df854178b61bda3523ed23206bf9649d8efe366cfdcd25c4aa6db5fca"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-harbor-run--richDesktop.png",
+      "bytes": 252334,
+      "sha256": "8a28fefd6ee59a5778cb2f6f5a5e92a898f754c98b5fad8af1c078201e49d0e1"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-mill-run--lowerMobile.png",
+      "bytes": 121273,
+      "sha256": "46c8c7934f1134f09b7a7939a0321e51498a5809f5549e0d7103662567018072"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-mill-run--richDesktop.png",
+      "bytes": 250850,
+      "sha256": "24afac6bce1fcdc1648f3be6270243b3e906c17bb4c342518548469a6686e1e0"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-motorworks-intro--lowerMobile.png",
+      "bytes": 129166,
+      "sha256": "58eceaa58c761069a47c1337a962f9c4a8ae3a461862a588ae55f1541649f0f6"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-motorworks-intro--richDesktop.png",
+      "bytes": 261984,
+      "sha256": "3a66d1b46a38fd82cfbf48de308624c522b84274feef65d3a89554b6d7079222"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-pursuit-alleys--lowerMobile.png",
+      "bytes": 65471,
+      "sha256": "1e06e1fd96692ab960067eae4b629333ab8defca2453083cc71919343dab9c72"
+    },
+    {
+      "path": "play/audit/blackwater-captures/canvas-compatibility/blackwater-pursuit-alleys--richDesktop.png",
+      "bytes": 140581,
+      "sha256": "8de8921123cbce40f81df3588b3ebeed71b22d4290dc4e47997256c7781652d7"
+    },
+    {
+      "path": "play/audit/fixed-captures/canvas-compatibility/driver-side.png",
+      "bytes": 187455,
+      "sha256": "5c558d78b12240ece352ba8c6aa9f8dd5a05fa9b1d30187f841dbfaa0a40e685"
+    },
+    {
+      "path": "play/audit/fixed-captures/canvas-compatibility/front-three-quarter.png",
+      "bytes": 157713,
+      "sha256": "8e5c1f711fa540dbe957f38a0b8871f73bc77d6599cf8558d36b19335fcad9c1"
+    },
+    {
+      "path": "play/audit/fixed-captures/canvas-compatibility/rear-three-quarter.png",
+      "bytes": 154450,
+      "sha256": "e9ac4320b252a62ceca62363a0c8cb3cda1181f4608c2c6233c5f9b799f1a061"
+    },
+    {
+      "path": "play/audit/fixed-captures/canvas-compatibility/roof-front.png",
+      "bytes": 194049,
+      "sha256": "a33489eba87147a1ca284ceab1064b11028eb80aff4cae7af2c68f0408fe470b"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-commercial-hannaford--lowerMobile.png",
+      "bytes": 85438,
+      "sha256": "d998ca48ce714cc7100e2d87735605a698feff9b2e88ed9ff82920b770190dcf"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-commercial-hannaford--richDesktop.png",
+      "bytes": 199209,
+      "sha256": "489b0889eca532f4254ffdf074161ed8e28d88c9da59fe880e3f43fe99c974ab"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-neighborhood-market--lowerMobile.png",
+      "bytes": 102582,
+      "sha256": "cde6f10ae66d94405d71da87efdbd1f18d9707ed875cb9d1ee693d99eb931e91"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-neighborhood-market--richDesktop.png",
+      "bytes": 237192,
+      "sha256": "4ab10c557ace33500c1cf58a265925961de29f086d180b2918fcc05e044da05b"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-return-downtown--lowerMobile.png",
+      "bytes": 117397,
+      "sha256": "cdce2734540c2844f6658294f34df3866aca9cdc9c9b87e2b3e25369880c7af3"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-return-downtown--richDesktop.png",
+      "bytes": 220837,
+      "sha256": "b85410fbe0ec9f344a2492ef228bb99c0dd80fdf9070a74f419486d0957231a1"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-rural-riverside--lowerMobile.png",
+      "bytes": 133194,
+      "sha256": "9a3fd72d7f378de9d597cdfbeb0172c8578c54405ebcc732ee48e8762ffed8dd"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-rural-riverside--richDesktop.png",
+      "bytes": 297961,
+      "sha256": "dfe285a76d93bc5ad15ae990d40a227597f122515e9f36ac516f4284c1728738"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-town-mill--lowerMobile.png",
+      "bytes": 104493,
+      "sha256": "ec0e99156c3b956c5dfc21fe3a478ac1c33cd2be5df0db5edc4eaa542cf94c41"
+    },
+    {
+      "path": "play/audit/route-captures/canvas-compatibility/slice-town-mill--richDesktop.png",
+      "bytes": 237590,
+      "sha256": "75bec24b252fb48f8c8035e976a658b33666e1106eb15fef70ba7ebf0be1f26a"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-cumberland-farms--lowerMobile.png",
+      "bytes": 101609,
+      "sha256": "4a70e3a76b4e709ccb5a8ca02093e65fd45899103baaf52135e1e5361714666c"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-cumberland-farms--richDesktop.png",
+      "bytes": 198911,
+      "sha256": "f2391e4bc4019492f8146d05e97b48f1cd21f1a994b956d99c5a9dab362d8fe1"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-fire-department--lowerMobile.png",
+      "bytes": 93905,
+      "sha256": "8abc7c7bb4c9545e8a13be430b649d020bd366ad4bec73b4b7e7e6079e4958f2"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-fire-department--richDesktop.png",
+      "bytes": 186440,
+      "sha256": "f8b0237f3bb1ccf36d8c3d52a6f345774a9f33e3858c8b15f8e5b1a3bc1ba8ed"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-hurd-manor--lowerMobile.png",
+      "bytes": 110055,
+      "sha256": "a22dc1ea0ac8b1cd40e520dfd5c17d5542131dafa6d60c83b60c53173bb5c265"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-hurd-manor--richDesktop.png",
+      "bytes": 244526,
+      "sha256": "902e5dbbf06793226df60a87a688a49464036bbcaaa71a74ffd8c071c82a8b6b"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-mary-hurd-academy--lowerMobile.png",
+      "bytes": 118592,
+      "sha256": "64ee7ceffe13333342226eccfbd7db3c38223f397a0f0661a5d19d6d4e234b9e"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-mary-hurd-academy--richDesktop.png",
+      "bytes": 244063,
+      "sha256": "9734b9e10272cb486f2fa4a2a435fadd4773c4d0fa7aa2e8462a11e8bd8f59f4"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-noble-high-school--lowerMobile.png",
+      "bytes": 58268,
+      "sha256": "cad807aaade6142947e36902b581d0eef9a0cbe46fda2f3f7544887290cc4f27"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-noble-high-school--richDesktop.png",
+      "bytes": 136473,
+      "sha256": "eaf4f29b23f247a4b5a83907ab72dde9a84f3566f1dffd312539431e56d6b3f7"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-pratt-whitney--lowerMobile.png",
+      "bytes": 99861,
+      "sha256": "0c7ac03f814d38fb6bab8ceed212cbca20d49e9ae6f0cd4d58fa0a58ba2561ff"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-pratt-whitney--richDesktop.png",
+      "bytes": 238615,
+      "sha256": "b407f89c8a5c86ee0dd9a697401f5ec29cc923991b55ef1e535d6d1edba2d8b4"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-town-office-police--lowerMobile.png",
+      "bytes": 100293,
+      "sha256": "a3902f20d296bb2224ae1d8f36083f453148b91c5424d873aa49a8d15ac62094"
+    },
+    {
+      "path": "play/audit/world-captures/canvas-compatibility/world-town-office-police--richDesktop.png",
+      "bytes": 206974,
+      "sha256": "c4d6890447cf77503ca29dc735c81481443d2fce2c6f7a7c28d20a11030340cc"
+    }
+  ],
+  "totalBytes": 27035850
+}

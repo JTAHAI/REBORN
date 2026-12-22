@@ -1,0 +1,9 @@
+30 SECOND TRAILER
+0-4s: Black screen, key turn, text: "For Buttercup."
+4-10s: North Berwick road flyover / driving footage. Text: "A hometown drive."
+10-16s: MkIV garage / Jetta hub / weather. Text: "Look after the car."
+16-23s: passengers, Echo Roads, route ghost, replay. Text: "Every drive leaves a memory."
+23-30s: title card. "99½ REBORN — Free to play. No account. No ads. No microtransactions."
+
+45/60 SECOND EXTENSION
+Add the workshop memory, Launch Check, local standalone ZIP, and open-source attribution card. Avoid storefront-approval claims unless an actual store has accepted the build.

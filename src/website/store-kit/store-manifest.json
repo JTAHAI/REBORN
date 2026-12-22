@@ -1,0 +1,20 @@
+{
+  "title": "99½ REBORN",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "package": "REBORN-PASS-15-PLAYTEST-KIT-FULL-WEBSITE.zip",
+  "price": "Free to play / free download in this package",
+  "monetization": "No ads, no microtransactions, no premium currency, no paid boosts, no battle pass",
+  "architecture": "Static front-end only; browser saves are local; standalone ZIP included",
+  "onlineRequirement": "No account or backend required for included browser/standalone package",
+  "storeStatus": "Preparation materials only; not submitted, approved, certified, or listed on any third-party store",
+  "saves": "Local browser storage with session export options; no cloud save",
+  "contentNotes": [
+    "Driving game tribute",
+    "Fictional passenger conversations",
+    "Vehicle-diagnostics theme",
+    "No bundled licensed music"
+  ],
+  "privacySummary": "No telemetry endpoint or analytics SDK is included by this local package. Launch Check exports a local JSON report only after a user action.",
+  "verification": "Local package smoke checks and ZIP integrity checks were performed for this pass; prior browser CI evidence remains from Build 019 and earlier."
+}

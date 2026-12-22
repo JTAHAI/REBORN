@@ -1,0 +1,12 @@
+{
+  "chosenUpload": "REBORN-PASS-58-WORLD-ATMOSPHERE-FULL-WEBSITE(1).zip",
+  "sha256": "07ac5d6c8e8200e726463d969a218cfc0ad44200dada0dfaf9e841f5794aa426",
+  "matchesSavedPass58FileByFile": true,
+  "differingFiles": [],
+  "otherUpload": {
+    "name": "REBORN.zip",
+    "runtime": "0.14.0-hometown-ux-p017",
+    "pass": 8,
+    "usedAsBaseline": false
+  }
+}

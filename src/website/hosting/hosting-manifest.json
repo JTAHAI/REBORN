@@ -1,0 +1,13 @@
+{
+  "schema": "reborn-hosting-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/hosting-contract.json",
+  "canonicalOrigin": "https://reborn.tahai.net",
+  "staticFrontEndOnly": true,
+  "backendRequired": false,
+  "serviceWorkerPath": "/play/sw.js",
+  "scope": "/play/",
+  "deploymentClaimed": false
+}

@@ -1,0 +1,33 @@
+{
+  "name": "99½ REBORN Compatibility Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": 67,
+  "pass": 58,
+  "route": "/compatibility/",
+  "claims": {
+    "noTelemetry": true,
+    "noHostedBenchmark": true,
+    "noPhysicalDeviceCertification": true,
+    "staticFrontEndOnly": true
+  },
+  "checks": [
+    "WebGL2 available",
+    "localStorage write/read/remove",
+    "Cache Storage support",
+    "/play/ service worker install",
+    "offline reload after first launch",
+    "graphics recovery/restart path",
+    "manual device notes copied through Feedback Kit"
+  ],
+  "linkedRoutes": [
+    "/qualification/",
+    "/launch-check/",
+    "/feedback/",
+    "/accessibility/",
+    "/roadmap/",
+    "/playtest/",
+    "/play/"
+  ],
+  "qualificationContract": "/play/contracts/qualification-contract.json",
+  "qualificationPage": "/qualification/"
+}

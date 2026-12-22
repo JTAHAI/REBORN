@@ -1,0 +1,8 @@
+{
+  "schema": "reborn-audio-lifecycle-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/audio-lifecycle-contract.json",
+  "physicalAudioApproval": "pending"
+}

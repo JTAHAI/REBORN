@@ -1,0 +1,29 @@
+{
+  "name": "99½ REBORN Feedback Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "025",
+  "pass": 16,
+  "route": "/feedback/",
+  "purpose": "Local-only structured feedback builder for public alpha playtests.",
+  "privacy": {
+    "uploadsBySite": false,
+    "telemetry": false,
+    "backend": false,
+    "localFormOnly": true
+  },
+  "exports": [
+    "Markdown report",
+    "JSON report"
+  ],
+  "recommendedAttachments": [
+    "/launch-check/ exported JSON",
+    "screenshot or screen recording",
+    "standalone ZIP version if used"
+  ],
+  "routes": [
+    "/feedback/",
+    "/feedback/issue-template.md",
+    "/feedback/triage-labels.json",
+    "/feedback/feedback-manifest.json"
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "schema": "reborn-baseline-package-manifest-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.44.0-source-consolidation-p047",
+  "pass": 38,
+  "build": 47,
+  "inputFilename": "REBORN-PASS-38-SOURCE-CONSOLIDATION-FULL-WEBSITE(1).zip",
+  "inputSha256": "a2b91fcd89184fff95e192935accb4dd1da3fc4c9ef09b50e81311ec443fc5a7",
+  "embeddedStandalone": {
+    "path": "downloads/REBORN-PASS-38-SOURCE-CONSOLIDATION-Standalone.zip",
+    "sha256": "ee9435ffdd8df6c9838fe717ca8f61f4374c3acaa4d44943d19bd5e0b9529f83"
+  },
+  "playIndexSha256": "29d434207cbe5d10da5417da3afb48dfd63c89e3bea46424d45bb57d31aeff47",
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 5466,
+      "sha256": "5f9473f6f0a5b2e12785b97bcdcae9ff16210c5571868cf44428413e19f0240c"
+    },
+    {
+      "path": "DEPLOY-README.txt",
+      "bytes": 483,
+      "sha256": "9f6942230aec04cccce2d34c31e48dae0cdbbdd5659a619d397f36cf95a30fd3"
+    },
+    {
+      "path": "EXHIBIT-B.txt",
+      "bytes": 478,
+      "sha256": "84914c7eaaedb1119659f885e848cd81e3cbdcbf2c6807e626a4d28245e7f1f0"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 27364,
+      "sha256": "36262b5a00ff613a908bf962ccdc5b804aa0c003cfaf6173e88e31231d44da5e"
+    },
+    {
+      "path": "MEDIA-NOTICE.txt",
+      "bytes": 5086,
+      "sha256": "8c7e0a8d3a0b8ccef42799f3498bb1b750eda91e3e1f070aa569722841e33c9f"
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1278,
+      "sha256": "88b562e4c807b23a6fe41012e26cedefc829124a98e5030d3f3e98c404867509"
+    },
+    {
+      "path": "PASS-38-SOURCE-CONSOLIDATION-README.txt",
+      "bytes": 1075,
+      "sha256": "aef63e407cd90e2c169be77e9f4719dc9c982b4663010143da267e1687a1f836"
+    },
+    {
+      "path": "PROVENANCE.txt",
+      "bytes": 1089,
+      "sha256": "45b169b368765d7bb436189d9883b8de7d95b3c241d5210576f22f0b27177914"
+    },
+    {
+      "path": "_headers",
+      "bytes": 958,
+      "sha256": "f05f44c8a1636e70042aece783690dcff166453c0c34643a5c278823eddad562"
+    },
+    {
+      "path": "_redirects",
+      "bytes": 194,
+      "sha256": "634ce964e9d7f9b8fa770c785d6bbca3bfbdb700b720b90d4cefbcc543a6f17d"
+    },
+    {
+      "path": "accessibility/accessibility-checklist.md",
+      "bytes": 1383,
+      "sha256": "e50483eb3751b22b796d7697a12dcfd9d19dd10dfeb1627053e8da1eb5ca1bf7"
+    },
+    {
+      "path": "accessibility/accessibility-manifest.json",
+      "bytes": 686,
+      "sha256": "1839b7579bfb56875f83bf81c50469eedbce7b66f05da26f5fe45823b40b528d"
+    },
+    {
+      "path": "accessibility/index.html",
+      "bytes": 6464,
+      "sha256": "d75c1ca21b0e9acf346e2717585e08367e54a7c7a4f75492115d713c5ba583c6"
+    },
+    {
+      "path": "accessibility/keyboard-map.json",
+      "bytes": 1137,
+      "sha256": "ccc5da77ff159e8b78b4eb6a8441a34fa66354fd082aa007d65e35c8229c2bfb"
+    },
+    {
+      "path": "assets/NOTICE.txt",
+      "bytes": 1628,
+      "sha256": "c2634fcaab7e8137a8909f01801d7e6b09d95abd921a5cfea4ae8d6355ee7dbb"
+    },
+    {
+      "path": "assets/build008-inspection.webp",
+      "bytes": 40466,
+      "sha256": "a7e4ea9c21057e71b70ef4720de33104ed9653aa37aa2ac035933e1b9abed2d4"
+    },
+    {
+      "path": "assets/buttercup-art-1600.webp",
+      "bytes": 259796,
+      "sha256": "dad1b1a99746b97925b896b5dd25d99afaf46c36886ab4a57fd6589357f443d6"
+    },
+    {
+      "path": "assets/buttercup-art-800.webp",
+      "bytes": 93260,
+      "sha256": "99c014a77bc3299f8ce6b6ea9d1edb69a257a7788168216668f60b83aa9be8dc"
+    },
+    {
+      "path": "assets/creator-kit/banner-1600x400.svg",
+      "bytes": 1612,
+      "sha256": "ca38b8ac29fb0e782623bdc8c0268bfcc8cfed310148952178507e748a705317"
+    },
+    {
+      "path": "assets/creator-kit/hero-1920x1080.svg",
+      "bytes": 1656,
+      "sha256": "ee524ab52e4015f819bbddb1e49152adc0305a11cb4dcb1ad487a22f873ffcc8"
+    },
+    {
+      "path": "assets/creator-kit/social-square-1080.svg",
+      "bytes": 1576,
+      "sha256": "e9c6de1fc73d7efcfef5b9daba8443c75c757b930cc9bad8a48d07b95fe9aceb"
+    },
+    {
+      "path": "assets/creator-kit/social-wide-1600x900.svg",
+      "bytes": 1596,
+      "sha256": "392721a9e919644c12e19dd98f4d9475602f7d8ef6e38709d74f527fa64c97e3"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "bytes": 317,
+      "sha256": "2d10f1d446f7c0631a63d5faa679c2ea5c3981c48e2ad50cefd10cfb49b7c7bb"
+    },
+    {
+      "path": "assets/harbor-target-1600.webp",
+      "bytes": 256566,
+      "sha256": "c7ec9b348ef24becc082e97ca63d55786c2fa355f2a547157e560b32e2feb477"
+    },
+    {
+      "path": "assets/harbor-target-800.webp",
+      "bytes": 95420,
+      "sha256": "81a7d9561caa24a82a5c98707f40cedb6e2c5b3d38a7de45de221defd9ec6273"
+    },
+    {
+      "path": "assets/social-card.jpg",
+      "bytes": 241444,
+      "sha256": "3b993206902ae78cbb1769efede73aa3431af9582c00ae69fbdce58ae30ac459"
+    },
+    {
+      "path": "audio-lab/audio-checklist.md",
+      "bytes": 650,
+      "sha256": "49ac5ec7ab8360aede7144561e60188eaff52330de85ce6958a6970a1d89f9b7"
+    },
+    {
+      "path": "audio-lab/audio-lab-manifest.json",
+      "bytes": 618,
+      "sha256": "bfecc8070166301debaedb0abead6175f87dd14ed7a26d1551d8d7dd069322b9"
+    },
+    {
+      "path": "audio-lab/index.html",
+      "bytes": 4048,
+      "sha256": "fe56a411c56c07b4c689f4efece5c3c997e518383bb08bb2897cbe96a240b4e7"
+    },
+    {
+      "path": "battery-governor/battery-governor-checklist.md",
+      "bytes": 650,
+      "sha256": "d7d981321c021940e8c1b8e4dc25e1c5c38afbf02dbb2cb56a7449f3eb6cb095"
+    },
+    {
+      "path": "battery-governor/battery-governor-manifest.json",
+      "bytes": 496,
+      "sha256": "5ba8bc3ce5b3f00f145667d0da479195d4bcde18af73ed88a51b5735df0dd17d"
+    },
+    {
+      "path": "battery-governor/index.html",
+      "bytes": 3122,
+      "sha256": "50844473d57eb6939424319793f7205e51750c53c66d84af3f7e6b93b2d4b993"
+    },
+    {
+      "path": "compatibility/compatibility-checklist.md",
+      "bytes": 763,
+      "sha256": "8a83a397b2b75beb4de1cc5175992e00220d65c04bf11169451b83bac32e7428"
+    },
+    {
+      "path": "compatibility/compatibility-manifest.json",
+      "bytes": 719,
+      "sha256": "762271295638ce2610f0af0e6a2485e7c685b60d4cf543ef88d2e60b0a689c11"
+    },
+    {
+      "path": "compatibility/device-matrix.json",
+      "bytes": 1156,
+      "sha256": "cd45a96bfd43c6c1ea145a1c0d23bce25b68cbfbfc8d99d531ee901912a22456"
+    },
+    {
+      "path": "compatibility/index.html",
+      "bytes": 6297,
+      "sha256": "4e34f3f746cdb613c406d98e24b64b6c9fb7e9bb63505513783aa5e0dacb3872"
+    },
+    {
+      "path": "creator-kit/asset-manifest.json",
+      "bytes": 1490,
+      "sha256": "71313c91a9d19c2e681846ccd12a8a2696caa26560427b9259bb098002f9f898"
+    },
+    {
+      "path": "creator-kit/creator-notes.txt",
+      "bytes": 740,
+      "sha256": "b9bd72de133ce8009b0e145591f2ad687fd987eb72e6d07e803d2544dd92bd86"
+    },
+    {
+      "path": "creator-kit/index.html",
+      "bytes": 7505,
+      "sha256": "9630a6022bd2da458921c6fddef4b5518c90a80e7fd9d73752f70976c533bd1d"
+    },
+    {
+      "path": "creator-kit/social-posts.txt",
+      "bytes": 562,
+      "sha256": "8f55899874dad304454882d241f4ce9bf95aba1d9533d90a7e3bbb920f9c9689"
+    },
+    {
+      "path": "creator-kit/trailer-script.txt",
+      "bytes": 604,
+      "sha256": "772d0752bcd27dab43e95a1902dc8f1c77fc79019b340771f3b3dbef8080fcee"
+    },
+    {
+      "path": "credits/attribution-checklist.md",
+      "bytes": 1085,
+      "sha256": "5aba2a05133b293ee67e3310ae73d00fbd698e3f412abff62cb49f205dcff72f"
+    },
+    {
+      "path": "credits/credits-manifest.json",
+      "bytes": 1392,
+      "sha256": "162762846a584b95193c4ccff6766c754202da7dc9642cec6248ba730083da70"
+    },
+    {
+      "path": "credits/index.html",
+      "bytes": 6997,
+      "sha256": "84333ea405dfb16fd7fbec2297a5e0f97a7074a3bc8d38a9cd468e65f1af806c"
+    },
+    {
+      "path": "credits/third-party-attribution.json",
+      "bytes": 2096,
+      "sha256": "5558de9b4e054c8573dac907db1ee05b80220173abd7ff1147c81ebe66164025"
+    },
+    {
+      "path": "downloads/REBORN-PASS-38-SOURCE-CONSOLIDATION-Standalone.zip",
+      "bytes": 7750205,
+      "sha256": "ee9435ffdd8df6c9838fe717ca8f61f4374c3acaa4d44943d19bd5e0b9529f83"
+    },
+    {
+      "path": "favicon.ico",
+      "bytes": 9407,
+      "sha256": "c2f425bd48faf02764e7d948c363fda33f3cb72f30f2d0343958e102748428c9"
+    },
+    {
+      "path": "feedback/app.js",
+      "bytes": 2308,
+      "sha256": "0543bd237b3d68697aa92eb0648e4574408afefe20f7fc2d7b93a7a97e8d02ed"
+    },
+    {
+      "path": "feedback/feedback-manifest.json",
+      "bytes": 704,
+      "sha256": "09c222318f14c8121c5b55adffc5b28127a6bc5144383c3a3bee405db4d5695a"
+    },
+    {
+      "path": "feedback/index.html",
+      "bytes": 7899,
+      "sha256": "2556034e2eee8ee89ef433547b78f1186ac5877157e19acfabb27e7f2f1df7fe"
+    },
+    {
+      "path": "feedback/issue-template.md",
+      "bytes": 525,
+      "sha256": "4b634a5d984d517b1b16f27b1ac652d9ea45da7197dd5daff2be68dd34342fa9"
+    },
+    {
+      "path": "feedback/triage-labels.json",
+      "bytes": 779,
+      "sha256": "88114c8a874b15db4c6bfecd75e42b775fb6f4181c8c01a2cd370e8184e66462"
+    },
+    {
+      "path": "frame-pacer/frame-pacer-checklist.md",
+      "bytes": 1189,
+      "sha256": "4e69cc2166dc34a6c7622679d6d50d6056ee177edb4c52b07832d5e7e0cac62b"
+    },
+    {
+      "path": "frame-pacer/frame-pacer-manifest.json",
+      "bytes": 667,
+      "sha256": "bdaaa9e46510640a1ee5a05f994f7c050c7a7e70b8cb85806c0da2f55fe2e498"
+    },
+    {
+      "path": "frame-pacer/index.html",
+      "bytes": 3868,
+      "sha256": "7cf006e2558d5ae5e8ad48cc764ec5c9cd5d30d0a18dc020c376bf0f5cd28919"
+    },
+    {
+      "path": "free-play/index.html",
+      "bytes": 9329,
+      "sha256": "2c7ab753befe6c7f0a041cee676968f7f8f339cf6073879573326f0f4259171e"
+    },
+    {
+      "path": "gpu-governor/gpu-governor-checklist.md",
+      "bytes": 1248,
+      "sha256": "d96e82d27a202487b22d8ca75653c7122178ea8d696fd2dbbc42f832a61574e0"
+    },
+    {
+      "path": "gpu-governor/gpu-governor-manifest.json",
+      "bytes": 967,
+      "sha256": "7e4217c55f26ed26ae0668535a81c85a2f507af2880837b653b6fb6c2e458b42"
+    },
+    {
+      "path": "gpu-governor/index.html",
+      "bytes": 3682,
+      "sha256": "c5b7d22e50c4f8c73a70e298eae79838aa4992fc319d62b25a44c881c62c20a9"
+    },
+    {
+      "path": "graphics-polish/graphics-checklist.md",
+      "bytes": 803,
+      "sha256": "dee63a6ef52f4b4596a7d025e43940f85c7fb7f06d83acd8788841d9e1daee04"
+    },
+    {
+      "path": "graphics-polish/graphics-polish-manifest.json",
+      "bytes": 686,
+      "sha256": "6c8a9c9ca1fa3e67896ef873d7496b4ccff0fa448c6d763ba013ebfb004922f9"
+    },
+    {
+      "path": "graphics-polish/index.html",
+      "bytes": 4469,
+      "sha256": "f582e7a75829dbbdd9a41544e5ab61aba9c74450e69c80798150630c0d86e7ca"
+    },
+    {
+      "path": "index.html",
+      "bytes": 22896,
+      "sha256": "4e2bd5caaf647fe5811afdda0628dea55cddafec9b7532b88109309bb0f7f10c"
+    },
+    {
+      "path": "input-lab/index.html",
+      "bytes": 3185,
+      "sha256": "614012b66c59c91267e21d12da777324227b528d59c199b15b9c39fc3efba5b0"
+    },
+    {
+      "path": "input-lab/input-checklist.md",
+      "bytes": 887,
+      "sha256": "3287a00e787a915fc2a3e8486811f6b2ef6779b2d6fe20be853db4ad149c825d"
+    },
+    {
+      "path": "input-lab/input-lab-manifest.json",
+      "bytes": 868,
+      "sha256": "97aaadd1b298159ff333bb04010e0b21b1233979bf32dced3659fb34b4e0d8c7"
+    },
+    {
+      "path": "launch-check/app.js",
+      "bytes": 22982,
+      "sha256": "8519de5c390c3cae1843c2b1263ea8ce74e0dd8437ebcbd7ec9deac43881a0b2"
+    },
+    {
+      "path": "launch-check/index.html",
+      "bytes": 5760,
+      "sha256": "db9de141cd436b1f637642c3c32a973c61976730956152676f26bb51af00a1a6"
+    },
+    {
+      "path": "license/index.html",
+      "bytes": 9153,
+      "sha256": "7da0724089eebf2059c8bfa7d3d4dcb62d58744543e9391e16aa8d416c33448f"
+    },
+    {
+      "path": "memory-governor/index.html",
+      "bytes": 2258,
+      "sha256": "66cfe7ede3f3e88543a678fbc96a020b9c3ecf1cbe3b08d44df7f47e7f645b11"
+    },
+    {
+      "path": "memory-governor/memory-governor-checklist.md",
+      "bytes": 472,
+      "sha256": "f856234eb35865328637964c6520af953f05532390120e4cbc5c4ab40ffd05d7"
+    },
+    {
+      "path": "memory-governor/memory-governor-manifest.json",
+      "bytes": 437,
+      "sha256": "3d340bf319519aa7b00efbcda620de64d0654b03ac38729d5752656e0c553d97"
+    },
+    {
+      "path": "performance-lab/index.html",
+      "bytes": 3211,
+      "sha256": "1c08252da9c3e4081ba01c6c9ffce6a8e1090963fd7106e3a562b0b700f32c52"
+    },
+    {
+      "path": "performance-lab/performance-checklist.md",
+      "bytes": 938,
+      "sha256": "e965df54ee583b7ef3c1d8c4b44d0d215f400fd6313abe1f0b42fe0cada72889"
+    },
+    {
+      "path": "performance-lab/performance-manifest.json",
+      "bytes": 852,
+      "sha256": "ab4a5ab87f557194f04edb4f41681e3bedab6c77eb91bcc8b46bdafca84adcd0"
+    },
+    {
+      "path": "photo-mode/index.html",
+      "bytes": 4643,
+      "sha256": "06d8b81f416e56d3a2407d6a28cf898d48ce3fa416e891e7da3d77e8047711f5"
+    },
+    {
+      "path": "photo-mode/photo-checklist.md",
+      "bytes": 571,
+      "sha256": "b4e559817d5f5037e62631894c1d2e0f7400311a383f0d4ffa65c100b3b610c9"
+    },
+    {
+      "path": "photo-mode/photo-mode-manifest.json",
+      "bytes": 609,
+      "sha256": "65da3c2e95db420300acdbb36c3f364eab5cb980f7932b37cad889019d67ca86"
+    },
+    {
+      "path": "play/CREDITS.md",
+      "bytes": 3692,
+      "sha256": "bdc3825f468e336881446f6e9c387876ea37ad9b2ffd3b57b776abdab0adcc3c"
+    },
+    {
+      "path": "play/EXHIBIT-B.txt",
+      "bytes": 478,
+      "sha256": "84914c7eaaedb1119659f885e848cd81e3cbdcbf2c6807e626a4d28245e7f1f0"
+    },
+    {
+      "path": "play/LICENSE.txt",
+      "bytes": 27364,
+      "sha256": "36262b5a00ff613a908bf962ccdc5b804aa0c003cfaf6173e88e31231d44da5e"
+    },
+    {
+      "path": "play/MEDIA-NOTICE.txt",
+      "bytes": 5086,
+      "sha256": "8c7e0a8d3a0b8ccef42799f3498bb1b750eda91e3e1f070aa569722841e33c9f"
+    },
+    {
+      "path": "play/NOTICE.txt",
+      "bytes": 1278,
+      "sha256": "88b562e4c807b23a6fe41012e26cedefc829124a98e5030d3f3e98c404867509"
+    },
+    {
+      "path": "play/START-HERE.txt",
+      "bytes": 1081,
+      "sha256": "0918f319ee927a33f707c6428f3d9cab75aa0f96b2162f34c08b800584f2d5d8"
+    },
+    {
+      "path": "play/assets/NOTICE.txt",
+      "bytes": 1343,
+      "sha256": "356f5ede9ee46b3e100dcdd3e1cc63be26c6309dceeded8c5a836f7f97e83667"
+    },
+    {
+      "path": "play/assets/icon-192.png",
+      "bytes": 8795,
+      "sha256": "6c5fc095dc6cabeb3770d5407f7b29de51f6ed4986cbd51a188cfa49e0cea7dc"
+    },
+    {
+      "path": "play/assets/icon-512.png",
+      "bytes": 20229,
+      "sha256": "d540f6271fba4db845069ed19382a46b82ac350da4d6e052ef02968f7271f40e"
+    },
+    {
+      "path": "play/assets/icon.svg",
+      "bytes": 512,
+      "sha256": "de661c79a52eb932a0e4cb22e36464bb369cf252e314d2260ebc445264b59bd9"
+    },
+    {
+      "path": "play/assets/vehicles/jetta-mkiv/CREDITS.md",
+      "bytes": 917,
+      "sha256": "7e9352416f4a15bd10c5fbd9e437be52e129d20c78a1b90081f6d62c7842f856"
+    },
+    {
+      "path": "play/assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb",
+      "bytes": 13367496,
+      "sha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f"
+    },
+    {
+      "path": "play/assets/worlds/north-berwick/CREDITS.md",
+      "bytes": 2598,
+      "sha256": "37b9afccc311b77883174ddc8bb82e091883a70f1060a5dee175c9e57ad0a10d"
+    },
+    {
+      "path": "play/assets/worlds/north-berwick/facades-atlas.json",
+      "bytes": 5500,
+      "sha256": "1de041fa57d6a69f15e5a9e7911f93a5e6e0cd5381a11ebfaa2d135f92d4ff1a"
+    },
+    {
+      "path": "play/assets/worlds/north-berwick/facades-atlas.webp",
+      "bytes": 537120,
+      "sha256": "b5bb758c9ab2a05cd8b5fef3ad7e888c770837112bcd80756b3e91fb1a550e5c"
+    },
+    {
+      "path": "play/assets/worlds/north-berwick/provenance.json",
+      "bytes": 4619,
+      "sha256": "e0c0408150d7565f2eff4da3d15d850341d5199a05da5dff04e4c154e64866f5"
+    },
+    {
+      "path": "play/assets/worlds/north-berwick/world.json",
+      "bytes": 2971266,
+      "sha256": "8588954fcc6ed3c88a7336c89ea36e65213a7561e8c7a9dfdb7ad3bb7c4d0b52"
+    },
+    {
+      "path": "play/audio-lab.js",
+      "bytes": 5944,
+      "sha256": "1a5d1555d854e354846e333c9d4535c6c44d687860ebd1df1b12128772781c25"
+    },
+    {
+      "path": "play/battery-governor.js",
+      "bytes": 3856,
+      "sha256": "985d9eb607e3e677d1e465f258edd8e9f42858eba5efe6c3df3fcc7267ae4a17"
+    },
+    {
+      "path": "play/frame-pacer.js",
+      "bytes": 3430,
+      "sha256": "63149bf2c62ffcb84d12588375e430c78c8f6b0a43e867499d9a63a3c5de513a"
+    },
+    {
+      "path": "play/gpu-governor.js",
+      "bytes": 12831,
+      "sha256": "67dd2c5840fe284b29088d3e83849050b2dc26068101df7e2394903c38895d69"
+    },
+    {
+      "path": "play/index.html",
+      "bytes": 714676,
+      "sha256": "29d434207cbe5d10da5417da3afb48dfd63c89e3bea46424d45bb57d31aeff47"
+    },
+    {
+      "path": "play/input-lab.js",
+      "bytes": 5782,
+      "sha256": "9972bb10dbd55b47db51e3282273a49f383da8921481242187cde9ff2549fe28"
+    },
+    {
+      "path": "play/manifest.webmanifest",
+      "bytes": 746,
+      "sha256": "5b8b30184b32885520cfcb49c9219da934519dcf8a173f2f8b3207f28284294e"
+    },
+    {
+      "path": "play/memorial.css",
+      "bytes": 2630,
+      "sha256": "3f5e9f744f094fe13a69294a84355a1171ff08726f1b2212cf51f264e1c75c1e"
+    },
+    {
+      "path": "play/memorial.js",
+      "bytes": 3337,
+      "sha256": "404adc520391013c46e5430c20fab8ccd3e5a6c95c726a4a7dc6a9e83b05b199"
+    },
+    {
+      "path": "play/memory-governor.js",
+      "bytes": 4108,
+      "sha256": "b882b6e961b2417deb4bb72461e1737ed953a3662b23b6610178cee8114d7c52"
+    },
+    {
+      "path": "play/performance-lab.js",
+      "bytes": 6722,
+      "sha256": "a4f4f7cf3cd61ab50a511655ab96f405c013809b16a14d41f6babf4ea4d09811"
+    },
+    {
+      "path": "play/photo-mode.js",
+      "bytes": 6500,
+      "sha256": "2a97e99df5a8fceddadfcaf2046ad1577403b3250274f9bca75cd396c6cc59de"
+    },
+    {
+      "path": "play/release-client.js",
+      "bytes": 2751,
+      "sha256": "c86400f0b47b2c13ae6f51523ef33cbd2f22c44318ed6969b4b01dc33fbf474f"
+    },
+    {
+      "path": "play/release-source.json",
+      "bytes": 33952,
+      "sha256": "3e661d7a9afc0355a5385bb4c7ae3c4e6e10df19fa827895417d00a269574a09"
+    },
+    {
+      "path": "play/release.json",
+      "bytes": 9017,
+      "sha256": "91a86d4845aceb478878f946b9f1ec86a77616b8a79368d6b7e438ee1250816f"
+    },
+    {
+      "path": "play/render-optimizer.js",
+      "bytes": 3161,
+      "sha256": "81d952b594a159ad0a7d84c2ee2f22c669acdc05f8c77db5e81e9adbe6c6ae08"
+    },
+    {
+      "path": "play/sw.js",
+      "bytes": 4810,
+      "sha256": "927affc4882985bb96f478697b52234737efcff6cf78c448648e1a02cd199a26"
+    },
+    {
+      "path": "play/thermal-governor.js",
+      "bytes": 3751,
+      "sha256": "678589e4cc1ff865b64087e3cb3f9330b5062719c9789c1eca248ddf5885c6f2"
+    },
+    {
+      "path": "play/visual-upgrade.js",
+      "bytes": 4326,
+      "sha256": "a1b9c6e7844b940b61e646b58d1cab237e900a1a8f1568d92769e8d26f4f4c97"
+    },
+    {
+      "path": "playtest/feedback-template.txt",
+      "bytes": 571,
+      "sha256": "e4f9bed009cc7c971b79265316348985a6c0b11ffd6ef99861598f3b9fc84b45"
+    },
+    {
+      "path": "playtest/index.html",
+      "bytes": 8390,
+      "sha256": "6cd7c26d05c6de9d93e35994336c25599c08c8e859717efb5fae1a84cee9f5b4"
+    },
+    {
+      "path": "playtest/known-limitations.txt",
+      "bytes": 884,
+      "sha256": "f8cda3c99c29b388a83b52b91dade678d51504e980b20ee2f2cd6f4cefdc3052"
+    },
+    {
+      "path": "playtest/playtest-manifest.json",
+      "bytes": 998,
+      "sha256": "7ba7a04a7a803e524af4e206864c29e4e57e94cc108e0032b3d0b721ba8e8165"
+    },
+    {
+      "path": "privacy/data-inventory.json",
+      "bytes": 1648,
+      "sha256": "5a543ab22b1db109b6751eb5f4f6acd36eec5a9da4db36272d60ccf1f90e6e04"
+    },
+    {
+      "path": "privacy/index.html",
+      "bytes": 6006,
+      "sha256": "880ddbbfb245e0ac5ca74ad6d21f982475d68ce804cc39f23d88e33349934240"
+    },
+    {
+      "path": "privacy/privacy-checklist.md",
+      "bytes": 1360,
+      "sha256": "d51a20cf7b3c5fee300ddf13d033d56c28d215e879e96b790cc810da09298754"
+    },
+    {
+      "path": "privacy/privacy-manifest.json",
+      "bytes": 1228,
+      "sha256": "253d9596054689be55a548059c7e67bb9a44f433dc2ad582716f92855f8293ba"
+    },
+    {
+      "path": "pro-tier/index.html",
+      "bytes": 5743,
+      "sha256": "72d7f35fb6992d83a2e57d68e5e52e898ee35162d8d04178a126b4d1bef78647"
+    },
+    {
+      "path": "pro-tier/pro-review-checklist.md",
+      "bytes": 1093,
+      "sha256": "e99cbd55aa61d2ed47c8b5e0838c2341e0dd5dfd9bfef3ec17ad0d6cdae9f406"
+    },
+    {
+      "path": "pro-tier/pro-tier-manifest.json",
+      "bytes": 977,
+      "sha256": "42dad8a2d57e00dfeafbc10e18c1e0b1bede8d7748640b3f7a3c0ef261e50ce0"
+    },
+    {
+      "path": "release-candidate/deploy-runbook.md",
+      "bytes": 989,
+      "sha256": "3b3039fbacdc911c0bae764fbce7b410eb10a1a4e0d969a431e572342ab42c68"
+    },
+    {
+      "path": "release-candidate/go-no-go-checklist.md",
+      "bytes": 1407,
+      "sha256": "92f5f5db3bf84d99923749b0292233c3a75246b011d644e3fea2b4b0954d10a3"
+    },
+    {
+      "path": "release-candidate/index.html",
+      "bytes": 4660,
+      "sha256": "623aa6c2bd2d6c25ebd0a9416bcce61b1c5ee0942c710b97efbb41553e71bc53"
+    },
+    {
+      "path": "release-candidate/release-candidate-manifest.json",
+      "bytes": 1191,
+      "sha256": "ca06864272ac9601e9f9b7bcc4ba6e58a2091113398893dcc3862c85e13f5dc1"
+    },
+    {
+      "path": "release-candidate/rollback-plan.md",
+      "bytes": 740,
+      "sha256": "7060c854259fde70836ba5177a829cc7bef1551e39a90ec943266950cda8bcf2"
+    },
+    {
+      "path": "release-notes.txt",
+      "bytes": 1142,
+      "sha256": "032c27a7eebadeba10c95cade368ef92fb1c890ac3459c5f0f95fc87f736582c"
+    },
+    {
+      "path": "release-source.json",
+      "bytes": 33952,
+      "sha256": "3e661d7a9afc0355a5385bb4c7ae3c4e6e10df19fa827895417d00a269574a09"
+    },
+    {
+      "path": "release.json",
+      "bytes": 9017,
+      "sha256": "91a86d4845aceb478878f946b9f1ec86a77616b8a79368d6b7e438ee1250816f"
+    },
+    {
+      "path": "render-optimizer/index.html",
+      "bytes": 3542,
+      "sha256": "61eb8a636b4edc0d8024172e4f17ddca1de6c796dad997a4ec31d46fdcce55aa"
+    },
+    {
+      "path": "render-optimizer/render-optimizer-checklist.md",
+      "bytes": 814,
+      "sha256": "6bd57813a5c98c3f847d6486a25edec4b4e15ae84726b3e1d092d30fc52dea9e"
+    },
+    {
+      "path": "render-optimizer/render-optimizer-manifest.json",
+      "bytes": 447,
+      "sha256": "96681824852be64d7c232071e346a36dfa074ec52864f4e3153ba7b302025dcd"
+    },
+    {
+      "path": "repair/index.html",
+      "bytes": 2193,
+      "sha256": "48328cde60c809367d017d8eaca52e2aced2f04b31ea3912324d563a6d90f6c2"
+    },
+    {
+      "path": "roadmap/build-history.json",
+      "bytes": 2764,
+      "sha256": "64772a51e18df9c12dac40937571efc03ddab1eefbfeb19d9a9cb188121da368"
+    },
+    {
+      "path": "roadmap/index.html",
+      "bytes": 5328,
+      "sha256": "0956e754225b3127d5a2f51e119c7bb35bd45aa1004f6336165974a1c0d8008a"
+    },
+    {
+      "path": "roadmap/roadmap-manifest.json",
+      "bytes": 2307,
+      "sha256": "ec8d3b036831f9be90a8bb2dd459801175ac53409fa3bfb5715f1493d49c8664"
+    },
+    {
+      "path": "roadmap/roadmap.md",
+      "bytes": 1188,
+      "sha256": "553be1c4cbf267d0f468497418423d28239cbc1851406f1660eec55ffe2a7af7"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 91,
+      "sha256": "e1eae8c89d53c85238a17b2bc828880a60d50f2b0b0e496aaf15b16bab027dec"
+    },
+    {
+      "path": "site.js",
+      "bytes": 5422,
+      "sha256": "7f02f4de7d3f581ab3e03d32a34dcab6dfac8f03be49684634db09002e81aa72"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 1811,
+      "sha256": "1cfe4c0565ef64db8c23f26f797f8165d4f5f7fd1681d126d4107a16351f8aef"
+    },
+    {
+      "path": "store-kit/index.html",
+      "bytes": 9561,
+      "sha256": "eac200e188a08fecb482ad137782f5934259bf38ee18620d14d26dda628fe69b"
+    },
+    {
+      "path": "store-kit/press-copy.txt",
+      "bytes": 987,
+      "sha256": "28bfef069f78d09a181e2412271404bd77cc2b992ff5e9010d30e595e92f7ab3"
+    },
+    {
+      "path": "store-kit/privacy-summary.txt",
+      "bytes": 637,
+      "sha256": "d07a9921e71ec05e81dcba7f307cf468044ae1e9402bf1feac3c592d361e116c"
+    },
+    {
+      "path": "store-kit/store-manifest.json",
+      "bytes": 1211,
+      "sha256": "3bd07f6255acfa9f9651abb3178788f7dd2e1863ba1022a91f6a8e6a5bd99add"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 35052,
+      "sha256": "bc741b93a1b9452906ea1b0c42136fba28d9a88c0226737edba4770b9c76c92a"
+    },
+    {
+      "path": "terms/index.html",
+      "bytes": 5345,
+      "sha256": "4c2aa8e1e23615f7412f029fd8bc9f7d29e2db2f365f8810f70f477a5083f41d"
+    },
+    {
+      "path": "terms/player-guidelines.md",
+      "bytes": 623,
+      "sha256": "b6e2d7cb65ee7d94d70c422d80e721c15ea2665db23558db6d94dd555650ccbd"
+    },
+    {
+      "path": "terms/terms-manifest.json",
+      "bytes": 1420,
+      "sha256": "9be67472817948bf8667c192389e90e4e4f8f3735104948bc19ad2a37dc16597"
+    },
+    {
+      "path": "terms/terms-summary.md",
+      "bytes": 1309,
+      "sha256": "5c3e886bd2106f7e83b5270a6c60c0a0e0cfc3feabf1ecdcbe3faae6fdb85f89"
+    },
+    {
+      "path": "thermal-governor/index.html",
+      "bytes": 3091,
+      "sha256": "bc5cec013475f3fe990008220c3a5675cc9ef2bac43f4a448abe6ccc908850c0"
+    },
+    {
+      "path": "thermal-governor/thermal-governor-checklist.md",
+      "bytes": 747,
+      "sha256": "bd6b7d52721634a8ac557412ebc31e04098b8ab204e96711eabbf31d36a7e9c7"
+    },
+    {
+      "path": "thermal-governor/thermal-governor-manifest.json",
+      "bytes": 599,
+      "sha256": "39c0ad4b2801f9611f2242d89f02eb34b6c74ba8c3e891ecad8c3e10dbae3aed"
+    },
+    {
+      "path": "visual-upgrade/index.html",
+      "bytes": 2233,
+      "sha256": "70a7fe7a9f8fda3681c3d5353d2a6116736bc5a0e03d8d06d79a881e1a666dbe"
+    },
+    {
+      "path": "visual-upgrade/visual-upgrade-checklist.md",
+      "bytes": 936,
+      "sha256": "f49c400d3530978edcbcb4797b65a9b83696fa0533f60e6591471dee31a57c62"
+    },
+    {
+      "path": "visual-upgrade/visual-upgrade-manifest.json",
+      "bytes": 550,
+      "sha256": "9148784e739cc5d4c2b5f183cbce0dabf45b491de85944a7677626c0958e209b"
+    }
+  ]
+}

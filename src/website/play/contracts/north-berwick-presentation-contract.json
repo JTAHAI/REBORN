@@ -1,0 +1,112 @@
+{
+  "schema": "reborn-north-berwick-presentation-v1",
+  "id": "north-berwick-route-coherence-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "routeContractId": "buttercup-drive-north-berwick-v1",
+  "purpose": "Deterministic production presentation for the five Buttercup Drive locations and their connecting North Berwick streetscape. It improves the actual game world; it is not owner approval, survey geometry or physical-device evidence.",
+  "clusters": [
+    {
+      "id": "mill",
+      "captureId": "slice-town-mill",
+      "label": "Olde Woolen Mill / Canal Street",
+      "requiredFeatures": [
+        "brick-window rhythm",
+        "loading entrance",
+        "canal edge",
+        "gateway sign",
+        "practical lighting"
+      ]
+    },
+    {
+      "id": "market",
+      "captureId": "slice-neighborhood-market",
+      "label": "Allard's Market / Sunset Avenue",
+      "requiredFeatures": [
+        "shopfront glazing",
+        "awnings",
+        "sidewalk",
+        "road sign",
+        "neighborhood vegetation"
+      ]
+    },
+    {
+      "id": "commercial",
+      "captureId": "slice-commercial-hannaford",
+      "label": "Hannaford / Somersworth Road",
+      "requiredFeatures": [
+        "entry canopies",
+        "parking islands",
+        "parked vehicles",
+        "lot lighting",
+        "pylon sign"
+      ]
+    },
+    {
+      "id": "rural",
+      "captureId": "slice-rural-riverside",
+      "label": "Riverside Farm Stand / Elm Street",
+      "requiredFeatures": [
+        "barn frontage",
+        "produce stand",
+        "crop rows",
+        "fences",
+        "orchard dressing"
+      ]
+    },
+    {
+      "id": "downtown",
+      "captureId": "slice-return-downtown",
+      "label": "Downtown return / Market Street",
+      "requiredFeatures": [
+        "storefront rhythm",
+        "crosswalks",
+        "street lighting",
+        "planters",
+        "parked vehicles"
+      ]
+    }
+  ],
+  "tiers": {
+    "richDesktop": {
+      "minimumProps": 1000,
+      "secondaryDetail": true,
+      "mayDropRouteCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    },
+    "balanced": {
+      "minimumProps": 600,
+      "secondaryDetail": true,
+      "mayDropRouteCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    },
+    "lowerMobile": {
+      "minimumProps": 200,
+      "secondaryDetail": false,
+      "mayDropRouteCriticalObjects": false,
+      "mayDropButtercupPanels": false
+    }
+  },
+  "truthfulness": {
+    "surveyClaim": false,
+    "scanAssetClaim": false,
+    "ownerReferenceReplacement": false,
+    "description": "Landmark and roadside details are deterministic presentation aids layered over the existing public-data town geometry. They do not claim exact survey dimensions or replace future owner-supplied street-level references."
+  },
+  "acceptance": {
+    "deterministicAcrossRepeatedCaptures": true,
+    "allFiveClustersPresent": true,
+    "lowerMobilePreservesRouteCriticalObjects": true,
+    "independentPixelComparisonRequired": true
+  },
+  "approval": {
+    "engineeringCandidate": "active",
+    "ownerVisualApproval": "pending",
+    "d04OwnerAcceptance": "pending",
+    "d05WorldExpansion": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

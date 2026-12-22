@@ -1,0 +1,3400 @@
+{
+  "schema": "reborn-world-capture-manifest-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "approvedOn": "2026-11-23",
+  "purpose": "Expected pixels for seven expanded North Berwick production-world districts at rich-desktop and lower-mobile tiers. This is an engineering comparison baseline, not owner approval or physical-device evidence.",
+  "worldContract": {
+    "schema": "reborn-north-berwick-world-v1",
+    "id": "north-berwick-world-coherence-v1",
+    "sha256": "79c1068735a9e0d649628b61c0df8fbbdffff9083e83dc78236c935d3b2f7172",
+    "districtCount": 11,
+    "expansionClusterCount": 7
+  },
+  "captureContract": {
+    "schema": "reborn-world-capture-contract-v1",
+    "worldContractId": "north-berwick-world-coherence-v1",
+    "sha256": "ac214dcd31364f89ea8dcf8272105eef99717832ae7390cd85a5e7aa162c8549",
+    "world": {
+      "mapName": "NORTH BERWICK, ME",
+      "seed": 995,
+      "version": "REBORN_WORLD_V2"
+    },
+    "sceneCount": 7,
+    "tiers": [
+      "richDesktop",
+      "lowerMobile"
+    ]
+  },
+  "browser": {
+    "engine": "Chromium",
+    "executable": "/usr/bin/chromium",
+    "launchFlags": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu"
+    ],
+    "deviceScaleFactor": 1,
+    "renderer": "Canvas 3D compatibility"
+  },
+  "comparisonPolicy": {
+    "requiredCaptures": 14,
+    "maxChangedPixelRatio": 0.0,
+    "maxChannelDelta": 0,
+    "candidateRepeatMustBeByteIdentical": true,
+    "protectedFactoryComponents": 30,
+    "protectedMaterialBatches": 6,
+    "protectedWorldCriticalObjects": true,
+    "note": "Environment-local deterministic gate. It does not certify WebGL performance, a physical desktop/mobile device, driving feel, survey accuracy, or owner visual approval."
+  },
+  "modelContract": {
+    "ready": true,
+    "oracleOk": true,
+    "oracleSchema": "reborn-mkiv-component-oracle-v1",
+    "oracleComponents": 30,
+    "sourcePrimitives": 107,
+    "oraclePrimitives": 107,
+    "oracleVertices": 120933,
+    "oracleTriangles": 147954,
+    "materialBatches": 6,
+    "materialRoles": [
+      "paint",
+      "glass",
+      "headlamp",
+      "taillamp",
+      "metal",
+      "rubber"
+    ],
+    "hashVerified": null,
+    "ownerReferenceOk": true,
+    "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+    "productionContractOk": true,
+    "productionContractSchema": "reborn-buttercup-production-contract-v1",
+    "finishContractOk": true,
+    "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+    "qualityTier": "balanced",
+    "identitySafeLod": true,
+    "deterministicSuspension": true,
+    "ackermannSteering": true,
+    "contractError": null,
+    "oracleError": null,
+    "error": null
+  },
+  "presentationContract": {
+    "schema": "reborn-north-berwick-world-v1",
+    "contractId": "north-berwick-world-coherence-v1",
+    "richDesktop": {
+      "schema": "reborn-north-berwick-world-v1",
+      "contractId": "north-berwick-world-coherence-v1",
+      "tier": "richDesktop",
+      "props": 3260,
+      "worldCritical": 210,
+      "secondary": 2932,
+      "clusters": {
+        "town-office-police": 140,
+        "cumberland-farms": 100,
+        "fire-department": 72,
+        "hurd-manor": 132,
+        "mary-hurd-academy": 534,
+        "pratt-whitney": 1329,
+        "noble-high-school": 897,
+        "district-connectors": 56
+      },
+      "districtIds": [
+        "town-office-police",
+        "cumberland-farms",
+        "fire-department",
+        "hurd-manor",
+        "olde-woolen-mill",
+        "allards-market",
+        "mary-hurd-academy",
+        "hannaford",
+        "pratt-whitney",
+        "noble-high-school",
+        "riverside-farm-stand"
+      ]
+    },
+    "balanced": {
+      "schema": "reborn-north-berwick-world-v1",
+      "contractId": "north-berwick-world-coherence-v1",
+      "tier": "balanced",
+      "props": 1513,
+      "worldCritical": 210,
+      "secondary": 1185,
+      "clusters": {
+        "town-office-police": 71,
+        "cumberland-farms": 51,
+        "fire-department": 56,
+        "hurd-manor": 66,
+        "mary-hurd-academy": 237,
+        "pratt-whitney": 598,
+        "noble-high-school": 415,
+        "district-connectors": 19
+      },
+      "districtIds": [
+        "town-office-police",
+        "cumberland-farms",
+        "fire-department",
+        "hurd-manor",
+        "olde-woolen-mill",
+        "allards-market",
+        "mary-hurd-academy",
+        "hannaford",
+        "pratt-whitney",
+        "noble-high-school",
+        "riverside-farm-stand"
+      ]
+    },
+    "lowerMobile": {
+      "schema": "reborn-north-berwick-world-v1",
+      "contractId": "north-berwick-world-coherence-v1",
+      "tier": "lowerMobile",
+      "props": 328,
+      "worldCritical": 210,
+      "secondary": 0,
+      "clusters": {
+        "town-office-police": 22,
+        "cumberland-farms": 21,
+        "fire-department": 25,
+        "hurd-manor": 30,
+        "mary-hurd-academy": 56,
+        "pratt-whitney": 120,
+        "noble-high-school": 54
+      },
+      "districtIds": [
+        "town-office-police",
+        "cumberland-farms",
+        "fire-department",
+        "hurd-manor",
+        "olde-woolen-mill",
+        "allards-market",
+        "mary-hurd-academy",
+        "hannaford",
+        "pratt-whitney",
+        "noble-high-school",
+        "riverside-farm-stand"
+      ]
+    },
+    "ownerVisualApproval": "pending",
+    "d05WorldExpansion": "pending"
+  },
+  "captures": [
+    {
+      "id": "world-cumberland-farms",
+      "tier": "lowerMobile",
+      "cluster": "cumberland-farms",
+      "label": "Cumberland Farms",
+      "weather": "night",
+      "file": "world-cumberland-farms--lowerMobile.png",
+      "sha256": "4a70e3a76b4e709ccb5a8ca02093e65fd45899103baaf52135e1e5361714666c",
+      "bytes": 101609,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-cumberland-farms",
+        "tier": "lowerMobile",
+        "cluster": "cumberland-farms",
+        "label": "Cumberland Farms",
+        "weather": "night",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            4022,
+            13,
+            4368
+          ],
+          "target": [
+            3953.963496,
+            3.3,
+            4300.303068
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3992,
+          "z": 4338,
+          "yaw": 2.445
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1320,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.4228,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.92551,
+            0.157991,
+            -0.344194
+          ],
+          "sunColor": [
+            0.96598,
+            0.756953,
+            0.614018
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.298728,
+            0.284196,
+            0.290678
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.4212,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "night",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-fire-department",
+      "tier": "lowerMobile",
+      "cluster": "fire-department",
+      "label": "William Hill Fire Station",
+      "weather": "rain",
+      "file": "world-fire-department--lowerMobile.png",
+      "sha256": "8abc7c7bb4c9545e8a13be430b649d020bd366ad4bec73b4b7e7e6079e4958f2",
+      "bytes": 93905,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-fire-department",
+        "tier": "lowerMobile",
+        "cluster": "fire-department",
+        "label": "William Hill Fire Station",
+        "weather": "rain",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3925,
+            13,
+            4225
+          ],
+          "target": [
+            3867.52624,
+            4,
+            4266.195554
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3900,
+          "z": 4248,
+          "yaw": 2.003868
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 108.42,
+          "fogFar": 767.28,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.48091,
+            0.57263,
+            0.631769
+          ],
+          "ambientGround": [
+            0.340572,
+            0.405081,
+            0.401977
+          ],
+          "skyTop": [
+            0.36368,
+            0.47464,
+            0.56096
+          ],
+          "skyHorizon": [
+            0.52164,
+            0.601804,
+            0.645356
+          ],
+          "fogColor": [
+            0.493152,
+            0.567216,
+            0.597216
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.4988,
+          "precipitationOpacity": 0.4608,
+          "exposure": 0.9708,
+          "saturation": 0.8016,
+          "contrast": 0.9816,
+          "bloomScale": 0.167517,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-hurd-manor",
+      "tier": "lowerMobile",
+      "cluster": "hurd-manor",
+      "label": "Hurd Manor / The Lady Mary Inn",
+      "weather": "dusk",
+      "file": "world-hurd-manor--lowerMobile.png",
+      "sha256": "a22dc1ea0ac8b1cd40e520dfd5c17d5542131dafa6d60c83b60c53173bb5c265",
+      "bytes": 110055,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-hurd-manor",
+        "tier": "lowerMobile",
+        "cluster": "hurd-manor",
+        "label": "Hurd Manor / The Lady Mary Inn",
+        "weather": "dusk",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3628,
+            16,
+            4242
+          ],
+          "target": [
+            3554.487708,
+            5,
+            4187.661424
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3604,
+          "z": 4214,
+          "yaw": 1.21
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.423554,
+            0.346609,
+            0.320399
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.4212,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-mary-hurd-academy",
+      "tier": "lowerMobile",
+      "cluster": "mary-hurd-academy",
+      "label": "Mary Hurd Academy",
+      "weather": "clear",
+      "file": "world-mary-hurd-academy--lowerMobile.png",
+      "sha256": "64ee7ceffe13333342226eccfbd7db3c38223f397a0f0661a5d19d6d4e234b9e",
+      "bytes": 118592,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-mary-hurd-academy",
+        "tier": "lowerMobile",
+        "cluster": "mary-hurd-academy",
+        "label": "Mary Hurd Academy",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            3685,
+            25,
+            3698
+          ],
+          "target": [
+            3583.221602,
+            4.5,
+            3596.368677
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 3632,
+          "z": 3650,
+          "yaw": 2.08
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-noble-high-school",
+      "tier": "lowerMobile",
+      "cluster": "noble-high-school",
+      "label": "Noble High School",
+      "weather": "clear",
+      "file": "world-noble-high-school--lowerMobile.png",
+      "sha256": "cad807aaade6142947e36902b581d0eef9a0cbe46fda2f3f7544887290cc4f27",
+      "bytes": 58268,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-noble-high-school",
+        "tier": "lowerMobile",
+        "cluster": "noble-high-school",
+        "label": "Noble High School",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            690,
+            55,
+            4585
+          ],
+          "target": [
+            370.977073,
+            7,
+            4278.994204
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 205,
+          "z": 4240,
+          "yaw": -1.76
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-pratt-whitney",
+      "tier": "lowerMobile",
+      "cluster": "pratt-whitney",
+      "label": "Pratt & Whitney campus",
+      "weather": "overcast",
+      "file": "world-pratt-whitney--lowerMobile.png",
+      "sha256": "0c7ac03f814d38fb6bab8ceed212cbca20d49e9ae6f0cd4d58fa0a58ba2561ff",
+      "bytes": 99861,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-pratt-whitney",
+        "tier": "lowerMobile",
+        "cluster": "pratt-whitney",
+        "label": "Pratt & Whitney campus",
+        "weather": "overcast",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            4655,
+            55,
+            4125
+          ],
+          "target": [
+            4451.210541,
+            7,
+            3770.430159
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 4450,
+          "z": 4000,
+          "yaw": 0
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "overcast",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.82,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.08,
+          "groundSnow": 0,
+          "weatherFog": 0.07,
+          "wind": 0.22,
+          "visibilityM": 1181,
+          "visibilityClass": "clear",
+          "fogNear": 153.582,
+          "fogFar": 1086.888,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.721036,
+            0.754024,
+            0.789004
+          ],
+          "sunIntensity": 0.62928,
+          "ambientSky": [
+            0.481638,
+            0.574813,
+            0.636863
+          ],
+          "ambientGround": [
+            0.339163,
+            0.403377,
+            0.398314
+          ],
+          "skyTop": [
+            0.315456,
+            0.461488,
+            0.596032
+          ],
+          "skyHorizon": [
+            0.59208,
+            0.679288,
+            0.732232
+          ],
+          "fogColor": [
+            0.512934,
+            0.588097,
+            0.618097
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.1175,
+          "roadReflectivity": 0.0464,
+          "precipitationOpacity": 0,
+          "exposure": 1.0144,
+          "saturation": 0.8616,
+          "contrast": 0.9872,
+          "bloomScale": 0.042336,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "overcast",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-town-office-police",
+      "tier": "lowerMobile",
+      "cluster": "town-office-police",
+      "label": "Town Office / Police Department",
+      "weather": "clear",
+      "file": "world-town-office-police--lowerMobile.png",
+      "sha256": "a3902f20d296bb2224ae1d8f36083f453148b91c5424d873aa49a8d15ac62094",
+      "bytes": 100293,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-town-office-police",
+        "tier": "lowerMobile",
+        "cluster": "town-office-police",
+        "label": "Town Office / Police Department",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            4028,
+            14,
+            4228
+          ],
+          "target": [
+            3973.342956,
+            4.2,
+            4176.316143
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 4000,
+          "z": 4205,
+          "yaw": -0.69
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 36299,
+        "dynamicObjects": 86,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.033696,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 328,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 328,
+            "worldCritical": 210,
+            "secondary": 0,
+            "clusters": {
+              "town-office-police": 22,
+              "cumberland-farms": 21,
+              "fire-department": 25,
+              "hurd-manor": 30,
+              "mary-hurd-academy": 56,
+              "pratt-whitney": 120,
+              "noble-high-school": 54
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-cumberland-farms",
+      "tier": "richDesktop",
+      "cluster": "cumberland-farms",
+      "label": "Cumberland Farms",
+      "weather": "night",
+      "file": "world-cumberland-farms--richDesktop.png",
+      "sha256": "f2391e4bc4019492f8146d05e97b48f1cd21f1a994b956d99c5a9dab362d8fe1",
+      "bytes": 198911,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-cumberland-farms",
+        "tier": "richDesktop",
+        "cluster": "cumberland-farms",
+        "label": "Cumberland Farms",
+        "weather": "night",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            4022,
+            13,
+            4368
+          ],
+          "target": [
+            3953.963496,
+            3.3,
+            4300.303068
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3992,
+          "z": 4338,
+          "yaw": 2.445
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1320,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.4228,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.92551,
+            0.157991,
+            -0.344194
+          ],
+          "sunColor": [
+            0.96598,
+            0.756953,
+            0.614018
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.298728,
+            0.284196,
+            0.290678
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.78,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "night",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-fire-department",
+      "tier": "richDesktop",
+      "cluster": "fire-department",
+      "label": "William Hill Fire Station",
+      "weather": "rain",
+      "file": "world-fire-department--richDesktop.png",
+      "sha256": "f8b0237f3bb1ccf36d8c3d52a6f345774a9f33e3858c8b15f8e5b1a3bc1ba8ed",
+      "bytes": 186440,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-fire-department",
+        "tier": "richDesktop",
+        "cluster": "fire-department",
+        "label": "William Hill Fire Station",
+        "weather": "rain",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3925,
+            13,
+            4225
+          ],
+          "target": [
+            3867.52624,
+            4,
+            4266.195554
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3900,
+          "z": 4248,
+          "yaw": 2.003868
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 108.42,
+          "fogFar": 767.28,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.48091,
+            0.57263,
+            0.631769
+          ],
+          "ambientGround": [
+            0.340572,
+            0.405081,
+            0.401977
+          ],
+          "skyTop": [
+            0.36368,
+            0.47464,
+            0.56096
+          ],
+          "skyHorizon": [
+            0.52164,
+            0.601804,
+            0.645356
+          ],
+          "fogColor": [
+            0.493152,
+            0.567216,
+            0.597216
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.86,
+          "precipitationOpacity": 0.72,
+          "exposure": 0.9708,
+          "saturation": 0.8016,
+          "contrast": 0.9816,
+          "bloomScale": 0.310216,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-hurd-manor",
+      "tier": "richDesktop",
+      "cluster": "hurd-manor",
+      "label": "Hurd Manor / The Lady Mary Inn",
+      "weather": "dusk",
+      "file": "world-hurd-manor--richDesktop.png",
+      "sha256": "902e5dbbf06793226df60a87a688a49464036bbcaaa71a74ffd8c071c82a8b6b",
+      "bytes": 244526,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-hurd-manor",
+        "tier": "richDesktop",
+        "cluster": "hurd-manor",
+        "label": "Hurd Manor / The Lady Mary Inn",
+        "weather": "dusk",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3628,
+            16,
+            4242
+          ],
+          "target": [
+            3554.487708,
+            5,
+            4187.661424
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 3604,
+          "z": 4214,
+          "yaw": 1.21
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.27382,
+            0.349136,
+            0.460767
+          ],
+          "ambientGround": [
+            0.122853,
+            0.156193,
+            0.148274
+          ],
+          "skyTop": [
+            0.039961,
+            0.080558,
+            0.141613
+          ],
+          "skyHorizon": [
+            0.423554,
+            0.346609,
+            0.320399
+          ],
+          "fogColor": [
+            0.225641,
+            0.28363,
+            0.320912
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.23184,
+          "saturation": 0.948,
+          "contrast": 1.06928,
+          "bloomScale": 0.78,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-mary-hurd-academy",
+      "tier": "richDesktop",
+      "cluster": "mary-hurd-academy",
+      "label": "Mary Hurd Academy",
+      "weather": "clear",
+      "file": "world-mary-hurd-academy--richDesktop.png",
+      "sha256": "9734b9e10272cb486f2fa4a2a435fadd4773c4d0fa7aa2e8462a11e8bd8f59f4",
+      "bytes": 244063,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-mary-hurd-academy",
+        "tier": "richDesktop",
+        "cluster": "mary-hurd-academy",
+        "label": "Mary Hurd Academy",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            3685,
+            25,
+            3698
+          ],
+          "target": [
+            3583.221602,
+            4.5,
+            3596.368677
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 3632,
+          "z": 3650,
+          "yaw": 2.08
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-noble-high-school",
+      "tier": "richDesktop",
+      "cluster": "noble-high-school",
+      "label": "Noble High School",
+      "weather": "clear",
+      "file": "world-noble-high-school--richDesktop.png",
+      "sha256": "eaf4f29b23f247a4b5a83907ab72dde9a84f3566f1dffd312539431e56d6b3f7",
+      "bytes": 136473,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-noble-high-school",
+        "tier": "richDesktop",
+        "cluster": "noble-high-school",
+        "label": "Noble High School",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            690,
+            55,
+            4585
+          ],
+          "target": [
+            370.977073,
+            7,
+            4278.994204
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 205,
+          "z": 4240,
+          "yaw": -1.76
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-pratt-whitney",
+      "tier": "richDesktop",
+      "cluster": "pratt-whitney",
+      "label": "Pratt & Whitney campus",
+      "weather": "overcast",
+      "file": "world-pratt-whitney--richDesktop.png",
+      "sha256": "b407f89c8a5c86ee0dd9a697401f5ec29cc923991b55ef1e535d6d1edba2d8b4",
+      "bytes": 238615,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-pratt-whitney",
+        "tier": "richDesktop",
+        "cluster": "pratt-whitney",
+        "label": "Pratt & Whitney campus",
+        "weather": "overcast",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            4655,
+            55,
+            4125
+          ],
+          "target": [
+            4451.210541,
+            7,
+            3770.430159
+          ],
+          "rig": "world-cinematic-wide"
+        },
+        "car": {
+          "x": 4450,
+          "z": 4000,
+          "yaw": 0
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "overcast",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.82,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.08,
+          "groundSnow": 0,
+          "weatherFog": 0.07,
+          "wind": 0.22,
+          "visibilityM": 1181,
+          "visibilityClass": "clear",
+          "fogNear": 153.582,
+          "fogFar": 1086.888,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.721036,
+            0.754024,
+            0.789004
+          ],
+          "sunIntensity": 0.62928,
+          "ambientSky": [
+            0.481638,
+            0.574813,
+            0.636863
+          ],
+          "ambientGround": [
+            0.339163,
+            0.403377,
+            0.398314
+          ],
+          "skyTop": [
+            0.315456,
+            0.461488,
+            0.596032
+          ],
+          "skyHorizon": [
+            0.59208,
+            0.679288,
+            0.732232
+          ],
+          "fogColor": [
+            0.512934,
+            0.588097,
+            0.618097
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.1175,
+          "roadReflectivity": 0.08,
+          "precipitationOpacity": 0,
+          "exposure": 1.0144,
+          "saturation": 0.8616,
+          "contrast": 0.9872,
+          "bloomScale": 0.0784,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "overcast",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    },
+    {
+      "id": "world-town-office-police",
+      "tier": "richDesktop",
+      "cluster": "town-office-police",
+      "label": "Town Office / Police Department",
+      "weather": "clear",
+      "file": "world-town-office-police--richDesktop.png",
+      "sha256": "c4d6890447cf77503ca29dc735c81481443d2fce2c6f7a7c28d20a11030340cc",
+      "bytes": 206974,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-world-capture-result-v1",
+        "id": "world-town-office-police",
+        "tier": "richDesktop",
+        "cluster": "town-office-police",
+        "label": "Town Office / Police Department",
+        "weather": "clear",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            4028,
+            14,
+            4228
+          ],
+          "target": [
+            3973.342956,
+            4.2,
+            4176.316143
+          ],
+          "rig": "world-cinematic"
+        },
+        "car": {
+          "x": 4000,
+          "z": 4205,
+          "yaw": -0.69
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 40017,
+        "dynamicObjects": 167,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "north-berwick",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 160.589,
+          "fogFar": 1136.476,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.96598,
+            0.91732,
+            0.81622
+          ],
+          "sunIntensity": 1.1304,
+          "ambientSky": [
+            0.48538,
+            0.586041,
+            0.663061
+          ],
+          "ambientGround": [
+            0.304381,
+            0.365542,
+            0.350405
+          ],
+          "skyTop": [
+            0.21408,
+            0.43384,
+            0.66976
+          ],
+          "skyHorizon": [
+            0.7044,
+            0.80284,
+            0.87076
+          ],
+          "fogColor": [
+            0.588975,
+            0.668363,
+            0.698362
+          ],
+          "practicalColor": [
+            1,
+            0.73,
+            0.43
+          ],
+          "moonColor": [
+            0.35,
+            0.47,
+            0.7
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.10375,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.072,
+          "saturation": 0.948,
+          "contrast": 1.016,
+          "bloomScale": 0.0624,
+          "industrialTone": 0,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "clear",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "worldExpansion": {
+          "schema": "reborn-north-berwick-world-v1",
+          "contractId": "north-berwick-world-coherence-v1",
+          "objects": 3260,
+          "worldCriticalVisible": 210,
+          "clusters": [
+            "cumberland-farms",
+            "district-connectors",
+            "fire-department",
+            "hurd-manor",
+            "mary-hurd-academy",
+            "noble-high-school",
+            "pratt-whitney",
+            "town-office-police"
+          ],
+          "summary": {
+            "schema": "reborn-north-berwick-world-v1",
+            "contractId": "north-berwick-world-coherence-v1",
+            "tier": "richDesktop",
+            "props": 3260,
+            "worldCritical": 210,
+            "secondary": 2932,
+            "clusters": {
+              "town-office-police": 140,
+              "cumberland-farms": 100,
+              "fire-department": 72,
+              "hurd-manor": 132,
+              "mary-hurd-academy": 534,
+              "pratt-whitney": 1329,
+              "noble-high-school": 897,
+              "district-connectors": 56
+            },
+            "districtIds": [
+              "town-office-police",
+              "cumberland-farms",
+              "fire-department",
+              "hurd-manor",
+              "olde-woolen-mill",
+              "allards-market",
+              "mary-hurd-academy",
+              "hannaford",
+              "pratt-whitney",
+              "noble-high-school",
+              "riverside-farm-stand"
+            ]
+          },
+          "ownerVisualApproval": "pending",
+          "d05WorldExpansion": "pending"
+        }
+      }
+    }
+  ],
+  "recordedPageErrors": {
+    "richDesktop": [],
+    "lowerMobile": []
+  },
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerVisualApproval": "pending",
+    "d05WorldExpansion": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

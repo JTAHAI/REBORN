@@ -1,0 +1,88 @@
+{
+  "schema": "reborn-save-lifecycle-test-evidence-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "name": "save lifecycle contract validates exact Build 068 runtime",
+      "status": "passed"
+    },
+    {
+      "name": "embedded default contract matches checked-in contract",
+      "status": "passed"
+    },
+    {
+      "name": "primary save and story keys remain unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "resume policy is explicit confirmation only",
+      "status": "passed"
+    },
+    {
+      "name": "checkpoint generation is deterministic for identical bytes and time",
+      "status": "passed"
+    },
+    {
+      "name": "same-runtime checkpoint round trips exactly",
+      "status": "passed"
+    },
+    {
+      "name": "checkpoint summary exposes only bounded resume facts",
+      "status": "passed"
+    },
+    {
+      "name": "tampered checkpoint fails closed",
+      "status": "passed"
+    },
+    {
+      "name": "runtime mismatch fails closed",
+      "status": "passed"
+    },
+    {
+      "name": "stale checkpoint fails closed",
+      "status": "passed"
+    },
+    {
+      "name": "future checkpoint fails closed",
+      "status": "passed"
+    },
+    {
+      "name": "size limit is enforced before storage",
+      "status": "passed"
+    },
+    {
+      "name": "Blackwater checkpoints are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "story and arcade modes are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "menu checkpoints are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "missing simulation state is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "invalid JSON inspection returns an error rather than throwing",
+      "status": "passed"
+    },
+    {
+      "name": "production checkpoint restores to pause before motion",
+      "status": "passed"
+    },
+    {
+      "name": "production checkpoint does not alter primary storage keys",
+      "status": "passed"
+    },
+    {
+      "name": "resume runtime is local-only and offers export before discard",
+      "status": "passed"
+    }
+  ]
+}

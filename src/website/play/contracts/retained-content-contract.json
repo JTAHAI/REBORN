@@ -1,0 +1,205 @@
+{
+  "schema": "reborn-retained-content-contract-v3",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "story": {
+    "chapters": [
+      {
+        "id": "ignition",
+        "number": "01",
+        "mode": "free",
+        "success": "live mission complete with Buttercup intact"
+      },
+      {
+        "id": "road",
+        "number": "02",
+        "mode": "run",
+        "success": "all nine Harbor Run gates before the 150-second limit"
+      },
+      {
+        "id": "ghost",
+        "number": "03",
+        "mode": "pursuit",
+        "success": "ten continuous seconds outside every active patrol line of sight"
+      },
+      {
+        "id": "evolve",
+        "number": "04",
+        "mode": "arena",
+        "success": "three raiders disabled with Buttercup intact"
+      }
+    ],
+    "contiguousUnlocks": true,
+    "replayAllowed": true,
+    "failureNeverAdvances": true
+  },
+  "standaloneActivities": [
+    {
+      "id": "harbor-run",
+      "mode": "run",
+      "requiredCheckpoints": 9,
+      "timeLimitSeconds": 150,
+      "gradeSeconds": {
+        "S": 95,
+        "A": 115,
+        "B": 135,
+        "C": 150
+      },
+      "scoreWeights": {
+        "time": 0.65,
+        "health": 0.25,
+        "objectives": 0.1
+      }
+    },
+    {
+      "id": "lose-the-tail",
+      "mode": "pursuit",
+      "requiredEscapeSeconds": 10,
+      "gradeSeconds": {
+        "S": 45,
+        "A": 65,
+        "B": 90,
+        "C": 120
+      },
+      "scoreWeights": {
+        "time": 0.45,
+        "health": 0.35,
+        "objectives": 0.2
+      }
+    },
+    {
+      "id": "breaker-yard",
+      "mode": "arena",
+      "requiredKills": 3,
+      "gradeSeconds": {
+        "S": 75,
+        "A": 105,
+        "B": 140,
+        "C": 180
+      },
+      "scoreWeights": {
+        "time": 0.45,
+        "health": 0.35,
+        "objectives": 0.2
+      }
+    }
+  ],
+  "activityCompletion": {
+    "grades": [
+      "S",
+      "A",
+      "B",
+      "C"
+    ],
+    "bestGradeOrder": [
+      "S",
+      "A",
+      "B",
+      "C"
+    ],
+    "scoreRange": [
+      0,
+      1000
+    ],
+    "cleanCompletionRequiresHealthAtLeast": 70,
+    "attemptAndFailureCountersBounded": true,
+    "invalidResultCannotSetGrade": true
+  },
+  "townEvents": {
+    "catalogCount": 31,
+    "world": "north-berwick",
+    "mode": "free",
+    "validFinalStates": [
+      "resolved",
+      "failed",
+      "expired-with-consequence"
+    ],
+    "trackedChoices": [
+      "help",
+      "call",
+      "warn",
+      "detour",
+      "continue",
+      "unsafe",
+      "accept",
+      "timed-out"
+    ],
+    "completionLedgerTracksEveryResolvedId": true,
+    "catalogCoverageByType": true,
+    "choiceCoverageTracked": true,
+    "reducedLaneNeverDisconnectsRoadGraph": true,
+    "unsafeJettaCanWithdrawWithoutTrustPenalty": true
+  },
+  "save": {
+    "location": "995.reborn.save.v1/content",
+    "schema": "reborn-retained-content-state-v1",
+    "historyLimit": 96,
+    "existingStoryKeyPreserved": true,
+    "backwardCompatibleSanitization": true,
+    "narrativeLedger": "995.reborn.save.v1/content/narrative"
+  },
+  "acceptance": {
+    "fourChapterCompletionCanBeProvedFromFreshProgress": true,
+    "standaloneActivitiesRemainIndependent": true,
+    "standaloneGradesUseLiveResultFields": true,
+    "invalidResultCannotAdvance": true,
+    "townOutcomeDeduplicated": true,
+    "allTownCatalogTypesCanBeRepresented": true,
+    "allAdvertisedG03ContentHasRuntimeEntryPoint": true,
+    "externalPlaytestApproval": "pending",
+    "allThreePassengerStoriesTracked": true,
+    "allSixEchoAnchorsTracked": true,
+    "narrativeCompletionDerivedFromProductionState": true,
+    "duplicateNarrativeCreditRejected": true,
+    "narrativeInterruptionRestoresWithoutFalseCompletion": true
+  },
+  "passengerStories": {
+    "world": "north-berwick",
+    "mode": "free",
+    "ids": [
+      "long-way-home",
+      "last-part",
+      "first-snow"
+    ],
+    "orderedUnlocks": true,
+    "requiredLifecycle": [
+      "entry",
+      "objective-progression",
+      "choice",
+      "completion",
+      "persistence",
+      "re-entry",
+      "interruption",
+      "restore"
+    ],
+    "completionRequiresDirectorState": true,
+    "duplicateCompletionIgnored": true,
+    "crossWorldLeakageRejected": true
+  },
+  "echoRoads": {
+    "world": "north-berwick",
+    "mode": "free",
+    "anchors": [
+      "town-office-police",
+      "cumberland-farms",
+      "fire-department",
+      "olde-woolen-mill",
+      "hurd-manor",
+      "allards-market"
+    ],
+    "eras": [
+      "present",
+      "memory"
+    ],
+    "choices": [
+      "place",
+      "feeling",
+      "quiet"
+    ],
+    "completionRequiresBothErasAndChoice": true,
+    "duplicateRewardsIgnored": true,
+    "passengerConflictRejected": true,
+    "restoreSupported": true
+  }
+}

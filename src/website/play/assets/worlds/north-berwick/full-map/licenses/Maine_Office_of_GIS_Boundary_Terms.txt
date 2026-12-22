@@ -1,0 +1,9 @@
+Maine Town and Townships Boundary Polygons Dissolved Feature
+Source: https://www.arcgis.com/sharing/rest/content/items/b0c7b943162f45e48b3a829b7f35709a?f=json
+Required attribution: Maine Office of GIS
+Provider accessInformation: MaineIT GIS, Maine GeoLibrary, MaineDOT, USGS, USDC, US Census Bureau
+
+Provider licenseInfo (HTML removed; wording retained):
+     Disclaimer:  The Maine Office of GIS and the Maine GeoLibrary give no warranty, expressed or implied, as to the accuracy, reliability, or completeness of these data. The Maine Office of GIS and the Maine GeoLibrary shall not be held liable for improper or incorrect use of the data described and/or contained herein.   Access:  Public. Data made available through the Maine GeoLibrary Data Catalog is free to use by private and commercial entities with appropriate attribution.   Use:  User assumes risk. It is the responsibility of the data user to use the data appropriately and consistent within the limitations of geospatial data in general and these data in particular.   Not for use in scales greater than 1:24,000.     Attribution:  “Maine Office of GIS”.    
+
+Project use: approximate municipal clipping/extent. This mapping-scale boundary is not a cadastral or legal boundary survey.

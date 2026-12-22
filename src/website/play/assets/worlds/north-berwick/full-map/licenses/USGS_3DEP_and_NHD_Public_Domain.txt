@@ -1,0 +1,30 @@
+USGS 3DEP AND NHD SOURCE NOTICE
+
+Elevation / LiDAR source:
+2022 USGS Lidar: South Central Maine
+Project ME_SouthCentral_B22 / ME_SouthCentral_1_B22
+Acquisition interval: April 7–21, 2022
+Dataset credit: NV5 Geospatial, USGS
+Catalog/access support: NOAA Office for Coastal Management
+
+USGS identifies 3DEP products as public domain and states that they are available free of charge without use restrictions.
+https://www.usgs.gov/3d-elevation-program/
+https://catalog.data.gov/dataset/1-meter-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collection
+
+Specific project metadata, dates, coordinate reference and use limitations:
+https://www.fisheries.noaa.gov/inport/item/71691/full-list
+
+Source original LAZ directory:
+https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/ME_SouthCentral_B22/ME_SouthCentral_1_B22/LAZ/
+
+Source EPT index:
+https://s3-us-west-2.amazonaws.com/usgs-lidar-public/ME_SouthCentral_1_B22/ept.json
+
+Hydrography source:
+U.S. Geological Survey, National Hydrography Dataset.
+The provider service identifies NHD as public-domain, open/nonproprietary data without use constraints.
+https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer
+
+Source limitations remain relevant. The 2022 elevation is not a present-condition survey; the NHD source is mapping-scale hydrography, not a current bank/water-level survey. The modeled reconstructions, interpolation, sampled subsets and appearance are described in project metadata and are not official USGS architectural/vegetation products.
+
+This notice identifies the public-domain source observations and their credit. It does not label unrelated OSM/Microsoft/software components public domain or imply source-provider endorsement of the reconstruction.

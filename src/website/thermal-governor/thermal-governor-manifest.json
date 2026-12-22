@@ -1,0 +1,16 @@
+{
+  "name": "99½ REBORN Thermal Governor Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "route": "/thermal-governor/",
+  "playRoute": "/play/?build=f58atmosphere67",
+  "standaloneZip": "REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+  "features": [
+    "mobile thermal score and stepped frame caps",
+    "desktop heavy-scene pacing guard",
+    "graphics recovery 20 FPS safety cap",
+    "local in-game Thermal Governor report",
+    "no telemetry or backend"
+  ],
+  "status": "local static package only; not physical-device thermal/FPS certification"
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "reborn-owner-acceptance-contract-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.65.0-full-map-p068",
+  "routeContractId": "buttercup-drive-north-berwick-v1",
+  "purpose": "Local-only evidence recorder for the remaining owner and physical-device acceptance portions of C06, D04, E03 and E04. The recorder enables explicit review; it does not infer approval.",
+  "storage": {
+    "activeKey": "995.reborn.acceptance.v1",
+    "importsKey": "995.reborn.acceptance.imports.v1",
+    "localOnly": true,
+    "networkUpload": false,
+    "explicitExportOnly": true,
+    "maxImportedSessions": 8,
+    "maxFrameSamples": 90000
+  },
+  "evidence": {
+    "sessionSchema": "reborn-owner-acceptance-session-v1",
+    "bundleSchema": "reborn-owner-acceptance-bundle-v1",
+    "frameColumns": [
+      "intervalMs",
+      "frameCap",
+      "scalePermille",
+      "latenessMs",
+      "speedCentiMps"
+    ],
+    "frameCollection": "Every admitted presented frame while the application is actively driving and visible. Paused, menu, hidden-tab and deliberate non-driving intervals are excluded and counted separately.",
+    "browserReportedDeviceData": true,
+    "rawFrameIntervalsIncluded": true
+  },
+  "heroReview": {
+    "sourceModelSha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+    "protectedComponents": 30,
+    "runtimeMaterialBatches": 6,
+    "captures": [
+      {
+        "id": "front-three-quarter",
+        "label": "Front three-quarter",
+        "path": "./audit/fixed-captures/canvas-compatibility/front-three-quarter.png",
+        "sha256": "fe4b27582bcdebe89db3c9644aaf13b624703bfbddd25c1a07036078934e4295"
+      },
+      {
+        "id": "rear-three-quarter",
+        "label": "Rear three-quarter",
+        "path": "./audit/fixed-captures/canvas-compatibility/rear-three-quarter.png",
+        "sha256": "81323b8140d0389593e8be6883e227784ba9f8d0372a115a313aaa22896a282e"
+      },
+      {
+        "id": "driver-side",
+        "label": "Driver side",
+        "path": "./audit/fixed-captures/canvas-compatibility/driver-side.png",
+        "sha256": "faaad95dabe5abc6f69e8d289d8ca453207617f4b286bb36aa662fb67d8eb4f6"
+      },
+      {
+        "id": "roof-front",
+        "label": "Roof and front",
+        "path": "./audit/fixed-captures/canvas-compatibility/roof-front.png",
+        "sha256": "f92f7e42c4b81b26879f9d16ed9399463d098baeb99c22a8a7e87e63ae67087e"
+      }
+    ],
+    "approvalRequires": [
+      "all four exact capture views reviewed",
+      "reviewer name entered",
+      "explicit approved or changes-requested decision"
+    ],
+    "status": "pending-owner-decision"
+  },
+  "routeReview": {
+    "minimumActiveDriveSeconds": 480,
+    "targetDriveSeconds": [
+      480,
+      720
+    ],
+    "fixedCapturePoints": 5,
+    "requiredInteractions": [
+      "map",
+      "weather-change",
+      "pause-resume",
+      "photo-capture",
+      "local-save-resume"
+    ],
+    "approvalRequires": [
+      "mapped route complete",
+      "all required interactions recorded",
+      "minimum active drive time met",
+      "explicit owner route decision"
+    ],
+    "status": "pending-owner-and-device-evidence"
+  },
+  "drivingReview": {
+    "ratings": [
+      "steering",
+      "braking",
+      "camera",
+      "overall"
+    ],
+    "ratingScale": [
+      1,
+      5
+    ],
+    "approvalRequires": [
+      "route evidence ready",
+      "all ratings recorded",
+      "reviewer name entered",
+      "explicit approved or changes-requested decision"
+    ],
+    "status": "pending-owner-decision"
+  },
+  "profiles": {
+    "desktopChromium": {
+      "label": "Desktop Chromium · keyboard or controller",
+      "targetPresentedFps": 60,
+      "minimumAverageRatio": 0.95,
+      "maximumP95PeriodMultiplier": 1.25,
+      "maximumP99PeriodMultiplier": 2.0,
+      "longFrameThresholdMs": 100,
+      "minimumActiveDriveSeconds": 480,
+      "requiredInput": "keyboardOrController"
+    },
+    "androidChromeTouch": {
+      "label": "Android Chrome landscape · touch",
+      "targetPresentedFps": 30,
+      "minimumAverageRatio": 0.95,
+      "maximumP95PeriodMultiplier": 1.25,
+      "maximumP99PeriodMultiplier": 2.0,
+      "longFrameThresholdMs": 100,
+      "minimumActiveDriveSeconds": 480,
+      "requiredInput": "touch"
+    },
+    "other": {
+      "label": "Other / exploratory device",
+      "targetPresentedFps": 30,
+      "minimumAverageRatio": 0.0,
+      "maximumP95PeriodMultiplier": 99,
+      "maximumP99PeriodMultiplier": 99,
+      "longFrameThresholdMs": 100,
+      "minimumActiveDriveSeconds": 0,
+      "requiredInput": null
+    }
+  },
+  "inputEvidence": {
+    "keyboard": {
+      "minimumControlEvents": 10,
+      "minimumActiveFrames": 60
+    },
+    "controller": {
+      "requiresGamepadConnection": true,
+      "minimumActiveFrames": 60
+    },
+    "touch": {
+      "minimumControlEvents": 10,
+      "minimumActiveFrames": 60
+    },
+    "note": "Connection alone is not acceptance. A supported path must produce actual control activity during a recorded drive."
+  },
+  "aggregateClosure": {
+    "C06": [
+      "explicit hero approval tied to exact runtime/model/capture hashes"
+    ],
+    "D04": [
+      "route evidence ready",
+      "explicit owner route approval",
+      "qualifying desktop evidence",
+      "qualifying mobile evidence"
+    ],
+    "E03": [
+      "route evidence ready",
+      "explicit owner driving-feel approval"
+    ],
+    "E04": [
+      "qualifying keyboard evidence",
+      "qualifying controller evidence",
+      "qualifying touch evidence",
+      "qualifying desktop evidence",
+      "qualifying mobile evidence"
+    ]
+  },
+  "approval": {
+    "C06": "pending",
+    "D04": "pending",
+    "E03": "pending",
+    "E04": "pending",
+    "inferenceAllowed": false,
+    "note": "This contract and its automated checks may establish evidence readiness. Only an explicit exported owner/device record can close a human or physical-device gate."
+  }
+}

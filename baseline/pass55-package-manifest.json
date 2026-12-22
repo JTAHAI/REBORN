@@ -1,0 +1,25 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 55,
+  "build": 64,
+  "runtime": "0.61.0-north-berwick-coherence-p064",
+  "inputFilename": "REBORN-PASS-55-NORTH-BERWICK-COHERENCE-FULL-WEBSITE.zip",
+  "inputSha256": "71b9ef9328c52f48dcaa1e250515456737231ee6d27d8184cb0297ce23f0f227",
+  "inputBytes": 21719500,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-55-NORTH-BERWICK-COHERENCE-Standalone.zip",
+    "sha256": "3cbaedea3cd6a37b6674c2159ac8a6f5fe68b3773a0cfacffac35797cc056eb3",
+    "bytes": 10261531
+  },
+  "externalStandalone": {
+    "filename": "REBORN-PASS-55-NORTH-BERWICK-COHERENCE-Standalone.zip",
+    "sha256": "3cbaedea3cd6a37b6674c2159ac8a6f5fe68b3773a0cfacffac35797cc056eb3",
+    "bytes": 10261531
+  },
+  "evidenceSha256": "57bffe4ced6a015cc172d0e7ade2d651dde4136f60d5cf3db6f3edb02d8070df",
+  "verificationSha256": "0354cc9ca0e2757879da21161237ccd0c45d9d879f7d5ae26a2adf977160137a",
+  "readmeSha256": "03d41d30827ceae3593aa2baa2cb536b4795c0649c922d192701274f3def3e6d",
+  "playIndexSha256": "f3426b0df9b5c27ab2e33d03b7a2bb1fe1f28e404dbb129b732284555b9fe9fc",
+  "sourceTreeSha256": "926bfffbf4264477f39b2ea723cc839cb6664054e8c237c34c307b82af70a809",
+  "note": "Hashes identify the exact Pass 55 package used as the Pass 56 source baseline. The editable canonical source is workspace/ inside the Pass 55 test-evidence ZIP."
+}

@@ -1,0 +1,10 @@
+99½ REBORN — Known Limitations for Public Playtest
+
+- Playable pre-alpha, not final handling, physics, art, balance, or frame-rate certification.
+- Browser storage can be cleared or evicted by the browser or device. Export backups matter.
+- Multi-tab save protection only works with cooperating Build 018+ clients. Close old tabs after upgrading.
+- WebGL recovery pauses and restarts safely, but it is not a guarantee against every GPU or driver failure.
+- The North Berwick world is a bundled game map, not a live navigation or surveying product.
+- Echo Roads and story fixtures are authored/fictionalized game content unless explicitly marked otherwise.
+- No account, cloud save, telemetry endpoint, or hosted feedback backend is included in this package.
+- This is not submitted, certified, approved, or listed by Epic, Steam, Microsoft, itch.io, Volkswagen, or any storefront.

@@ -1,0 +1,217 @@
+{
+  "schema": "reborn-blackwater-capture-contract-v1",
+  "id": "blackwater-fixed-captures-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "world": "Blackwater",
+  "presentationContractId": "blackwater-chapter-activity-coherence-v1",
+  "tiers": {
+    "richDesktop": {
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "lowerMobile": {
+      "dimensions": [
+        844,
+        390
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "blackwater-motorworks-intro",
+      "cluster": "motorworks",
+      "label": "Motorworks departure",
+      "weather": "dusk",
+      "mode": "free",
+      "time": 4,
+      "car": {
+        "x": 112,
+        "z": 315,
+        "yaw": -1.5707963267948966
+      },
+      "camera": {
+        "eye": [
+          82,
+          12,
+          341
+        ],
+        "target": [
+          139,
+          3,
+          315
+        ],
+        "rig": "wide-third-person"
+      }
+    },
+    {
+      "id": "blackwater-first-light",
+      "cluster": "first-light",
+      "label": "First Light on Mill Street",
+      "weather": "rain",
+      "mode": "free",
+      "time": 18,
+      "car": {
+        "x": 100,
+        "z": 263,
+        "yaw": 0
+      },
+      "camera": {
+        "eye": [
+          132,
+          13,
+          285
+        ],
+        "target": [
+          100,
+          3,
+          240
+        ],
+        "rig": "chase"
+      }
+    },
+    {
+      "id": "blackwater-mill-run",
+      "cluster": "mill-district",
+      "label": "Mill district Harbor Run",
+      "weather": "overcast",
+      "mode": "run",
+      "time": 48,
+      "missionCheckpoint": 3,
+      "car": {
+        "x": -100,
+        "z": -116,
+        "yaw": 0
+      },
+      "camera": {
+        "eye": [
+          -66,
+          18,
+          -73
+        ],
+        "target": [
+          -185,
+          6,
+          -112
+        ],
+        "rig": "wide-third-person"
+      }
+    },
+    {
+      "id": "blackwater-harbor-run",
+      "cluster": "harbor-waterfront",
+      "label": "Harbor waterfront run",
+      "weather": "dusk",
+      "mode": "run",
+      "time": 82,
+      "missionCheckpoint": 6,
+      "car": {
+        "x": 300,
+        "z": -250,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "eye": [
+          290,
+          18,
+          -320
+        ],
+        "target": [
+          380,
+          5,
+          -250
+        ],
+        "rig": "wide-third-person"
+      }
+    },
+    {
+      "id": "blackwater-coast-road",
+      "cluster": "coast-road",
+      "label": "Coast Road home straight",
+      "weather": "dusk",
+      "mode": "run",
+      "time": 112,
+      "missionCheckpoint": 7,
+      "car": {
+        "x": 300,
+        "z": 115,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "eye": [
+          268,
+          12,
+          160
+        ],
+        "target": [
+          310,
+          4,
+          75
+        ],
+        "rig": "chase"
+      }
+    },
+    {
+      "id": "blackwater-pursuit-alleys",
+      "cluster": "pursuit-alleys",
+      "label": "Lose the Tail alleys",
+      "weather": "rain",
+      "mode": "pursuit",
+      "time": 36,
+      "car": {
+        "x": -100,
+        "z": 86,
+        "yaw": 0
+      },
+      "camera": {
+        "eye": [
+          -100,
+          10,
+          170
+        ],
+        "target": [
+          -100,
+          4,
+          35
+        ],
+        "rig": "chase"
+      }
+    },
+    {
+      "id": "blackwater-breaker-yard",
+      "cluster": "breaker-yard",
+      "label": "Breaker Yard evolution",
+      "weather": "dusk",
+      "mode": "arena",
+      "time": 52,
+      "car": {
+        "x": -412,
+        "z": 386,
+        "yaw": 3.141592653589793
+      },
+      "camera": {
+        "eye": [
+          -350,
+          15,
+          414
+        ],
+        "target": [
+          -430,
+          4,
+          330
+        ],
+        "rig": "wide-third-person"
+      }
+    }
+  ],
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerWorldApproval": "pending",
+    "d06BlackwaterCoherence": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

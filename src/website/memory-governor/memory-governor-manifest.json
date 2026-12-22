@@ -1,0 +1,15 @@
+{
+  "build": "Build 058",
+  "pass": 40,
+  "version": "0.64.0-world-atmosphere-p067",
+  "route": "/memory-governor/",
+  "features": [
+    "memory pressure scoring",
+    "mobile memory trim/protect frame caps",
+    "weather FX memory divider",
+    "local Memory Governor overlay",
+    "local JSON memory report",
+    "no telemetry or backend"
+  ],
+  "limits": "Local static package; not physical-device memory or FPS certification."
+}

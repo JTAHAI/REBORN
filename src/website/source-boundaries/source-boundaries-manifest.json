@@ -1,0 +1,22 @@
+{
+  "schema": "reborn-source-boundaries-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/source-boundaries-contract.json",
+  "moduleCount": 10,
+  "logicalBoundaries": [
+    "Core",
+    "Story",
+    "Renderer",
+    "Vehicle",
+    "Input",
+    "Audio",
+    "Application"
+  ],
+  "nonEmptyInlineRuntimeScripts": 0,
+  "behaviorPreservingExtraction": true,
+  "engineRewrite": false,
+  "ownerApproval": false,
+  "physicalDeviceApproval": false
+}

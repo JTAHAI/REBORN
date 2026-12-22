@@ -1,0 +1,100 @@
+{
+  "version": "0.64.0-world-atmosphere-p067",
+  "notes": "Build 058 tester reference. K opens a simulation-frozen local Photo Mode while driving, replaying a memory or inspecting Buttercup. M/P remain gameplay controls; diagnostics require Ctrl+Alt chords.",
+  "driving": [
+    {
+      "key": "ArrowUp / W",
+      "action": "Accelerate"
+    },
+    {
+      "key": "ArrowDown / S",
+      "action": "Brake or reverse"
+    },
+    {
+      "key": "ArrowLeft / A",
+      "action": "Steer left"
+    },
+    {
+      "key": "ArrowRight / D",
+      "action": "Steer right"
+    },
+    {
+      "key": "Escape",
+      "action": "Pause or back out of active drive UI"
+    }
+  ],
+  "gameplay": [
+    {
+      "key": "J",
+      "action": "Open Jetta hub / Drive Memories path where available"
+    },
+    {
+      "key": "P",
+      "action": "Pause/resume where available"
+    },
+    {
+      "key": "M",
+      "action": "Map/pause map path where available"
+    },
+    {
+      "key": "F",
+      "action": "Nearby incident/story prompt where available"
+    },
+    {
+      "key": "1 / 2 / 3",
+      "action": "Passenger response choices"
+    }
+  ],
+  "replay": [
+    {
+      "key": "Space",
+      "action": "Replay pause/resume"
+    },
+    {
+      "key": "C",
+      "action": "Replay camera cycle"
+    }
+  ],
+  "diagnostics": [
+    {
+      "key": "Ctrl+Alt+I",
+      "action": "Input Lab"
+    },
+    {
+      "key": "Ctrl+Alt+O",
+      "action": "Audio Lab"
+    },
+    {
+      "key": "Ctrl+Alt+P",
+      "action": "Performance Lab"
+    },
+    {
+      "key": "Ctrl+Alt+U",
+      "action": "Visual report"
+    },
+    {
+      "key": "Ctrl+Alt+Y",
+      "action": "Render Optimizer"
+    },
+    {
+      "key": "Ctrl+Alt+L",
+      "action": "Frame Pacer"
+    },
+    {
+      "key": "Ctrl+Alt+H",
+      "action": "Thermal Governor"
+    },
+    {
+      "key": "Ctrl+Alt+B",
+      "action": "Battery Governor"
+    },
+    {
+      "key": "Ctrl+Alt+M",
+      "action": "Memory Governor"
+    },
+    {
+      "key": "F8",
+      "action": "GPU Governor"
+    }
+  ]
+}

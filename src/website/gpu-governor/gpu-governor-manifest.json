@@ -1,0 +1,20 @@
+{
+  "build": "Build 058",
+  "pass": 40,
+  "version": "0.64.0-world-atmosphere-p067",
+  "route": "/gpu-governor/",
+  "features": [
+    "fail-closed Buttercup hero batch and instance protection",
+    "107 imported GLB exterior primitives merged into six identical-material batches",
+    "protected main-scene draw-call floor with optional-pass budget scheduling",
+    "adaptive shader/material simplification tiers",
+    "local-light and nonessential object/material batch budgets",
+    "texture and atlas dimension budget",
+    "governed shadow, reflection, probe and bloom cadence",
+    "mobile rain/weather FX divider",
+    "opt-in local WebGL renderer regression API for quality, balanced, recovery, lean and protect",
+    "local GPU Governor overlay and JSON export",
+    "no telemetry or backend"
+  ],
+  "limits": "Static local browser optimization. Not physical-device GPU, FPS, thermal, battery, memory, accessibility, legal or storefront certification."
+}

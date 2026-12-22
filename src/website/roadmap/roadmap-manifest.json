@@ -1,0 +1,66 @@
+{
+  "name": "99½ REBORN Roadmap Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": 67,
+  "pass": 58,
+  "status": "pre-RC",
+  "privacy": "static local files only; no telemetry, account, or backend",
+  "currentRelease": {
+    "label": "Build 067 — Unified Lighting, Weather & Visibility Candidate",
+    "summary": "D07 engineering is complete across both production worlds; owner and physical-device acceptance remain open."
+  },
+  "completed": [
+    "Reliable production-renderer Photo Mode with current-world captions and PNG-bound SHA-256 reports",
+    "North Berwick bundled world and MkIV Jetta model",
+    "Static front-end-only browser play and standalone ZIP",
+    "Chrome redirected-cache loading repair and /repair/ route",
+    "Drive memories, ghosts, replay, diagnostic audio, Workshop, weather, passengers and Echo Roads",
+    "Accessibility Kit — public checklist, keyboard map, and local-only reporting references",
+    "Independent Buttercup component oracle and fixed-capture pixel regression gate",
+    "Versioned world-state preservation across temporary map and memory-replay transitions",
+    "Renderer-matched rotated collision footprints and exact collision line-of-sight",
+    "Unified governor arbiter with protected Buttercup and mission-critical visibility",
+    "Two-cycle destructive native WebGL2 context-loss and restoration proof",
+    "Actual per-pass renderer accounting separated from explicitly labeled resource estimates",
+    "Owner-truth Buttercup reference brief with explicit unknowns and pending owner approval",
+    "Fail-closed production vehicle contract bound to the independent GLB oracle",
+    "Frozen synthetic production handling characterization and deterministic three-rig camera contract",
+    "Five-checkpoint 3.87-mile North Berwick vertical-slice route with local guided-drive resume state",
+    "Exact reviewed MkIV shell retained under a fail-closed finish contract",
+    "Six semantic Buttercup material roles with dielectric black clearcoat",
+    "Deterministic independent wheel/body motion and identity-safe detail tiers",
+    "Ten fixed North Berwick route image comparisons across rich desktop and lower mobile",
+    "Local-only exact-runtime Acceptance Drive recorder with explicit owner decisions and real input/device evidence"
+  ],
+  "nextCandidates": [
+    "C06/D04/E03/E04 — owner vertical-slice acceptance",
+    "J02/J03 — support matrix and physical-device sessions",
+    "J04/J05 — fresh-player acceptance and blocking-defect burn-down"
+  ],
+  "notPromises": [
+    "No release date guarantee",
+    "No storefront approval claim",
+    "No cloud save promise",
+    "No multiplayer promise",
+    "No physical-device certification claim"
+  ],
+  "routes": [
+    "/play/",
+    "/free-play/",
+    "/store-kit/",
+    "/creator-kit/",
+    "/playtest/",
+    "/feedback/",
+    "/launch-check/",
+    "/repair/"
+  ],
+  "currentBuild": {
+    "build": 67,
+    "pass": 58,
+    "label": "Build 067 — Unified Lighting, Weather & Visibility Candidate"
+  },
+  "current": {
+    "label": "Build 067 — Unified Lighting, Weather & Visibility Candidate",
+    "summary": "Both worlds now share deterministic atmosphere and visibility, but are not owner-approved or physically qualified."
+  }
+}

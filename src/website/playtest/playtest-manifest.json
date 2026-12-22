@@ -1,0 +1,37 @@
+{
+  "name": "99½ REBORN Feedback Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 15,
+  "purpose": "Public alpha playtest instructions, feedback template, compatibility notes, and launch-check workflow.",
+  "routes": [
+    "/play/",
+    "/free-play/",
+    "/store-kit/",
+    "/creator-kit/",
+    "/launch-check/",
+    "/playtest/",
+    "/repair/"
+  ],
+  "downloads": [
+    "/playtest/feedback-template.txt",
+    "/playtest/known-limitations.txt",
+    "/downloads/REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip"
+  ],
+  "claims": {
+    "freeToPlay": true,
+    "noAccount": true,
+    "noAds": true,
+    "noMicrotransactions": true,
+    "telemetryEndpoint": false,
+    "cloudSave": false,
+    "storeCertified": false
+  },
+  "recommendedFlow": [
+    "Run /launch-check/",
+    "Play Free Drive for 10 minutes",
+    "Try one passenger/story activity",
+    "Record and replay one Drive Memory",
+    "Export feedback using /playtest/feedback-template.txt"
+  ]
+}

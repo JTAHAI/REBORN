@@ -1,0 +1,3730 @@
+{
+  "schema": "reborn-blackwater-capture-manifest-v1",
+  "project": "99½ REBORN",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "approvedOn": "2026-11-23",
+  "purpose": "Expected pixels for all seven Blackwater chapter/activity presentation clusters at rich-desktop and lower-mobile tiers. This is an engineering comparison baseline, not D06 closure, owner approval or physical-device evidence.",
+  "presentationContract": {
+    "schema": "reborn-blackwater-presentation-v1",
+    "id": "blackwater-chapter-activity-coherence-v1",
+    "sha256": "11910781319ac87af4ba721c309633e5f7377869946288628bf5c10e7e7f8d69",
+    "clusterCount": 7,
+    "activityCount": 7
+  },
+  "captureContract": {
+    "schema": "reborn-blackwater-capture-contract-v1",
+    "id": "blackwater-fixed-captures-v1",
+    "sha256": "be91477a9d6f993755d2927290201470644ded5a593816472e17f39403ed0e79",
+    "world": "Blackwater",
+    "sceneCount": 7,
+    "tiers": [
+      "richDesktop",
+      "lowerMobile"
+    ]
+  },
+  "browser": {
+    "engine": "Chromium",
+    "executable": "/usr/bin/chromium",
+    "launchFlags": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu"
+    ],
+    "deviceScaleFactor": 1,
+    "renderer": "Canvas 3D compatibility"
+  },
+  "comparisonPolicy": {
+    "requiredCaptures": 14,
+    "maxChangedPixelRatio": 0.0,
+    "maxChannelDelta": 0,
+    "candidateRepeatMustBeByteIdentical": true,
+    "protectedFactoryComponents": 30,
+    "protectedMaterialBatches": 6,
+    "protectedActivityCriticalObjects": true,
+    "note": "Environment-local deterministic gate. It does not certify WebGL performance, a physical desktop/mobile device, driving feel, D06 completion or owner visual approval."
+  },
+  "modelContract": {
+    "ready": true,
+    "oracleOk": true,
+    "oracleSchema": "reborn-mkiv-component-oracle-v1",
+    "oracleComponents": 30,
+    "sourcePrimitives": 107,
+    "oraclePrimitives": 107,
+    "oracleVertices": 120933,
+    "oracleTriangles": 147954,
+    "materialBatches": 6,
+    "materialRoles": [
+      "paint",
+      "glass",
+      "headlamp",
+      "taillamp",
+      "metal",
+      "rubber"
+    ],
+    "hashVerified": null,
+    "ownerReferenceOk": true,
+    "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+    "productionContractOk": true,
+    "productionContractSchema": "reborn-buttercup-production-contract-v1",
+    "finishContractOk": true,
+    "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+    "qualityTier": "balanced",
+    "identitySafeLod": true,
+    "deterministicSuspension": true,
+    "ackermannSteering": true,
+    "contractError": null,
+    "oracleError": null,
+    "error": null
+  },
+  "presentationSummary": {
+    "schema": "reborn-blackwater-presentation-v1",
+    "contractId": "blackwater-chapter-activity-coherence-v1",
+    "richDesktop": {
+      "schema": "reborn-blackwater-presentation-v1",
+      "contractId": "blackwater-chapter-activity-coherence-v1",
+      "tier": "richDesktop",
+      "props": 2831,
+      "activityCritical": 583,
+      "secondary": 2248,
+      "clusters": {
+        "motorworks": 125,
+        "first-light": 113,
+        "mill-district": 858,
+        "harbor-waterfront": 395,
+        "coast-road": 309,
+        "pursuit-alleys": 649,
+        "breaker-yard": 382
+      },
+      "activities": {
+        "chapter-01-ignition": 238,
+        "chapter-02-road": 2449,
+        "harbor-run": 2449,
+        "chapter-03-ghost": 2211,
+        "lose-the-tail": 2211,
+        "chapter-04-evolve": 382,
+        "breaker-yard": 382
+      }
+    },
+    "balanced": {
+      "schema": "reborn-blackwater-presentation-v1",
+      "contractId": "blackwater-chapter-activity-coherence-v1",
+      "tier": "balanced",
+      "props": 1557,
+      "activityCritical": 583,
+      "secondary": 974,
+      "clusters": {
+        "motorworks": 60,
+        "first-light": 81,
+        "mill-district": 444,
+        "harbor-waterfront": 212,
+        "coast-road": 173,
+        "pursuit-alleys": 319,
+        "breaker-yard": 268
+      },
+      "activities": {
+        "chapter-01-ignition": 141,
+        "chapter-02-road": 1289,
+        "harbor-run": 1289,
+        "chapter-03-ghost": 1148,
+        "lose-the-tail": 1148,
+        "chapter-04-evolve": 268,
+        "breaker-yard": 268
+      }
+    },
+    "lowerMobile": {
+      "schema": "reborn-blackwater-presentation-v1",
+      "contractId": "blackwater-chapter-activity-coherence-v1",
+      "tier": "lowerMobile",
+      "props": 583,
+      "activityCritical": 583,
+      "secondary": 0,
+      "clusters": {
+        "motorworks": 23,
+        "first-light": 55,
+        "mill-district": 82,
+        "harbor-waterfront": 67,
+        "coast-road": 91,
+        "pursuit-alleys": 70,
+        "breaker-yard": 195
+      },
+      "activities": {
+        "chapter-01-ignition": 78,
+        "chapter-02-road": 388,
+        "harbor-run": 388,
+        "chapter-03-ghost": 310,
+        "lose-the-tail": 310,
+        "chapter-04-evolve": 195,
+        "breaker-yard": 195
+      }
+    },
+    "ownerWorldApproval": "pending",
+    "d06BlackwaterCoherence": "pending"
+  },
+  "captures": [
+    {
+      "id": "blackwater-breaker-yard",
+      "tier": "lowerMobile",
+      "cluster": "breaker-yard",
+      "label": "Breaker Yard evolution",
+      "weather": "dusk",
+      "mode": "arena",
+      "file": "blackwater-breaker-yard--lowerMobile.png",
+      "sha256": "64744575f784464da197dceb39f56a7805d7b5d47e424afea19af3492575e2a6",
+      "bytes": 65756,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-breaker-yard",
+        "tier": "lowerMobile",
+        "cluster": "breaker-yard",
+        "label": "Breaker Yard evolution",
+        "weather": "dusk",
+        "mode": "arena",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            -350,
+            15,
+            414
+          ],
+          "target": [
+            -430,
+            4,
+            330
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": -412,
+          "z": 386,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "arena",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "raider",
+            "raider",
+            "raider"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 267,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.4212,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-coast-road",
+      "tier": "lowerMobile",
+      "cluster": "coast-road",
+      "label": "Coast Road home straight",
+      "weather": "dusk",
+      "mode": "run",
+      "file": "blackwater-coast-road--lowerMobile.png",
+      "sha256": "b310a5f4aeb7e190d299687ab753488c40e272c06c7384015222ce6a51b4b106",
+      "bytes": 106252,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-coast-road",
+        "tier": "lowerMobile",
+        "cluster": "coast-road",
+        "label": "Coast Road home straight",
+        "weather": "dusk",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            268,
+            12,
+            160
+          ],
+          "target": [
+            310,
+            4,
+            75
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": 300,
+          "z": 115,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 7,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.4212,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-first-light",
+      "tier": "lowerMobile",
+      "cluster": "first-light",
+      "label": "First Light on Mill Street",
+      "weather": "rain",
+      "mode": "free",
+      "file": "blackwater-first-light--lowerMobile.png",
+      "sha256": "afd88aac253b1c68137cfb39ccfef42b7a8f13e3c9e2a00fc85a824ad43b6b19",
+      "bytes": 138902,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-first-light",
+        "tier": "lowerMobile",
+        "cluster": "first-light",
+        "label": "First Light on Mill Street",
+        "weather": "rain",
+        "mode": "free",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            132,
+            13,
+            285
+          ],
+          "target": [
+            100,
+            3,
+            240
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": 100,
+          "z": 263,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "free",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 111,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 91.74,
+          "fogFar": 683.88,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.34531,
+            0.44701,
+            0.51114
+          ],
+          "ambientGround": [
+            0.228839,
+            0.302913,
+            0.333679
+          ],
+          "skyTop": [
+            0.25392,
+            0.36184,
+            0.43
+          ],
+          "skyHorizon": [
+            0.360984,
+            0.464536,
+            0.5147
+          ],
+          "fogColor": [
+            0.332512,
+            0.426576,
+            0.466576
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.4988,
+          "precipitationOpacity": 0.4608,
+          "exposure": 0.9308,
+          "saturation": 0.7216,
+          "contrast": 1.0416,
+          "bloomScale": 0.167517,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-harbor-run",
+      "tier": "lowerMobile",
+      "cluster": "harbor-waterfront",
+      "label": "Harbor waterfront run",
+      "weather": "dusk",
+      "mode": "run",
+      "file": "blackwater-harbor-run--lowerMobile.png",
+      "sha256": "6c32c13df854178b61bda3523ed23206bf9649d8efe366cfdcd25c4aa6db5fca",
+      "bytes": 123098,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-harbor-run",
+        "tier": "lowerMobile",
+        "cluster": "harbor-waterfront",
+        "label": "Harbor waterfront run",
+        "weather": "dusk",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            290,
+            18,
+            -320
+          ],
+          "target": [
+            380,
+            5,
+            -250
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": 300,
+          "z": -250,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 6,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.4212,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-mill-run",
+      "tier": "lowerMobile",
+      "cluster": "mill-district",
+      "label": "Mill district Harbor Run",
+      "weather": "overcast",
+      "mode": "run",
+      "file": "blackwater-mill-run--lowerMobile.png",
+      "sha256": "46c8c7934f1134f09b7a7939a0321e51498a5809f5549e0d7103662567018072",
+      "bytes": 121273,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-mill-run",
+        "tier": "lowerMobile",
+        "cluster": "mill-district",
+        "label": "Mill district Harbor Run",
+        "weather": "overcast",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            -66,
+            18,
+            -73
+          ],
+          "target": [
+            -185,
+            6,
+            -112
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": -100,
+          "z": -116,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 3,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "overcast",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.82,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.08,
+          "groundSnow": 0,
+          "weatherFog": 0.07,
+          "wind": 0.22,
+          "visibilityM": 1181,
+          "visibilityClass": "clear",
+          "fogNear": 129.954,
+          "fogFar": 968.748,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.721036,
+            0.754024,
+            0.789004
+          ],
+          "sunIntensity": 0.62928,
+          "ambientSky": [
+            0.346038,
+            0.447738,
+            0.514051
+          ],
+          "ambientGround": [
+            0.225818,
+            0.298944,
+            0.329057
+          ],
+          "skyTop": [
+            0.214464,
+            0.337728,
+            0.43
+          ],
+          "skyHorizon": [
+            0.403248,
+            0.516192,
+            0.5734
+          ],
+          "fogColor": [
+            0.341304,
+            0.436467,
+            0.476467
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.1175,
+          "roadReflectivity": 0.0464,
+          "precipitationOpacity": 0,
+          "exposure": 0.9744,
+          "saturation": 0.7816,
+          "contrast": 1.0472,
+          "bloomScale": 0.042336,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "overcast",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-motorworks-intro",
+      "tier": "lowerMobile",
+      "cluster": "motorworks",
+      "label": "Motorworks departure",
+      "weather": "dusk",
+      "mode": "free",
+      "file": "blackwater-motorworks-intro--lowerMobile.png",
+      "sha256": "58eceaa58c761069a47c1337a962f9c4a8ae3a461862a588ae55f1541649f0f6",
+      "bytes": 129166,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-motorworks-intro",
+        "tier": "lowerMobile",
+        "cluster": "motorworks",
+        "label": "Motorworks departure",
+        "weather": "dusk",
+        "mode": "free",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            82,
+            12,
+            341
+          ],
+          "target": [
+            139,
+            3,
+            315
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": 112,
+          "z": 315,
+          "yaw": -1.5707963267948966
+        },
+        "mission": {
+          "mode": "free",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 140,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.4212,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-pursuit-alleys",
+      "tier": "lowerMobile",
+      "cluster": "pursuit-alleys",
+      "label": "Lose the Tail alleys",
+      "weather": "rain",
+      "mode": "pursuit",
+      "file": "blackwater-pursuit-alleys--lowerMobile.png",
+      "sha256": "1e06e1fd96692ab960067eae4b629333ab8defca2453083cc71919343dab9c72",
+      "bytes": 65471,
+      "dimensions": [
+        844,
+        390
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-pursuit-alleys",
+        "tier": "lowerMobile",
+        "cluster": "pursuit-alleys",
+        "label": "Lose the Tail alleys",
+        "weather": "rain",
+        "mode": "pursuit",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 844,
+          "height": 390
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "camera": {
+          "eye": [
+            -100,
+            10,
+            170
+          ],
+          "target": [
+            -100,
+            4,
+            35
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": -100,
+          "z": 86,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "pursuit",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "police",
+            "police",
+            "police"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "lowerMobile",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 5281,
+        "dynamicObjects": 140,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "lowerMobile",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 91.74,
+          "fogFar": 683.88,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.34531,
+            0.44701,
+            0.51114
+          ],
+          "ambientGround": [
+            0.228839,
+            0.302913,
+            0.333679
+          ],
+          "skyTop": [
+            0.25392,
+            0.36184,
+            0.43
+          ],
+          "skyHorizon": [
+            0.360984,
+            0.464536,
+            0.5147
+          ],
+          "fogColor": [
+            0.332512,
+            0.426576,
+            0.466576
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.4988,
+          "precipitationOpacity": 0.4608,
+          "exposure": 0.9308,
+          "saturation": 0.7216,
+          "contrast": 1.0416,
+          "bloomScale": 0.167517,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 583,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "lowerMobile",
+            "props": 583,
+            "activityCritical": 583,
+            "secondary": 0,
+            "clusters": {
+              "motorworks": 23,
+              "first-light": 55,
+              "mill-district": 82,
+              "harbor-waterfront": 67,
+              "coast-road": 91,
+              "pursuit-alleys": 70,
+              "breaker-yard": 195
+            },
+            "activities": {
+              "chapter-01-ignition": 78,
+              "chapter-02-road": 388,
+              "harbor-run": 388,
+              "chapter-03-ghost": 310,
+              "lose-the-tail": 310,
+              "chapter-04-evolve": 195,
+              "breaker-yard": 195
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-breaker-yard",
+      "tier": "richDesktop",
+      "cluster": "breaker-yard",
+      "label": "Breaker Yard evolution",
+      "weather": "dusk",
+      "mode": "arena",
+      "file": "blackwater-breaker-yard--richDesktop.png",
+      "sha256": "6921b1fa6dd6654a4f6ed9c0d30fc8bdbcd22d3b27bd6e6212ec283797e9bddb",
+      "bytes": 168335,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-breaker-yard",
+        "tier": "richDesktop",
+        "cluster": "breaker-yard",
+        "label": "Breaker Yard evolution",
+        "weather": "dusk",
+        "mode": "arena",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            -350,
+            15,
+            414
+          ],
+          "target": [
+            -430,
+            4,
+            330
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": -412,
+          "z": 386,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "arena",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "raider",
+            "raider",
+            "raider"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 267,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.78,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-coast-road",
+      "tier": "richDesktop",
+      "cluster": "coast-road",
+      "label": "Coast Road home straight",
+      "weather": "dusk",
+      "mode": "run",
+      "file": "blackwater-coast-road--richDesktop.png",
+      "sha256": "50ddf0ea67648a61da6d1c6a633acdbf79d32690ddb4201d9262e48a42977078",
+      "bytes": 232331,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-coast-road",
+        "tier": "richDesktop",
+        "cluster": "coast-road",
+        "label": "Coast Road home straight",
+        "weather": "dusk",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            268,
+            12,
+            160
+          ],
+          "target": [
+            310,
+            4,
+            75
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": 300,
+          "z": 115,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 7,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.78,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-first-light",
+      "tier": "richDesktop",
+      "cluster": "first-light",
+      "label": "First Light on Mill Street",
+      "weather": "rain",
+      "mode": "free",
+      "file": "blackwater-first-light--richDesktop.png",
+      "sha256": "0a2a42508d1c76d9ac41c6500447b868a790c2695c7e5bb6a7ab1a15c48edb68",
+      "bytes": 315449,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-first-light",
+        "tier": "richDesktop",
+        "cluster": "first-light",
+        "label": "First Light on Mill Street",
+        "weather": "rain",
+        "mode": "free",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            132,
+            13,
+            285
+          ],
+          "target": [
+            100,
+            3,
+            240
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": 100,
+          "z": 263,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "free",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 111,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 91.74,
+          "fogFar": 683.88,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.34531,
+            0.44701,
+            0.51114
+          ],
+          "ambientGround": [
+            0.228839,
+            0.302913,
+            0.333679
+          ],
+          "skyTop": [
+            0.25392,
+            0.36184,
+            0.43
+          ],
+          "skyHorizon": [
+            0.360984,
+            0.464536,
+            0.5147
+          ],
+          "fogColor": [
+            0.332512,
+            0.426576,
+            0.466576
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.86,
+          "precipitationOpacity": 0.72,
+          "exposure": 0.9308,
+          "saturation": 0.7216,
+          "contrast": 1.0416,
+          "bloomScale": 0.310216,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-harbor-run",
+      "tier": "richDesktop",
+      "cluster": "harbor-waterfront",
+      "label": "Harbor waterfront run",
+      "weather": "dusk",
+      "mode": "run",
+      "file": "blackwater-harbor-run--richDesktop.png",
+      "sha256": "8a28fefd6ee59a5778cb2f6f5a5e92a898f754c98b5fad8af1c078201e49d0e1",
+      "bytes": 252334,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-harbor-run",
+        "tier": "richDesktop",
+        "cluster": "harbor-waterfront",
+        "label": "Harbor waterfront run",
+        "weather": "dusk",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            290,
+            18,
+            -320
+          ],
+          "target": [
+            380,
+            5,
+            -250
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": 300,
+          "z": -250,
+          "yaw": 3.141592653589793
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 6,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.78,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-mill-run",
+      "tier": "richDesktop",
+      "cluster": "mill-district",
+      "label": "Mill district Harbor Run",
+      "weather": "overcast",
+      "mode": "run",
+      "file": "blackwater-mill-run--richDesktop.png",
+      "sha256": "24afac6bce1fcdc1648f3be6270243b3e906c17bb4c342518548469a6686e1e0",
+      "bytes": 250850,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-mill-run",
+        "tier": "richDesktop",
+        "cluster": "mill-district",
+        "label": "Mill district Harbor Run",
+        "weather": "overcast",
+        "mode": "run",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            -66,
+            18,
+            -73
+          ],
+          "target": [
+            -185,
+            6,
+            -112
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": -100,
+          "z": -116,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "run",
+          "checkpoint": 3,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 152,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "overcast",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.82,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.08,
+          "groundSnow": 0,
+          "weatherFog": 0.07,
+          "wind": 0.22,
+          "visibilityM": 1181,
+          "visibilityClass": "clear",
+          "fogNear": 129.954,
+          "fogFar": 968.748,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.721036,
+            0.754024,
+            0.789004
+          ],
+          "sunIntensity": 0.62928,
+          "ambientSky": [
+            0.346038,
+            0.447738,
+            0.514051
+          ],
+          "ambientGround": [
+            0.225818,
+            0.298944,
+            0.329057
+          ],
+          "skyTop": [
+            0.214464,
+            0.337728,
+            0.43
+          ],
+          "skyHorizon": [
+            0.403248,
+            0.516192,
+            0.5734
+          ],
+          "fogColor": [
+            0.341304,
+            0.436467,
+            0.476467
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.08,
+          "headlightStrength": 0.1175,
+          "roadReflectivity": 0.08,
+          "precipitationOpacity": 0,
+          "exposure": 0.9744,
+          "saturation": 0.7816,
+          "contrast": 1.0472,
+          "bloomScale": 0.0784,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "overcast",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-motorworks-intro",
+      "tier": "richDesktop",
+      "cluster": "motorworks",
+      "label": "Motorworks departure",
+      "weather": "dusk",
+      "mode": "free",
+      "file": "blackwater-motorworks-intro--richDesktop.png",
+      "sha256": "3a66d1b46a38fd82cfbf48de308624c522b84274feef65d3a89554b6d7079222",
+      "bytes": 261984,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-motorworks-intro",
+        "tier": "richDesktop",
+        "cluster": "motorworks",
+        "label": "Motorworks departure",
+        "weather": "dusk",
+        "mode": "free",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            82,
+            12,
+            341
+          ],
+          "target": [
+            139,
+            3,
+            315
+          ],
+          "rig": "wide-third-person"
+        },
+        "car": {
+          "x": 112,
+          "z": 315,
+          "yaw": -1.5707963267948966
+        },
+        "mission": {
+          "mode": "free",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 140,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "clear",
+          "minuteOfDay": 1140,
+          "timeBand": "night",
+          "daylight": 0,
+          "night": 0.888,
+          "dusk": 0.8,
+          "cloud": 0.1,
+          "rain": 0,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0,
+          "groundSnow": 0,
+          "weatherFog": 0.015,
+          "wind": 0.14,
+          "visibilityM": 1235,
+          "visibilityClass": "clear",
+          "fogNear": 135.883,
+          "fogFar": 1012.946,
+          "sunDirection": [
+            -0.906134,
+            0.082539,
+            0.41486
+          ],
+          "sunColor": [
+            0.96598,
+            0.613882,
+            0.433624
+          ],
+          "sunIntensity": 0.20724,
+          "ambientSky": [
+            0.208179,
+            0.283789,
+            0.399475
+          ],
+          "ambientGround": [
+            0.080492,
+            0.114132,
+            0.129065
+          ],
+          "skyTop": [
+            0.025386,
+            0.056124,
+            0.094336
+          ],
+          "skyHorizon": [
+            0.309563,
+            0.234631,
+            0.234268
+          ],
+          "fogColor": [
+            0.142016,
+            0.201801,
+            0.234519
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 1,
+          "headlightStrength": 1,
+          "roadReflectivity": 0,
+          "precipitationOpacity": 0,
+          "exposure": 1.19184,
+          "saturation": 0.868,
+          "contrast": 1.12928,
+          "bloomScale": 0.78,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "dusk",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    },
+    {
+      "id": "blackwater-pursuit-alleys",
+      "tier": "richDesktop",
+      "cluster": "pursuit-alleys",
+      "label": "Lose the Tail alleys",
+      "weather": "rain",
+      "mode": "pursuit",
+      "file": "blackwater-pursuit-alleys--richDesktop.png",
+      "sha256": "8de8921123cbce40f81df3588b3ebeed71b22d4290dc4e47997256c7781652d7",
+      "bytes": 140581,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "metadata": {
+        "schema": "reborn-blackwater-capture-result-v1",
+        "id": "blackwater-pursuit-alleys",
+        "tier": "richDesktop",
+        "cluster": "pursuit-alleys",
+        "label": "Lose the Tail alleys",
+        "weather": "rain",
+        "mode": "pursuit",
+        "version": "0.64.0-world-atmosphere-p067",
+        "renderer": "Canvas 3D compatibility",
+        "canvas": {
+          "width": 1280,
+          "height": 720
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "eye": [
+            -100,
+            10,
+            170
+          ],
+          "target": [
+            -100,
+            4,
+            35
+          ],
+          "rig": "chase"
+        },
+        "car": {
+          "x": -100,
+          "z": 86,
+          "yaw": 0
+        },
+        "mission": {
+          "mode": "pursuit",
+          "checkpoint": 0,
+          "agents": [
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "traffic",
+            "police",
+            "police",
+            "police"
+          ]
+        },
+        "model": {
+          "ready": true,
+          "oracleOk": true,
+          "oracleSchema": "reborn-mkiv-component-oracle-v1",
+          "oracleComponents": 30,
+          "sourcePrimitives": 107,
+          "oraclePrimitives": 107,
+          "oracleVertices": 120933,
+          "oracleTriangles": 147954,
+          "materialBatches": 6,
+          "materialRoles": [
+            "paint",
+            "glass",
+            "headlamp",
+            "taillamp",
+            "metal",
+            "rubber"
+          ],
+          "hashVerified": null,
+          "ownerReferenceOk": true,
+          "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+          "productionContractOk": true,
+          "productionContractSchema": "reborn-buttercup-production-contract-v1",
+          "finishContractOk": true,
+          "finishContractSchema": "reborn-buttercup-finish-contract-v1",
+          "qualityTier": "richDesktop",
+          "identitySafeLod": true,
+          "deterministicSuspension": true,
+          "ackermannSteering": true,
+          "contractError": null,
+          "oracleError": null,
+          "error": null
+        },
+        "staticObjects": 7529,
+        "dynamicObjects": 140,
+        "atmosphere": {
+          "schema": "reborn-world-atmosphere-v1",
+          "contractId": "reborn-unified-lighting-weather-v1",
+          "runtime": "0.64.0-world-atmosphere-p067",
+          "pass": 58,
+          "build": 67,
+          "world": "blackwater",
+          "tier": "richDesktop",
+          "kind": "rain",
+          "minuteOfDay": 780,
+          "timeBand": "day",
+          "daylight": 1,
+          "night": 0,
+          "dusk": 0,
+          "cloud": 0.96,
+          "rain": 0.72,
+          "snow": 0,
+          "sleet": 0,
+          "freezing": 0,
+          "wetness": 0.86,
+          "groundSnow": 0,
+          "weatherFog": 0.16,
+          "wind": 0.42,
+          "visibilityM": 834,
+          "visibilityClass": "clear",
+          "fogNear": 91.74,
+          "fogFar": 683.88,
+          "sunDirection": [
+            0.107741,
+            0.965926,
+            0.235328
+          ],
+          "sunColor": [
+            0.59176,
+            0.66784,
+            0.77464
+          ],
+          "sunIntensity": 0.474401,
+          "ambientSky": [
+            0.34531,
+            0.44701,
+            0.51114
+          ],
+          "ambientGround": [
+            0.228839,
+            0.302913,
+            0.333679
+          ],
+          "skyTop": [
+            0.25392,
+            0.36184,
+            0.43
+          ],
+          "skyHorizon": [
+            0.360984,
+            0.464536,
+            0.5147
+          ],
+          "fogColor": [
+            0.332512,
+            0.426576,
+            0.466576
+          ],
+          "practicalColor": [
+            1,
+            0.61,
+            0.31
+          ],
+          "moonColor": [
+            0.28,
+            0.4,
+            0.64
+          ],
+          "practicalStrength": 0.1772,
+          "headlightStrength": 0.2804,
+          "roadReflectivity": 0.86,
+          "precipitationOpacity": 0.72,
+          "exposure": 0.9308,
+          "saturation": 0.7216,
+          "contrast": 1.0416,
+          "bloomScale": 0.310216,
+          "industrialTone": 1,
+          "readability": {
+            "roadContrastFloor": 0.84,
+            "missionContrastFloor": 0.86,
+            "heroContrastFloor": 0.88,
+            "minimumVisibilityM": 85,
+            "criticalObjectsMayBeRemoved": false
+          },
+          "source": {
+            "weather": "rain",
+            "climateProvided": false,
+            "minuteProvided": false,
+            "worldProvided": true
+          }
+        },
+        "blackwaterPresentation": {
+          "schema": "reborn-blackwater-presentation-v1",
+          "contractId": "blackwater-chapter-activity-coherence-v1",
+          "objects": 2831,
+          "activityCriticalVisible": 583,
+          "clusters": [
+            "breaker-yard",
+            "coast-road",
+            "first-light",
+            "harbor-waterfront",
+            "mill-district",
+            "motorworks",
+            "pursuit-alleys"
+          ],
+          "activities": [
+            "breaker-yard",
+            "chapter-01-ignition",
+            "chapter-02-road",
+            "chapter-03-ghost",
+            "chapter-04-evolve",
+            "harbor-run",
+            "lose-the-tail"
+          ],
+          "summary": {
+            "schema": "reborn-blackwater-presentation-v1",
+            "contractId": "blackwater-chapter-activity-coherence-v1",
+            "tier": "richDesktop",
+            "props": 2831,
+            "activityCritical": 583,
+            "secondary": 2248,
+            "clusters": {
+              "motorworks": 125,
+              "first-light": 113,
+              "mill-district": 858,
+              "harbor-waterfront": 395,
+              "coast-road": 309,
+              "pursuit-alleys": 649,
+              "breaker-yard": 382
+            },
+            "activities": {
+              "chapter-01-ignition": 238,
+              "chapter-02-road": 2449,
+              "harbor-run": 2449,
+              "chapter-03-ghost": 2211,
+              "lose-the-tail": 2211,
+              "chapter-04-evolve": 382,
+              "breaker-yard": 382
+            }
+          },
+          "ownerWorldApproval": "pending",
+          "d06BlackwaterCoherence": "pending"
+        }
+      }
+    }
+  ],
+  "recordedPageErrors": {
+    "richDesktop": [],
+    "lowerMobile": []
+  },
+  "approval": {
+    "engineeringBaseline": "active",
+    "ownerWorldApproval": "pending",
+    "d06BlackwaterCoherence": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

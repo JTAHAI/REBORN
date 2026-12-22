@@ -1,0 +1,141 @@
+{
+  "schema": "reborn-ambience-mix-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "architecture": "local-procedural-world-ambience",
+  "worlds": {
+    "north-berwick": [
+      "town",
+      "commercial",
+      "residential",
+      "rural",
+      "riverside"
+    ],
+    "blackwater": [
+      "city",
+      "harbor",
+      "industrial",
+      "breaker-yard"
+    ]
+  },
+  "weather": [
+    "clear",
+    "overcast",
+    "rain",
+    "snow"
+  ],
+  "timeBands": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "activities": [
+    "free",
+    "story",
+    "run",
+    "pursuit",
+    "arena",
+    "passenger",
+    "echo",
+    "replay",
+    "menu"
+  ],
+  "layers": [
+    {
+      "id": "amb-town",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-rural",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-water",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-industrial",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-night",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-rain",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-snow",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    },
+    {
+      "id": "amb-memory",
+      "source": "procedural-web-audio",
+      "bus": "world"
+    }
+  ],
+  "buses": [
+    {
+      "id": "vehicle",
+      "maxGain": 1
+    },
+    {
+      "id": "world",
+      "maxGain": 1
+    },
+    {
+      "id": "events",
+      "maxGain": 1
+    },
+    {
+      "id": "voice",
+      "maxGain": 1
+    }
+  ],
+  "mix": {
+    "maxLayerGain": 0.12,
+    "maxWorldLayerSum": 0.24,
+    "masterGain": 0.92,
+    "headroomDb": -3,
+    "voiceDuck": {
+      "vehicle": 0.72,
+      "world": 0.58,
+      "events": 0.82
+    },
+    "eventDuck": {
+      "vehicle": 0.84,
+      "world": 0.74
+    },
+    "transitionMs": {
+      "normal": 320,
+      "weather": 520,
+      "world": 760
+    },
+    "deterministicForSameInput": true,
+    "boundedOutputs": true
+  },
+  "policy": {
+    "downloadedAudio": false,
+    "runtimeRequests": false,
+    "microphone": false,
+    "telemetry": false,
+    "authenticRecordingClaim": false,
+    "gameplayWithoutAudio": true
+  },
+  "acceptance": {
+    "worldsDistinct": true,
+    "weatherTransitionsSmoothed": true,
+    "staleLayersCleared": true,
+    "nodeCountBounded": true,
+    "physicalAudioApproval": "pending"
+  }
+}

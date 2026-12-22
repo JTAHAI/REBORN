@@ -1,0 +1,66 @@
+{
+  "schema": "reborn-buttercup-owner-reference-v1",
+  "project": "99½ REBORN",
+  "subject": "Buttercup",
+  "status": "engineering-reference-brief-owner-visual-approval-pending",
+  "identity": {
+    "name": "Buttercup",
+    "modelYearDesignation": "1999.5",
+    "manufacturer": "Volkswagen",
+    "model": "Jetta",
+    "generation": "MkIV",
+    "bodyStyle": "four-door sedan",
+    "memorialRole": "Justin Tahai's long-owned car and the sole hero vehicle in 99½ REBORN"
+  },
+  "exterior": {
+    "paintPresentation": "black",
+    "frontShape": "rounded MkIV nose",
+    "bodyKit": {
+      "scope": "front-only lower body kit",
+      "knownFeatures": [
+        "lower bumper treatment",
+        "central mesh intake",
+        "lower lip"
+      ]
+    },
+    "remainingBodyLines": "factory MkIV",
+    "knownPresentationDetails": [
+      "silver mirrors",
+      "owner wheel treatment",
+      "9855 MD plate overlay"
+    ]
+  },
+  "sourcePriority": [
+    "owner photographs",
+    "owner-confirmed statements",
+    "reviewed current production model",
+    "period-correct MkIV references",
+    "generated concept artwork"
+  ],
+  "referenceMedia": {
+    "ownerPhotographsIncludedInPackage": false,
+    "distribution": "reference-only-until-separately-approved",
+    "generatedConceptsAreAuthoritative": false
+  },
+  "explicitUnknowns": [
+    "exact engine",
+    "transmission",
+    "factory trim",
+    "paint code",
+    "wheel make and size",
+    "body-kit manufacturer and dimensions",
+    "suspension drop",
+    "interior specification"
+  ],
+  "rules": [
+    "Do not infer an unknown mechanical specification from a generic 1999.5 Jetta.",
+    "Do not replace the rounded MkIV body with a MkIII, later Jetta, Chrysler-like sedan, or generic procedural sedan.",
+    "Do not extend the front-only body kit onto the side skirts or rear body without owner evidence.",
+    "Personal photographs remain reference-only unless Justin separately approves their distribution."
+  ],
+  "approval": {
+    "engineeringContract": "active",
+    "ownerVisualApproval": "pending",
+    "ownerDrivingApproval": "pending"
+  }
+}

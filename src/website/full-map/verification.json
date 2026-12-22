@@ -1,0 +1,205 @@
+{
+  "schema": "reborn-full-map-verification-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "date": "2026-12-22",
+  "status": "browser-verified-with-offline-quota-limitation",
+  "chosenBaseline": {
+    "chosenUpload": "REBORN-PASS-58-WORLD-ATMOSPHERE-FULL-WEBSITE(1).zip",
+    "sha256": "07ac5d6c8e8200e726463d969a218cfc0ad44200dada0dfaf9e841f5794aa426",
+    "matchesSavedPass58FileByFile": true,
+    "differingFiles": [],
+    "otherUpload": {
+      "name": "REBORN.zip",
+      "runtime": "0.14.0-hometown-ux-p017",
+      "pass": 8,
+      "usedAsBaseline": false
+    }
+  },
+  "tests": {
+    "legacyCollisionAndWorldState": 16,
+    "verticalDriveAndHandling": 25,
+    "fullMapCollisionAndNavigation": 13,
+    "photoMode": 24,
+    "saveLifecycle": 20,
+    "playerFlow": 21,
+    "contentControls": 42,
+    "passed": 173,
+    "failed": 0,
+    "fullMapLoadingRecovery": 3,
+    "offlineInstallationAndUpdate": 9
+  },
+  "syntaxChecked": [
+    "photo-mode.js",
+    "game-runtime.js",
+    "data-lifecycle.js",
+    "offline-shell.js",
+    "render-optimizer.js",
+    "save-lifecycle.js",
+    "player-flow.js",
+    "frame-pacer.js",
+    "blackwater-presentation.js",
+    "audio-lab.js",
+    "qualification-recorder.js",
+    "scene-dressing.js",
+    "input-lab.js",
+    "vehicle-runtime.js",
+    "renderer-runtime.js",
+    "story-runtime.js",
+    "full-map-runtime.js",
+    "release-client.js",
+    "input-runtime.js",
+    "experience-lifecycle.js",
+    "source-boundaries.js",
+    "acceptance-drive.js",
+    "qualification-lab.js",
+    "save-ownership.js",
+    "audio-lifecycle.js",
+    "audio-runtime.js",
+    "sw.js",
+    "core-simulation.js",
+    "ambience-system.js",
+    "retained-content.js",
+    "north-berwick-world-expansion.js",
+    "vertical-slice.js",
+    "offline-shell-client.js",
+    "full-map-collision.js",
+    "world-atmosphere.js",
+    "completion-audit.js",
+    "performance-lab.js",
+    "battery-governor.js",
+    "world-scene.js",
+    "audio-system.js",
+    "runtime-integrity.js",
+    "accessibility-system.js",
+    "north-berwick-presentation.js",
+    "gpu-governor.js",
+    "memory-governor.js",
+    "buttercup-finish.js",
+    "input-customization.js",
+    "load-recovery.js",
+    "reflection-capture.js",
+    "visual-upgrade.js",
+    "memorial.js",
+    "thermal-governor.js",
+    "hosting-policy.js"
+  ],
+  "geometry": {
+    "glbFiles": 906,
+    "structuralValidation": "passed",
+    "nativeShaderCompile": "Mesa llvmpipe OpenGL ES 3.2 vertex/fragment compile and link passed",
+    "browserRendering": "Native WebGL2 terrain, roads, buildings and car verified in the public corrected preview; reduced tier selected by the cloud-browser governor.",
+    "positionalTransformMaxDiscrepancyM": 0.010425
+  },
+  "reports": [
+    {
+      "file": "photo-mode.json",
+      "sha256": "9480b18a65a1a28eaaa02bdecc5113e547a8fecd3ee69e941182ead48635082c"
+    },
+    {
+      "file": "save-lifecycle.json",
+      "sha256": "151c4ce50783621ff0123f25e8fbf1c0ebd2cae0fb9dab8b914ddeb1e0c80958"
+    },
+    {
+      "file": "vertical-slice-contract.json",
+      "sha256": "c4744da2f1c48f3dd1358f5679a55a7bf4fc3e26286ac7f52e1a7c0cb53364e2"
+    },
+    {
+      "file": "player-flow.json",
+      "sha256": "21f57b2994645d09d2aa83a358f31f0edda89af8d7a7ebca29a4428742138318"
+    },
+    {
+      "file": "full-map-collision.json",
+      "sha256": "bdbf8e1523b3da484f7a3349d4b008fc6d3778a45239eb02133049c5a5a317a1"
+    },
+    {
+      "file": "world-state-collision.json",
+      "sha256": "a4e782596ac0d5824a80c0e27de878f5e2aa41711870163e7b49a6d782dabbcd"
+    },
+    {
+      "file": "content-controls.json",
+      "sha256": "756624098e46681cbcc239e43590fe6d593f961d081c9209431f5158a0fada1f"
+    }
+  ],
+  "claims": {
+    "ownerVisualAcceptance": false,
+    "physicalDevicePerformanceMeasured": false,
+    "gaCertification": false
+  },
+  "browserReview": {
+    "previewUrl": "https://reborn-map-preview.justintahai.workers.dev/play/?build=f59fullmap68",
+    "previewVersion": "fc6eacf4",
+    "previewPackageSha256": "93b877858dbb1c4b2a661b1f2c00dcdb55a9f32699fe25af47ab02f96d037e31",
+    "initialColdLoad": {
+      "resource": "world.json",
+      "httpStatus": 200,
+      "bodyTimeoutMsObserved": 13380,
+      "resolved": "Resource-specific 120-second bounded world body transfer; subsequent corrected entry ready without manual retry."
+    },
+    "observed": [
+      "Native map, road and Jetta alignment",
+      "Keyboard acceleration and road-memory progress",
+      "Photo Mode with fresh PNG capture",
+      "Garage return and local save ownership",
+      "Road-memory progress after page reload",
+      "Blackwater Harbor Run and four-chapter story menu retained",
+      "Native GPU resources released when changing to Blackwater"
+    ],
+    "nativeGpu": {
+      "tiles": 68,
+      "draws": 160,
+      "estimatedAllocationBytes": 69980432,
+      "wholeFrameDraws": 183,
+      "wholeFrameBudget": 238,
+      "drawOverage": 0,
+      "reportedErrors": []
+    },
+    "limitations": [
+      "Cloud browser entered GPU protect/lowerMobile rendering. Its low frame rate is not owner-device performance evidence.",
+      "High-detail geometry tiers are structurally validated; maximum-quality interactive performance and owner visual acceptance remain unmeasured.",
+      "Successful offline shell installation and live worker upgrade are not qualified in this cloud browser: the primary install error was Quota exceeded. Online map use and local save persistence passed; bounded failure reporting returned control."
+    ],
+    "aerialImageReview": {
+      "sourceAligned": true,
+      "maxSpawnUvDiscrepancyPixels": 0.000107,
+      "sourcePixelRgb": [
+        174,
+        174,
+        174
+      ],
+      "sameCameraIndependentShaderRender": "Matches the pale pavement appearance; no source/UV/texture modification warranted."
+    },
+    "updatePathFixes": [
+      "Explicit one-shot consent for Save and Update",
+      "All-tab idle check retained without recursive activation",
+      "Bounded service-worker readiness wait",
+      "Original install failure surfaced in existing offline status"
+    ],
+    "mapRenderingPreviewVersion": "4c9dd4ee",
+    "mapRenderingPreviewPackageSha256": "b9080697e8de90008a13c4602ec38484bf11a6e550239956ab58c169ccf7c5aa",
+    "offlineInstallation": {
+      "observedError": "Quota exceeded.",
+      "state": "UNAVAILABLE",
+      "checkAndRepairControlsReenabled": true,
+      "readinessDeadlineMs": 5000,
+      "observedCompletionMsIncludingAutomation": 7442,
+      "existingRoadMemoryRetained": 1,
+      "localSaveOwnerRetained": true,
+      "preferencesRetained": true,
+      "cacheCleared": false,
+      "savesReset": false,
+      "browserStorageConfigurationChanged": false,
+      "successfulOfflineInstallVerified": false,
+      "successfulLiveWorkerUpgradeVerified": false,
+      "testScope": "Final preview normal UI, preserving existing progress; mocked behavioral tests separately cover update consent, idle gating and bounded failure."
+    }
+  },
+  "toolingTests": {
+    "sourceDownloader": 10,
+    "shellGeneration": 3,
+    "passed": 13,
+    "failed": 0
+  },
+  "deploymentRecord": "The deployment receipt records production publication separately from this pre-deployment verification artifact."
+}

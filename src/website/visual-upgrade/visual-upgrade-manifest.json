@@ -1,0 +1,16 @@
+{
+  "name": "99½ REBORN Visual Upgrade Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "route": "/visual-upgrade/",
+  "features": [
+    "adaptive desktop/mobile pixel budgets",
+    "mobile frame pacing",
+    "GPU scene-instance cap with distance LOD",
+    "rain/spray particle caps for mobile and low tier",
+    "in-game Visual report overlay",
+    "local-only JSON export"
+  ],
+  "noTelemetry": true,
+  "certification": "No physical-device, FPS, accessibility, legal or storefront certification claim."
+}

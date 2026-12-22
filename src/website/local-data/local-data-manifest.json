@@ -1,0 +1,8 @@
+{
+  "schema": "reborn-local-data-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/data-lifecycle-contract.json",
+  "physicalCrossTabQualification": "pending"
+}

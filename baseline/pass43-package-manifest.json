@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 43,
+  "build": 52,
+  "runtime": "0.49.0-vertical-slice-p052",
+  "inputFilename": "REBORN-PASS-43-VERTICAL-SLICE-FULL-WEBSITE.zip",
+  "inputSha256": "445b7431a1a0bf869edaeaf1bfa4a2a617b5a5006ff14d814f8320a586e72a0e",
+  "inputBytes": 18169535,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-43-VERTICAL-SLICE-Standalone.zip",
+    "sha256": "bf61be1bb0845946f4992603f163e0ebb5dce06c1b3cbccd94b9fb66804f6258",
+    "bytes": 8511327
+  },
+  "evidenceSha256": "8f5bcbf1003acf35828164125f0fbc8d3bf923be8cd86409808245a15b2a0899",
+  "verificationSha256": "4e706ea41737e1181f903f3786ed7b496d5ae7cfe7b4a0be44693547c098f67b",
+  "playIndexSha256": "6b83749d39cdb1075facdecad60a9acf10e45678a7f00a27ee7e6db878ea3e9a",
+  "sourceTreeSha256": "7535c067c08d92dab5570d83826764847d573cdd59a00f248c9f8279cf66ae7a",
+  "note": "Hashes identify the exact Pass 43 package used as the Pass 44 source baseline."
+}

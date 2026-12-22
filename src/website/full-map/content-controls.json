@@ -1,0 +1,178 @@
+{
+  "schema": "reborn-content-controls-test-evidence-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "passed": 42,
+  "failed": 0,
+  "results": [
+    {
+      "name": "F01 audio contract validates the exact Build 068 provenance inventory",
+      "status": "passed"
+    },
+    {
+      "name": "F01 embedded audio contract is byte-semantically equivalent to checked-in JSON",
+      "status": "passed"
+    },
+    {
+      "name": "F01 policy forbids downloaded media, runtime requests, microphone, telemetry and exact-engine claims",
+      "status": "passed"
+    },
+    {
+      "name": "F01 deterministic road noise repeats exactly for the same seed",
+      "status": "passed"
+    },
+    {
+      "name": "F01 deterministic road noise changes with a different seed",
+      "status": "passed"
+    },
+    {
+      "name": "F01 generated noise remains finite and normalized",
+      "status": "passed"
+    },
+    {
+      "name": "F01 noise buffer fill uses the contracted seed and exact sample count",
+      "status": "passed"
+    },
+    {
+      "name": "F01 runtime records only declared layers and event cues",
+      "status": "passed"
+    },
+    {
+      "name": "F01 audio runtime fails closed on undeclared layers and cues",
+      "status": "passed"
+    },
+    {
+      "name": "F01 altered external-audio declarations are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "H03 input contract preserves the keyboard map while enabling controller and touch customization",
+      "status": "passed"
+    },
+    {
+      "name": "H03 embedded input contract matches checked-in JSON",
+      "status": "passed"
+    },
+    {
+      "name": "H03 defaults preserve established safe button mappings",
+      "status": "passed"
+    },
+    {
+      "name": "H03 invalid ranges are clamped and invalid enums are sanitized",
+      "status": "passed"
+    },
+    {
+      "name": "H03 duplicate critical button mappings fail back to a unique safe map",
+      "status": "passed"
+    },
+    {
+      "name": "H03 axis shaping honors deadzone and three response curves",
+      "status": "passed"
+    },
+    {
+      "name": "H03 trigger shaping removes deadzone without losing full range",
+      "status": "passed"
+    },
+    {
+      "name": "H03 precision and southpaw presets change real steering configuration",
+      "status": "passed"
+    },
+    {
+      "name": "H03 gamepad sampling consumes remaps, analog triggers and edge-triggered actions",
+      "status": "passed"
+    },
+    {
+      "name": "H03 touch shaping and description use saved local values",
+      "status": "passed"
+    },
+    {
+      "name": "I02 save-ownership contract preserves primary keys and one-writer policy",
+      "status": "passed"
+    },
+    {
+      "name": "I02 embedded save-ownership contract matches checked-in JSON",
+      "status": "passed"
+    },
+    {
+      "name": "I02 malformed or unrelated lease data fails closed to no owner",
+      "status": "passed"
+    },
+    {
+      "name": "I02 a first explicit claimant becomes the sole writer",
+      "status": "passed"
+    },
+    {
+      "name": "I02 heartbeat extends a live lease and blocks takeover",
+      "status": "passed"
+    },
+    {
+      "name": "I02 an expired lease still requires an explicit claim",
+      "status": "passed"
+    },
+    {
+      "name": "I02 releasing ownership allows a new explicit owner without touching save bytes",
+      "status": "passed"
+    },
+    {
+      "name": "I02 losing the stored generation revokes writer status on heartbeat",
+      "status": "passed"
+    },
+    {
+      "name": "G02 retained-content contract inventories four chapters, three activities and 31 town events",
+      "status": "passed"
+    },
+    {
+      "name": "G02 embedded retained-content contract matches checked-in JSON",
+      "status": "passed"
+    },
+    {
+      "name": "G02 sanitization keeps only contiguous story progress",
+      "status": "passed"
+    },
+    {
+      "name": "G02 a failed or structurally invalid result never advances a chapter",
+      "status": "passed"
+    },
+    {
+      "name": "G02 chapter mode mismatch is rejected before an attempt starts",
+      "status": "passed"
+    },
+    {
+      "name": "G02 four valid live outcomes complete the campaign contiguously",
+      "status": "passed"
+    },
+    {
+      "name": "G02 standalone activities remain independent from story progress",
+      "status": "passed"
+    },
+    {
+      "name": "G02 standalone failures and abandonment are recorded without false completion",
+      "status": "passed"
+    },
+    {
+      "name": "G02 town outcomes are deduplicated by exact event id",
+      "status": "passed"
+    },
+    {
+      "name": "G02 complete engineering ledger requires story, activities and at least one town outcome",
+      "status": "passed"
+    },
+    {
+      "name": "Pass 50 production page loads all retained modules before extracted core startup",
+      "status": "passed"
+    },
+    {
+      "name": "Pass 50 production persistence writes content before the existing trip save transaction",
+      "status": "passed"
+    },
+    {
+      "name": "Pass 50 production save gate retains both raw-pair and ownership checks",
+      "status": "passed"
+    },
+    {
+      "name": "Pass 50 production exposes bounded diagnostics for all four systems",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "reborn-content-completion-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/content-completion-contract.json",
+  "sections": 9,
+  "storyChapters": 4,
+  "standaloneActivities": 3,
+  "townEventTypes": 31,
+  "passengerStories": 3,
+  "echoAnchors": 6,
+  "freshSaveProof": true,
+  "upgradedSaveProof": true,
+  "readOnlyEvaluator": true,
+  "ownerApproval": false,
+  "physicalDeviceApproval": false
+}

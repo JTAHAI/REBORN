@@ -1,0 +1,29 @@
+{
+  "name": "99½ REBORN Input Lab",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 27,
+  "status": "local controls diagnostics and analog touch input polish, not physical-device certification",
+  "features": [
+    "analog touch steering/throttle shaping",
+    "in-game Input Lab overlay",
+    "copy/download local input report",
+    "keyboard/touch/gamepad checklist",
+    "no upload endpoint"
+  ],
+  "routes": [
+    "/input-lab/",
+    "/input-lab/input-lab-manifest.json",
+    "/input-lab/input-checklist.md"
+  ],
+  "privacy": {
+    "uploadsBySite": false,
+    "telemetryEndpoint": null,
+    "localReportsOnly": true
+  },
+  "limits": [
+    "Browser/touch emulation is not physical-phone certification",
+    "Gamepad mappings vary by browser and controller",
+    "Manual reports can be shared by the player outside the game"
+  ]
+}

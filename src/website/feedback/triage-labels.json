@@ -1,0 +1,34 @@
+[
+  {
+    "label": "blocker",
+    "when": "Cannot launch, cannot drive, data loss, broken download"
+  },
+  {
+    "label": "major",
+    "when": "Core feature fails but game remains usable"
+  },
+  {
+    "label": "minor",
+    "when": "Visual, copy, layout, or low-impact behavior issue"
+  },
+  {
+    "label": "suggestion",
+    "when": "Feature idea or tuning request"
+  },
+  {
+    "label": "graphics-recovery",
+    "when": "WebGL/context-loss/restart/recovery panel"
+  },
+  {
+    "label": "save-safety",
+    "when": "localStorage, session-only tabs, import/export/reload"
+  },
+  {
+    "label": "route-memory",
+    "when": "Drive Memories, ghost, replay, diagnostic audio"
+  },
+  {
+    "label": "site-launch",
+    "when": "homepage, launch check, store/creator/playtest pages"
+  }
+]

@@ -1,0 +1,1025 @@
+{
+  "game": "0.65.0-full-map-p068",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "originalMilestonePasses": 8,
+  "remainingPasses": null,
+  "sourceCommit": null,
+  "baselineCommit": null,
+  "previousReleaseCommit": null,
+  "previousSaveSafetyCommit": "b379b4d3f6884f9548855cf1798387003edcb39f",
+  "packageSource": "User-supplied Pass 58 full website plus North Berwick Map R1; native renderer adapter, tiled terrain, preserved OSM junctions and exact footprint collisions.",
+  "modelSha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+  "northBerwickWorldSha256": "3dd99f560a671248440e8610c6cbcade65e41bdb2993e9ac9f28920e854bd9c8",
+  "navigationHotfix": "redirect-safe-v1",
+  "navigationHotfixBase": "d0dd8466cb3d9f659cbccc31ad25138d9270ca73",
+  "launchCheck": "shiproom-browser-preflight-v23-build067",
+  "architecture": "static-front-end-only",
+  "status": "playable-pre-alpha",
+  "cacheTag": "f59fullmap68",
+  "standaloneZip": null,
+  "previousRelease": "0.64.0-world-atmosphere-p067",
+  "freeToPlay": "browser-open-no-account-no-ads-no-microtransactions-v1",
+  "monetization": "no payments, ads, paid boosts, premium currency or store entitlement in this package",
+  "creatorKit": "public-launch-creator-assets-v1",
+  "creatorKitStatus": "local launch materials only; not deployed; not submitted, approved, certified, or listed on any third-party store",
+  "playtestKit": "public-alpha-feedback-and-compatibility-kit-v1",
+  "playtestKitStatus": "local playtest materials only; no telemetry endpoint; no hosted feedback backend; no storefront certification claim",
+  "feedbackKit": "local-only-feedback-builder-v1",
+  "roadmapKit": "public-roadmap-and-build-history-v1",
+  "roadmapKitStatus": "local planning materials only; not a release promise, deployment, storefront submission, approval or certification",
+  "accessibilityKit": "local static tester checklist and keyboard/readability references; not formal certification",
+  "compatibilityKit": "manual browser, GPU, storage, offline and device-readiness matrix; no telemetry or physical-device certification",
+  "compatibilityKitStatus": "local static readiness materials only; not deployed, not benchmark-certified and not storefront-certified",
+  "privacyKit": "local-first privacy and data inventory; no telemetry, account, cloud save, ads or microtransactions",
+  "privacyKitStatus": "local static privacy materials only; not legal advice, not deployed and not storefront-certified",
+  "termsKit": "plain-language local terms, player guidelines and free-to-play promise; no account, no ads, no microtransactions",
+  "termsKitStatus": "local static terms materials only; not legal advice, not deployed and not storefront-certified",
+  "creditsKit": "public credits, attribution manifest, third-party map and launch checklist",
+  "creditsKitStatus": "local static attribution materials only; not legal advice, not a formal license audit, not deployed and not storefront-certified",
+  "proTierPass": "latest-model studio polish, visual QA, marketing proof and route hub",
+  "proTierStatus": "local static pro-tier pass only; not deployed, not certified, not submitted to a storefront and not a paid tier",
+  "modelReview": "GPT-5.6 Sol Pro local renderer and packaging polish; artifacts and local QA evidence are not external certification",
+  "releaseCandidateKit": "static-deploy-go-no-go-rollback-runbook-v1",
+  "releaseCandidateStatus": "local launch-readiness materials only; not deployed; not certified; not submitted to any storefront",
+  "graphicsPolishKit": true,
+  "graphicsPolishStatus": "local static package and browser smoke checks only; not physical-device certification",
+  "performanceLab": true,
+  "performanceLabStatus": "local-only render diagnostics overlay; no telemetry endpoint; not a benchmark certification",
+  "inputLab": true,
+  "inputLabStatus": "local-only controls diagnostics and analog touch steering pass; no telemetry endpoint and not physical-device certification",
+  "controlsPolish": "plain gameplay shortcuts, Ctrl+Alt diagnostic chords, analog touch steering and local input reports",
+  "audioLab": true,
+  "audioLabStatus": "local-only Web Audio diagnostics overlay; no microphone, no telemetry endpoint, no physical-device certification",
+  "audioPolish": "in-game Audio Lab overlay, Web Audio support report, optional tiny tone check, local JSON export",
+  "photoMode": true,
+  "photoModeStatus": "local-only production-renderer Photo Mode with fresh WebGL readback, compatibility-canvas fallback, dynamic world/activity/road/weather captions, clean or captioned PNG output and PNG-bound SHA-256 JSON evidence; no upload endpoint or physical-device certification",
+  "photoModePolish": "K or PHOTO opens a simulation-frozen capture session; fresh clean/captioned PNG, weather-layer composition, camera cycling, exact current-world caption, preview and verified report",
+  "visualUpgrade": "adaptive-lod-v2",
+  "visualUpgradeStatus": "adaptive renderer budgets, distance LOD scene cap, mobile frame pacing and local visual report overlay; not physical-device FPS certification",
+  "graphicsOptimization": "one unified governor arbiter combines thermal, memory, idle, GPU and graphics-recovery signals while protecting Buttercup and mission-critical visibility; render pass decisions are made once per admitted frame",
+  "renderOptimizer": "shadow-bloom-scheduler-v1",
+  "framePacer": "phase-locked presented-frame scheduler v2",
+  "framePacerStatus": "local phase-locked frame admission, true presented-FPS diagnostics and wall-clock-normalized governor timing; synthetic cadence evidence only, not physical-device FPS certification",
+  "thermalGovernor": "adaptive mobile/desktop frame stress guard v1",
+  "thermalGovernorStatus": "local-only thermal/stutter diagnostics; no telemetry endpoint; not physical-device thermal or FPS certification",
+  "batteryGovernor": "idle-aware mobile/desktop render and weather-FX governor v1",
+  "batteryGovernorStatus": "local-only idle/battery diagnostics; no telemetry endpoint; not physical-device battery or FPS certification",
+  "memoryGovernor": "adaptive render/memory pressure guard and local Memory Governor report overlay",
+  "memoryGovernorStatus": "local static browser optimization only; not physical-device memory certification",
+  "gpuGovernor": "adaptive WebGL material, light, texture and optional render-pass budget governor v2 with fail-closed Buttercup protection",
+  "gpuGovernorStatus": "local static browser optimization, hero-integrity diagnostics and synthetic WebGL testing only; not physical-device GPU, FPS, thermal, battery, memory or storefront certification",
+  "gpuGovernorRoute": "/gpu-governor/",
+  "gpuGovernorOverlay": "F8 or TUNING → GPU; local JSON only",
+  "shaderMaterialTiers": [
+    "quality",
+    "balanced",
+    "recovery",
+    "lean",
+    "protect"
+  ],
+  "drawCallBudgetEnforcement": "optional-pass scheduling enforced around a protected main-scene floor; hero geometry is never discarded to satisfy a target",
+  "textureAtlasBudgetGovernor": true,
+  "mobileWeatherGpuDivider": true,
+  "layoutHotfix": "wide-screen memorial shell and bounded responsive navigation retained from Pass 35 Layout Hotfix 01",
+  "tuningDock": "collapsed local diagnostics launcher for Input, GPU, Visual, Photo, Audio, Performance, Thermal, Frame, Render, Battery and Memory tools",
+  "tuningDockStatus": "local UI consolidation only; no telemetry or backend",
+  "gaTargetPass": null,
+  "heroIntegrity": "required-batch-floor-v1",
+  "heroIntegrityPolicy": "all Buttercup batches and instances are mandatory in every WebGL governor tier; degradation targets optional passes, distance, FX and nonessential decoration",
+  "heroMaterialBatching": {
+    "sourcePrimitives": 107,
+    "materialBatches": 6,
+    "method": "merge only identical complete game-material tuples"
+  },
+  "webglRegressionHarness": "opt-in local API at /play/?renderer-audit=1; modes quality, balanced, recovery, lean and protect",
+  "webglRegressionStatus": "synthetic Chromium WebGL2/SwiftShader integration evidence only; not a physical GPU/device certification",
+  "gaReadinessStatus": "Playable release; focused full-map engineering checks are recorded separately. Owner visual acceptance and physical-device performance remain unmeasured.",
+  "build": 68,
+  "sourceBaseline": {
+    "chosenUpload": "REBORN-PASS-58-WORLD-ATMOSPHERE-FULL-WEBSITE(1).zip",
+    "sha256": "07ac5d6c8e8200e726463d969a218cfc0ad44200dada0dfaf9e841f5794aa426",
+    "matchesSavedPass58FileByFile": true,
+    "differingFiles": [],
+    "otherUpload": {
+      "name": "REBORN.zip",
+      "runtime": "0.14.0-hometown-ux-p017",
+      "pass": 8,
+      "usedAsBaseline": false
+    },
+    "runtime": "0.64.0-world-atmosphere-p067",
+    "pass": 58,
+    "build": 67
+  },
+  "repositoryBaseObserved": "a1ef92e09076f401c5befb96d039e2385201f9f1",
+  "sourceConsolidation": "canonical-website-source-v1",
+  "sourceConsolidationStatus": "Canonical website source with a separately streamed, reusable map package.",
+  "reproducibleBuild": "deterministic-zip-v1",
+  "gaPlanning": "gate-based execution plan; no pass number by itself establishes GA readiness",
+  "cadenceIntegrity": "phase-locked-frame-admission-v1",
+  "cadenceClockPolicy": "fixed-step simulation remains independent; rendering uses phase-locked deadlines; visual updates use accepted-frame wall time; governor decay/pressure clocks are normalized to elapsed time",
+  "presentedFpsMetric": true,
+  "rafFpsMetric": true,
+  "inputShortcutPolicy": "plain-gameplay-ctrl-alt-diagnostics-v1",
+  "completedWorkOrders": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "B03",
+    "H01",
+    "B01",
+    "B02",
+    "D01",
+    "D02",
+    "B04",
+    "B05",
+    "B06",
+    "C01",
+    "C02",
+    "E01",
+    "E02",
+    "D03",
+    "C03",
+    "C04",
+    "C05",
+    "B07",
+    "G01",
+    "H02",
+    "I01",
+    "F01",
+    "G02",
+    "H03",
+    "I02",
+    "F02",
+    "G03",
+    "H04",
+    "I03",
+    "F03",
+    "G04",
+    "H05",
+    "I04",
+    "F04",
+    "G05",
+    "I05",
+    "G06",
+    "A06",
+    "A05",
+    "J01",
+    "D07"
+  ],
+  "nextReadyWorkOrders": [
+    "C06",
+    "D04",
+    "E03",
+    "E04",
+    "J02",
+    "J03",
+    "J04",
+    "J05"
+  ],
+  "runtimeCorrections": {
+    "B03": {
+      "status": "implemented",
+      "change": "phase-locked frame deadlines, true presented-FPS accounting, accepted-frame visual delta and elapsed-time governor clocks",
+      "evidence": "synthetic cadence matrix and source-contract tests in the evidence archive"
+    },
+    "H01": {
+      "status": "implemented",
+      "change": "plain gameplay shortcuts reject modifiers; diagnostics require Ctrl+Alt except the established F8 GPU tool and K Photo Mode",
+      "evidence": "shortcut policy matrix and static listener audit in the evidence archive"
+    },
+    "D01": {
+      "status": "implemented",
+      "change": "versioned deep simulation snapshots plus application transition capsules for temporary map and memory-replay world switches",
+      "evidence": "destructive round-trip, wrong-world, malformed-state and RNG-rewind tests plus a production-browser contract check in the evidence archive"
+    },
+    "D02": {
+      "status": "implemented",
+      "change": "renderer-matched oriented footprints, rotated broad-phase bounds, circle-vs-OBB resolution and exact segment-vs-OBB line-of-sight",
+      "evidence": "production-core rotated footprint, phantom-overlap, contact, resolution and line-of-sight tests in the evidence archive"
+    },
+    "B04": {
+      "status": "implemented",
+      "change": "thermal, memory, idle, GPU and context-recovery signals now resolve once through reborn-governor-decision-v1; hero and mission roles remain protected even when the protected draw floor exceeds the nominal target",
+      "evidence": "pure arbiter matrix, static single-writer source contracts and production-browser protected-visibility assertions in the evidence archive"
+    },
+    "B05": {
+      "status": "implemented",
+      "change": "per-pass actual draw, instancing, submitted-triangle, submitted-instance, blit and mipmap accounting plus a separately labeled explicit WebGL allocation estimate ledger",
+      "evidence": "prediction/actual agreement, budget/floor behavior, estimate-method labels and production WebGL2 frame evidence in the evidence archive"
+    },
+    "B06": {
+      "status": "implemented",
+      "change": "retryable native WebGL context restoration, safe deferred governor resize, sized RGBA8 framebuffer fallback and a gated destructive recovery API",
+      "evidence": "two consecutive native WEBGL_lose_context cycles under Chromium SwiftShader with rebuilt resources, resumed exact accounting, unchanged simulation digest and protected hero/mission visibility"
+    },
+    "C01": {
+      "status": "implemented-engineering-contract-owner-approval-pending",
+      "change": "checked-in owner-reference brief freezes confirmed Buttercup identity, front-only lower kit, factory MkIV body lines, source priority and explicit unknowns without inventing mechanical details",
+      "evidence": "contract mutation tests and package source under play/contracts/buttercup-owner-reference.json"
+    },
+    "C02": {
+      "status": "implemented",
+      "change": "production vehicle loader validates owner and model contracts against the independent 30-component GLB oracle and fails closed on mismatch",
+      "evidence": "exact hash/count/bounds/exclusion checks plus destructive mutation tests and production browser execution"
+    },
+    "E01": {
+      "status": "implemented-characterization-owner-feel-approval-pending",
+      "change": "production stepCar is characterized at 120 Hz for 0-30 mph, dry/wet 30-0 stops, full-steer response and deterministic replay",
+      "evidence": "tests/vertical-slice-contract.test.cjs and driving-characterization.json; synthetic runtime evidence only"
+    },
+    "E02": {
+      "status": "implemented-engineering-target-owner-feel-approval-pending",
+      "change": "three deterministic speed-aware camera rigs now share one contract with bounded turn lead, portrait framing and reduced-motion settling while retaining exterior collision fallback",
+      "evidence": "pure camera contract tests and production browser API execution"
+    },
+    "D03": {
+      "status": "implemented",
+      "change": "one production-router North Berwick route binds downtown mill, neighborhood market, commercial stop, rural farm stand and downtown return with five capture IDs and required map/weather/pause/photo/save-resume interactions",
+      "evidence": "3.8695-mile exact mapped route, five road-connected legs, controller completion and exact state restore tests"
+    },
+    "D04": {
+      "status": "in-progress-engineering-baseline-frozen",
+      "change": "adds route-critical/secondary dressing and ten exact production-world capture baselines covering all five route sections at 1280×720 rich desktop and 844×390 lower mobile",
+      "remaining": "human ten-minute route playthrough, owner visual/driving review and physical desktop/mobile evidence; then approve or revise the target before D05 scaling"
+    },
+    "C03": {
+      "status": "implemented-engineering",
+      "change": "retains the exact reviewed model and binds a new finish contract to its SHA-256, 30 components, 107 primitives and six merged material batches; no invented sedan replacement is permitted",
+      "evidence": "tests/buttercup-finish.test.cjs, production browser execution and both image oracles"
+    },
+    "C04": {
+      "status": "implemented-engineering-owner-visual-approval-pending",
+      "change": "classifies the production shell into paint, glass, headlamp, taillamp, metal and rubber roles; black paint remains dielectric clearcoat rather than chrome and route lighting/weather captures are frozen",
+      "evidence": "semantic role contract tests, four hero image comparisons and ten route image comparisons"
+    },
+    "C05": {
+      "status": "implemented-engineering",
+      "change": "adds deterministic independent wheel travel, wheel spin, subtle body heave/pitch/roll, speed-aware Ackermann steering and identity-safe rich/balanced/mobile detail tiers that preserve all 30 protected components",
+      "evidence": "deterministic motion, bound, tier and production-capture tests"
+    },
+    "E03": {
+      "status": "in-progress-engineering-tune-owner-review-pending",
+      "change": "adds speed-aware Ackermann steering and preserves the fixed 120 Hz handling characterization while keeping real-car powertrain claims explicitly false",
+      "remaining": "ordinary road-feel review and explicit owner driving approval"
+    },
+    "E04": {
+      "status": "in-progress-engineering-tune-physical-device-review-pending",
+      "change": "adds deterministic source-specific keyboard ramping, controller deadzone/curve and touch conditioning with speed-based steering authority",
+      "remaining": "actual target controller, touch and representative device sessions"
+    },
+    "C06": {
+      "status": "pending-human-gate",
+      "remaining": "explicit owner review and approval of Buttercup against permitted owner references"
+    }
+  },
+  "testing": {
+    "syntheticCadence": "required and executed by tests/cadence-controls.test.cjs",
+    "staticContracts": "required and executed by tests/source-contract.test.cjs",
+    "componentOracle": "required and executed by tests/component-oracle.py using an independent Python GLB parser",
+    "fixedCaptureRegression": "required and executed by tests/visual-regression.py with four actual pixel comparisons plus repeat determinism and a destructive comparator negative test",
+    "browserExecution": "full production page executed in real Chromium using locally fulfilled production files",
+    "directNavigation": "blocked in the current execution environment by Chromium ERR_BLOCKED_BY_ADMINISTRATOR; recorded separately and not counted as a successful navigation",
+    "physicalDevices": "not executed; no certification claimed",
+    "webglImageRegression": "not executed because this Chromium environment exposes no WebGL2; Canvas compatibility evidence is labeled accordingly",
+    "worldStateCollision": "required and executed by tests/world-state-collision.test.cjs against RebornCore extracted from the production game HTML",
+    "browserWorldIntegrity": "production page exposes and executes the read-only REBORN_WORLD_INTEGRITY contract",
+    "governorRenderAccounting": "required and executed by tests/governor-render-accounting.test.cjs against runtime-integrity helpers and shipped production source",
+    "graphicsRecovery": "required and executed by tests/graphics-recovery.py through the full production page with native WEBGL_lose_context under software WebGL2",
+    "softwareWebglBoundary": "fresh recovery evidence is Chromium SwiftShader functional WebGL2 evidence; it is not physical-GPU performance, thermal, battery or device certification",
+    "verticalSliceContracts": "required and executed by tests/vertical-slice-contract.test.cjs against the production core, production router, checked-in owner/model/driving/route contracts and guided-drive state controller",
+    "verticalSliceBrowser": "full production page must load the owner/model contracts, exact 3.87-mile route and camera API before the browser suite passes",
+    "verticalSliceBoundary": "synthetic handling, software-browser and mapped-route evidence do not establish physical-device performance, real-car fidelity, owner driving feel or D04 visual completion",
+    "buttercupFinishContracts": "required and executed by tests/buttercup-finish.test.cjs against the exact model hash, semantic materials, deterministic motion, quality tiers, source-specific input conditioning and frozen route capture contract",
+    "routeVisualRegression": "ten exact production-renderer PNG comparisons across five route scenes and two quality tiers, repeat-byte checks and a destructive one-pixel negative comparator",
+    "routeVisualBoundary": "Canvas engineering captures prove deterministic presentation in this environment; they do not establish WebGL performance, a human ten-minute drive, physical-device behavior or owner approval",
+    "acceptanceDriveContract": "37 deterministic Node assertions exercise contract validation, frame metrics, route proof, explicit reviews, exact-runtime evidence aggregation and destructive negative cases.",
+    "acceptanceDriveBrowser": "11 Chromium checks execute the production page, capture live admitted frames, open the responsive dialog, import exact-runtime evidence, verify offline SHA-256 and preserve all human/device gates as open.",
+    "acceptanceStorageBoundary": "The production origin uses localStorage and explicit JSON export. The isolated set_content browser harness denies persistent storage by policy, so that harness validates in-memory operation and the unavailable-storage warning rather than falsely claiming a persistent write.",
+    "acceptancePrivacy": "No upload API, account, telemetry, analytics or backend is introduced. Browser-reported device and performance information leaves the browser only when the user explicitly exports a JSON file.",
+    "pass50Systems": "78 deterministic Node assertions cover ambience, narrative projection, complete-shell integrity and tribute-site source contracts.",
+    "pass50Browser": "19 Chromium checks execute the exact production game and visitor site, including live ambience, upgraded narrative projection, asset hash verification, four responsive viewports, 200% text, reduced motion and focus-managed navigation.",
+    "offlineBoundary": "The isolated packaged-file harness cannot claim persistent service-worker installation or a physical offline reboot. It validates the exact manifest, verifier, repair plan and production client while leaving physical offline/update/repair qualification pending."
+  },
+  "artifacts": {
+    "fullWebsite": "REBORN-PASS-53-SOURCE-BOUNDARIES-FULL-WEBSITE.zip",
+    "standalone": "REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+    "verification": "REBORN-PASS-53-SOURCE-BOUNDARIES-VERIFICATION.json",
+    "evidence": "REBORN-PASS-53-SOURCE-BOUNDARIES-TEST-EVIDENCE.zip",
+    "checksums": "REBORN-PASS-53-SOURCE-BOUNDARIES-SHA256SUMS.txt",
+    "readme": "REBORN-PASS-53-SOURCE-BOUNDARIES-README.txt"
+  },
+  "sourceProvenance": "release-source.json",
+  "reproducibleBuildStatus": "Source and asset inventory accompany this release; prior two-build and pixel-baseline claims apply to Pass 58 only.",
+  "version": "0.65.0-full-map-p068",
+  "title": "Unified Lighting, Weather & Visibility Candidate",
+  "releaseDate": "2026-10-20",
+  "verification": {
+    "componentOracle": {
+      "schema": "reborn-mkiv-component-oracle-v1",
+      "components": 30,
+      "sourcePrimitives": 107,
+      "vertices": 120933,
+      "triangles": 147954,
+      "failClosed": true
+    },
+    "fixedCaptureRegression": {
+      "scenes": 4,
+      "viewport": "960x540 @ DPR 1",
+      "backendInThisEnvironment": "Canvas 3D compatibility",
+      "webglDeviceEvidenceClaimed": false
+    },
+    "worldStatePreservation": {
+      "simulationSchema": "reborn-simulation-state-v1",
+      "transitionSchema": "reborn-world-transition-v1",
+      "wrongWorldRejected": true,
+      "incompleteStateRejected": true,
+      "randomStreamRestored": true
+    },
+    "orientedCollision": {
+      "footprint": "oriented box matching renderer yaw convention",
+      "broadPhase": "rotated AABB spatial hash coverage",
+      "vehicleContact": "circle-vs-oriented-box",
+      "lineOfSight": "segment-vs-oriented-box"
+    },
+    "unifiedGovernor": {
+      "schema": "reborn-governor-decision-v1",
+      "singleDecisionPerAdmittedFrame": true,
+      "signals": [
+        "thermal",
+        "memory",
+        "idle",
+        "gpu",
+        "graphicsRecovery"
+      ],
+      "protectedRoles": [
+        "hero",
+        "mission"
+      ]
+    },
+    "rendererAccounting": {
+      "schema": "reborn-render-accounting-v1",
+      "actualVsPredicted": true,
+      "sceneTrianglesSeparateFromSubmittedTriangles": true,
+      "resourceEstimateSchema": "reborn-resource-estimate-v1",
+      "estimateStatus": "estimated-not-driver-measured"
+    },
+    "graphicsRecovery": {
+      "schema": "reborn-graphics-recovery-v1",
+      "nativeContextLossCycles": 2,
+      "resourcesRebuilt": true,
+      "deferredGovernorResizeCompleted": true,
+      "accountingResumed": true,
+      "simulationPreserved": true,
+      "protectedVisibilityPreserved": true
+    },
+    "ownerReference": {
+      "schema": "reborn-buttercup-owner-reference-v1",
+      "identity": "1999.5 Volkswagen Jetta MkIV / Buttercup",
+      "bodyKitScope": "front-only lower body kit",
+      "ownerVisualApproval": "pending"
+    },
+    "vehicleProduction": {
+      "schema": "reborn-buttercup-production-contract-v1",
+      "sourceGlbSha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+      "componentCount": 30,
+      "sourcePrimitiveCount": 107,
+      "triangleCount": 147954,
+      "failClosed": true
+    },
+    "drivingCharacterization": {
+      "schema": "reborn-driving-characterization-v1",
+      "fixedStepHz": 120,
+      "physicalVehicleEvidence": false,
+      "ownerDrivingApproval": "pending"
+    },
+    "cameraContract": {
+      "schema": "reborn-camera-plan-v1",
+      "rigs": [
+        "chase",
+        "wide",
+        "driver"
+      ],
+      "deterministic": true
+    },
+    "verticalSlice": {
+      "schema": "reborn-north-berwick-vertical-slice-v1",
+      "contractId": "buttercup-drive-north-berwick-v1",
+      "mappedDistanceM": 6227.406064490637,
+      "mappedMiles": 3.8695307308385507,
+      "checkpoints": 5,
+      "d04Complete": false
+    },
+    "buttercupFinish": {
+      "schema": "reborn-buttercup-finish-contract-v1",
+      "sourceGlbSha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+      "componentCount": 30,
+      "materialBatches": 6,
+      "materialRoles": [
+        "paint",
+        "glass",
+        "headlamp",
+        "taillamp",
+        "metal",
+        "rubber"
+      ],
+      "ownerVisualApproval": "pending"
+    },
+    "buttercupMotion": {
+      "schema": "reborn-buttercup-motion-v1",
+      "deterministic": true,
+      "independentWheelTravel": true,
+      "bodyMotion": true,
+      "ackermannSteering": true
+    },
+    "qualityTiers": {
+      "schema": "reborn-buttercup-quality-plan-v1",
+      "tiers": [
+        "richDesktop",
+        "balanced",
+        "lowerMobile"
+      ],
+      "protectedComponentsEveryTier": 30,
+      "mayDropFactoryPanels": false
+    },
+    "inputTune": {
+      "schema": "reborn-driving-input-tune-v1",
+      "sources": [
+        "keyboard",
+        "controller",
+        "touch"
+      ],
+      "deterministic": true,
+      "physicalDeviceEvidence": "pending"
+    },
+    "routeCaptures": {
+      "schema": "reborn-route-capture-manifest-v1",
+      "scenes": 5,
+      "tiers": 2,
+      "captures": 10,
+      "richDesktop": [
+        1280,
+        720
+      ],
+      "lowerMobile": [
+        844,
+        390
+      ],
+      "ownerVisualApproval": "pending",
+      "physicalDesktopEvidence": "pending",
+      "physicalMobileEvidence": "pending"
+    },
+    "acceptanceDrive": {
+      "contractSchema": "reborn-owner-acceptance-contract-v1",
+      "sessionSchema": "reborn-owner-acceptance-session-v1",
+      "bundleSchema": "reborn-owner-acceptance-bundle-v1",
+      "runtime": "0.65.0-full-map-p068",
+      "localOnly": true,
+      "networkUpload": false,
+      "explicitExportOnly": true,
+      "routeContractId": "buttercup-drive-north-berwick-v1",
+      "heroCaptureHashes": 4,
+      "profileTargets": {
+        "desktopChromium": 60,
+        "androidChromeTouch": 30
+      },
+      "actualInputEvidenceRequired": [
+        "keyboard",
+        "controller",
+        "touch"
+      ],
+      "automatedOwnerApprovalInferred": false,
+      "c06Complete": false,
+      "d04Complete": false,
+      "e03Complete": false,
+      "e04Complete": false
+    },
+    "photoMode": {
+      "contractSchema": "reborn-photo-mode-contract-v1",
+      "captureSchema": "reborn-photo-capture-v1",
+      "reportSchema": "reborn-photo-report-v1",
+      "runtime": "0.65.0-full-map-p068",
+      "simulationFrozen": true,
+      "worldStateMutationAllowed": false,
+      "webglReadback": "gl.readPixels with vertical correction",
+      "canvasFallback": "drawImage from the production compatibility canvas",
+      "currentWorldCaption": true,
+      "pngSha256BoundReport": true,
+      "networkUpload": false,
+      "ownerApprovalInferred": false,
+      "physicalDeviceCertification": false,
+      "b07EngineeringComplete": true,
+      "localOnly": true,
+      "exactPngSha256Verified": true,
+      "crossWorldActivityLeakRejected": true
+    },
+    "playerFlow": {
+      "contractSchema": "reborn-player-flow-contract-v1",
+      "runtimeSchema": "reborn-player-flow-runtime-v1",
+      "states": 13,
+      "overlays": 5,
+      "entryPoints": 11,
+      "unknownTransitionsFail": true,
+      "firstRunOptional": true,
+      "existingPlayersForced": false,
+      "auditHarnessForced": false,
+      "contentRemoved": false
+    },
+    "saveLifecycle": {
+      "contractSchema": "reborn-save-lifecycle-contract-v1",
+      "checkpointSchema": "reborn-resume-checkpoint-v1",
+      "payloadSchema": "reborn-drive-resume-payload-v1",
+      "primaryKeysPreserved": true,
+      "integrity": "SHA-256",
+      "automaticResume": false,
+      "requiresConfirmation": true,
+      "restoreState": "pause",
+      "scope": "North Berwick Free Drive only",
+      "networkUpload": false
+    },
+    "audioProvenance": {
+      "contractSchema": "reborn-audio-provenance-contract-v1",
+      "architecture": "local-procedural-web-audio",
+      "continuousLayers": 11,
+      "eventCues": 9,
+      "externalAudioFiles": 0,
+      "noiseGenerator": "mulberry32-filtered-noise-v1",
+      "deterministic": true,
+      "exactCarRecordingClaim": false
+    },
+    "retainedContent": {
+      "contractSchema": "reborn-retained-content-contract-v1",
+      "storyChapters": 4,
+      "standaloneActivities": 3,
+      "townCatalogCount": 31,
+      "invalidResultCannotAdvance": true,
+      "townOutcomeDeduplicated": true,
+      "externalPlaytestApproval": "pending"
+    },
+    "inputCustomization": {
+      "contractSchema": "reborn-input-customization-contract-v1",
+      "gamepadPresets": [
+        "standard",
+        "precision",
+        "southpaw"
+      ],
+      "buttonRemapping": true,
+      "touchHandedness": [
+        "left-stick",
+        "right-stick"
+      ],
+      "keyboardBindingsChanged": false,
+      "physicalControllerEvidence": "pending",
+      "physicalTouchEvidence": "pending"
+    },
+    "saveOwnership": {
+      "contractSchema": "reborn-save-ownership-contract-v1",
+      "writersPerOrigin": 1,
+      "webLocksPreferred": true,
+      "leaseFallback": true,
+      "heartbeatMs": 2000,
+      "leaseDurationMs": 8000,
+      "rawPairConflictCheckRetained": true,
+      "primaryKeysChanged": false
+    }
+  },
+  "worldStatePreservation": "reborn-simulation-state-v1 plus reborn-world-transition-v1",
+  "worldStatePolicy": "temporary map and memory-replay world switches restore the exact live simulation, RNG, mission, agents, effects, pickup cooldowns, camera, renderer transients, vehicle and route state",
+  "collisionFootprints": "renderer-matched-oriented-box-v1",
+  "collisionLineOfSight": "exact-segment-oriented-box-v1",
+  "governorDecision": "reborn-governor-decision-v1",
+  "governorPolicy": "unified-governor-arbiter-v1",
+  "protectedRenderRoles": [
+    "hero",
+    "mission"
+  ],
+  "rendererAccounting": "reborn-render-accounting-v1 actual pass/draw/triangle/instance/operation ledger",
+  "rendererAccountingPolicy": "actual submitted work is recorded independently from the pre-frame prediction; mismatches fail the graphics budget signal rather than being hidden",
+  "resourceEstimate": "reborn-resource-estimate-v1 explicit-allocation-ledger-v1",
+  "resourceEstimateStatus": "estimated-not-driver-measured; excludes driver overhead, shader binaries, browser compositor surfaces and temporary driver copies",
+  "graphicsRecovery": "reborn-graphics-recovery-v1",
+  "graphicsRecoveryProof": "two consecutive native WEBGL_lose_context cycles, resource rebuild, deferred governor resize, exact accounting resumption, simulation preservation and protected hero/mission visibility",
+  "ownerReferenceContract": "reborn-buttercup-owner-reference-v1",
+  "vehicleProductionContract": "reborn-buttercup-production-contract-v1",
+  "drivingCameraTarget": "reborn-driving-camera-target-v1",
+  "drivingCharacterization": "reborn-driving-characterization-v1 synthetic production-runtime baseline; not physical Buttercup evidence",
+  "verticalSliceRoute": "buttercup-drive-north-berwick-v1 / 6227.406 m / 3.8695 mi / five mapped checkpoints",
+  "verticalSliceRuntime": "reborn-vertical-slice-runtime-v1",
+  "verticalSliceStatus": "D04 route, owner and physical-device acceptance executable through the local recorder but still pending real evidence",
+  "cameraContract": "reborn-camera-plan-v1 deterministic chase/wide/driver rigs",
+  "buttercupFinishContract": "reborn-buttercup-finish-contract-v1",
+  "buttercupMaterialRoles": [
+    "paint",
+    "glass",
+    "headlamp",
+    "taillamp",
+    "metal",
+    "rubber"
+  ],
+  "buttercupMotion": "reborn-buttercup-motion-v1 deterministic per-wheel suspension, body heave/pitch/roll and speed-aware Ackermann steering",
+  "buttercupQualityPlan": "reborn-buttercup-quality-plan-v1 identity-safe richDesktop/balanced/lowerMobile tiers",
+  "drivingInputTune": "reborn-driving-input-tune-v1 deterministic keyboard/controller/touch conditioning; physical input-device acceptance pending",
+  "routeCaptureContract": "reborn-route-capture-contract-v1 / five scenes × richDesktop and lowerMobile",
+  "routeCaptureOracle": "reborn-route-capture-manifest-v1 exact pixel comparison with repeat and destructive negative test",
+  "completedThisPass": [
+    "North Berwick Map R1 integration"
+  ],
+  "advancedWorkOrders": [
+    "D04",
+    "D05",
+    "D06",
+    "C06",
+    "E03",
+    "E04",
+    "J02",
+    "J03"
+  ],
+  "acceptanceDriveContract": "reborn-owner-acceptance-contract-v1",
+  "acceptanceDriveRecorder": "reborn-owner-acceptance-session-v1 local-only resumable recorder with raw admitted presentation intervals",
+  "acceptanceEvidenceBundle": "reborn-owner-acceptance-bundle-v1 exact-runtime JSON export/import; explicit export only; no upload endpoint",
+  "acceptanceAggregate": "C06/D04/E03/E04 close independently only from explicit matching evidence; no inferred approval",
+  "acceptanceStorageKeys": [
+    "995.reborn.acceptance.v1",
+    "995.reborn.acceptance.imports.v1"
+  ],
+  "acceptancePerformancePolicy": "desktop 60 and Android touch 30 presented-FPS profiles use fixed average/p95/p99 envelopes from the GA plan; thresholds are not moved to make a run pass",
+  "workOrderStatus": {
+    "C03": "engineering-complete",
+    "C04": "engineering-complete",
+    "C05": "engineering-complete",
+    "B07": "engineering-complete",
+    "D04": "engineering-capture-candidate-expanded-pending-human-route-and-physical-evidence",
+    "C06": "pending-owner-buttercup-visual-approval",
+    "E03": "pending-owner-driving-feel-approval",
+    "E04": "pending-physical-input-and-device-evidence",
+    "G01": "engineering-complete-entry-and-transition-inventory-enforced",
+    "H02": "engineering-complete-normal-player-menu-and-optional-first-drive-setup",
+    "I01": "engineering-complete-primary-save-keys-preserved-and-confirmed-integrity-checked-paused-resume",
+    "F01": "engineering-complete-local-audio-inventory-deterministic-noise-and-source-provenance",
+    "G02": "engineering-complete-four-chapter-and-retained-activity-completion-ledger-bound-to-live-results",
+    "H03": "engineering-complete-saved-controller-and-touch-customization-with-safe-sanitization",
+    "I02": "engineering-complete-visible-single-writer-lease-layered-over-web-locks-and-raw-pair-conflict-guard",
+    "F02": "engineering-complete-deterministic-engine-load-surface-wet-and-slip-audio-layers",
+    "G03": "engineering-complete-graded-retained-activities-and-full-town-event-type-choice-coverage",
+    "H04": "engineering-complete-saved-captions-flash-shake-color-target-text-and-reading-preferences",
+    "I03": "engineering-complete-generation-safe-atomic-retryable-json-bundle-load-recovery",
+    "F03": "engineering-complete-world-aware-ambience-final-mix",
+    "G04": "engineering-complete-three-passenger-stories-and-six-two-era-echo-anchors",
+    "H05": "engineering-complete-visitor-first-responsive-tribute-site",
+    "I04": "engineering-complete-generated-complete-shell-atomic-install-explicit-repair-and-rollback",
+    "F04": "engineering-complete-one-context-user-gesture-audio-page-lifecycle",
+    "G05": "engineering-complete-workshop-memory-ghost-replay-lifecycle-and-exact-world-return",
+    "I05": "engineering-complete-local-data-export-exact-delete-safe-activation-and-cached-generation-rollback",
+    "A05": "engineering-complete-core-story-renderer-vehicle-input-audio-and-application-source-boundaries-externalized",
+    "G06": "engineering-complete-fresh-and-upgraded-save-full-advertised-content-proof",
+    "A06": "engineering-complete-current-metadata-static-host-contract-redirects-mime-and-release-identity",
+    "J01": "engineering-complete-canonical-fail-closed-aggregate-gate",
+    "J02": "policy-locked-pending-owner-support-matrix-and-hardware-floor-approval",
+    "J03": "local-evidence-workflow-ready-pending-reviewed-physical-device-sessions",
+    "D05": "wider-north-berwick-engineering-candidate-pending-approved-vertical-slice-target-and-owner-review",
+    "D06": "blackwater-chapter-and-activity-engineering-candidate-pending-approved-standard-owner-review-and-physical-evidence",
+    "D07": "unified-lighting-weather-visibility-engineering-complete-pending-owner-and-physical-device-acceptance"
+  },
+  "photoModeContract": "reborn-photo-mode-contract-v1",
+  "photoModeCapture": "reborn-photo-capture-v1",
+  "photoModeReport": "reborn-photo-report-v1",
+  "photoModeIntegrity": "exact generated PNG bytes are SHA-256 hashed and bound into the exported local report",
+  "photoModeReadback": "WebGL gl.readPixels with explicit vertical correction; Canvas compatibility drawImage fallback",
+  "playerFlowContract": "reborn-player-flow-contract-v1",
+  "playerFlowRuntime": "reborn-player-flow-runtime-v1",
+  "firstDriveSetup": "optional local control/guidance/start selection; existing players and audit harnesses are not forced through it",
+  "saveLifecycleContract": "reborn-save-lifecycle-contract-v1",
+  "resumeCheckpointSchema": "reborn-resume-checkpoint-v1",
+  "resumeCheckpointIntegrity": "SHA-256 over canonical local checkpoint bytes; exact-runtime, age, size, world, mode and source-state validation; explicit confirmation; restore paused",
+  "primarySaveKeys": [
+    "995.reborn.save.v1",
+    "995.reborn.story.v1"
+  ],
+  "audioProvenanceContract": "reborn-audio-provenance-contract-v2",
+  "retainedContentContract": "reborn-retained-content-contract-v3",
+  "inputCustomizationContract": "reborn-input-customization-contract-v1",
+  "saveOwnershipContract": "reborn-save-ownership-contract-v1",
+  "audioPolicy": "Original local procedural Web Audio only; 27 continuous vehicle and world layers, 13 event cues, deterministic voice/event ducking, zero third-party audio files, and no claim of an exact Buttercup engine recording.",
+  "saveOwnershipPolicy": "One writer per origin. Web Locks remain preferred; a bounded local lease and BroadcastChannel coordination are additional gates. Unknown raw save bytes are never silently overwritten.",
+  "accessibilityContract": "reborn-accessibility-contract-v1",
+  "loadRecoveryContract": "reborn-load-recovery-contract-v1 / six-resource North Berwick bundle",
+  "accessibilityPolicy": "Saved local captions, flash, shake, color-cue, target-size, text-scale and pause-to-read preferences drive the production document; physical assistive-technology review remains pending.",
+  "loadRecoveryPolicy": {
+    "resources": 6,
+    "atomicCommit": true,
+    "automaticRetry": false,
+    "saveResetOnFailure": false
+  },
+  "runtimeContracts": {
+    "audioProvenance": {
+      "contractSchema": "reborn-audio-provenance-contract-v2",
+      "architecture": "local-procedural-web-audio",
+      "continuousLayers": 27,
+      "eventCues": 13,
+      "externalAudioFiles": 0,
+      "noiseGenerator": "mulberry32-filtered-noise-v1",
+      "deterministic": true,
+      "exactCarRecordingClaim": false,
+      "productionMix": "reborn-vehicle-mix-v1"
+    },
+    "retainedContent": {
+      "contractSchema": "reborn-retained-content-contract-v3",
+      "passengerStories": 3,
+      "echoAnchors": 6,
+      "echoEras": [
+        "present",
+        "memory"
+      ],
+      "echoChoices": [
+        "place",
+        "feeling",
+        "quiet"
+      ],
+      "freshAndUpgradedSaveProjection": true,
+      "externalPlaytestApproval": "pending"
+    },
+    "accessibility": {
+      "contractSchema": "reborn-accessibility-contract-v1",
+      "captionModes": [
+        "all",
+        "critical",
+        "off"
+      ],
+      "screenShakeModes": [
+        "full",
+        "reduced",
+        "off"
+      ],
+      "colorAidModes": [
+        "standard",
+        "labels",
+        "patterns"
+      ],
+      "textScales": [
+        1,
+        1.25,
+        1.5,
+        2
+      ],
+      "pauseToRead": true,
+      "physicalAssistiveTechnologyReview": "pending"
+    },
+    "loadRecovery": {
+      "contractSchema": "reborn-load-recovery-contract-v1",
+      "resources": 8,
+      "timeoutMs": 12000,
+      "automaticRetry": false,
+      "atomicCommit": true,
+      "staleCompletionIgnored": true,
+      "saveResetOnFailure": false,
+      "physicalOfflineRepairTest": "pending",
+      "bundleId": "north-berwick-driving-bundle-v3"
+    },
+    "ambience": {
+      "contractSchema": "reborn-ambience-mix-contract-v1",
+      "layers": 8,
+      "buses": 4,
+      "worlds": [
+        "north-berwick",
+        "blackwater"
+      ],
+      "weather": [
+        "clear",
+        "overcast",
+        "rain",
+        "snow"
+      ],
+      "voicePriorityDucking": true,
+      "eventPriorityDucking": true,
+      "physicalAudioApproval": "pending"
+    },
+    "offlineShell": {
+      "manifestSchema": "reborn-offline-shell-manifest-v1",
+      "assetHashes": "SHA-256",
+      "atomicInstallation": true,
+      "explicitRepair": true,
+      "previousGenerationFallback": true,
+      "allTabsIdleActivation": true,
+      "saveMutation": false,
+      "physicalOfflineRepairQualification": "pending"
+    },
+    "tributeSite": {
+      "visitorFirst": true,
+      "desktopWidth": "92vw bounded",
+      "mobileNavigation": "aria-hidden + inert + focus trap",
+      "textZoomTest": "200%",
+      "reducedMotionTest": true
+    },
+    "audioLifecycle": {
+      "contractSchema": "reborn-audio-lifecycle-contract-v1",
+      "oneContextPerPage": true,
+      "userGestureRequired": true,
+      "hiddenAction": "suspend",
+      "bfcacheRestore": "resume-if-unlocked-enabled-visible",
+      "failureNonFatal": true,
+      "physicalAudioApproval": "pending"
+    },
+    "experienceLifecycle": {
+      "contractSchema": "reborn-experience-lifecycle-contract-v1",
+      "primarySaveKey": "995.reborn.save.v1",
+      "newTopLevelKey": false,
+      "workshopStages": 3,
+      "memoryMaximum": 5,
+      "ghostReplayMutuallyExclusive": true,
+      "replayStartsPaused": true,
+      "exactWorldRestoreRequired": true,
+      "externalPlaytestApproval": "pending"
+    },
+    "dataLifecycle": {
+      "contractSchema": "reborn-data-lifecycle-contract-v1",
+      "localOnly": true,
+      "manualExports": true,
+      "integrity": "SHA-256",
+      "unknownOriginKeysExcluded": true,
+      "localStorageClearForbidden": true,
+      "explicitActivation": true,
+      "allTabsIdleRequired": true,
+      "rollbackSaveMutation": false,
+      "physicalCrossTabQualification": "pending"
+    },
+    "sourceExtraction": {
+      "status": "engineering-complete",
+      "modules": [
+        "core-simulation.js",
+        "story-runtime.js",
+        "world-scene.js",
+        "vehicle-runtime.js",
+        "scene-dressing.js",
+        "reflection-capture.js",
+        "renderer-runtime.js",
+        "input-runtime.js",
+        "audio-runtime.js",
+        "game-runtime.js",
+        "audio-lifecycle.js",
+        "experience-lifecycle.js",
+        "data-lifecycle.js",
+        "completion-audit.js",
+        "hosting-policy.js"
+      ],
+      "mainProductionPageRetained": true,
+      "nonEmptyInlineRuntimeScripts": 0,
+      "classicSynchronousExecutionOrderPreserved": true,
+      "rewriteClaim": false
+    },
+    "contentCompletion": {
+      "contractSchema": "reborn-content-completion-contract-v1",
+      "sections": 9,
+      "freshSaveScenario": true,
+      "upgradedSaveScenario": true,
+      "readOnlyEvaluator": true,
+      "productionMethodsOnly": true,
+      "ownerApprovalInferred": false,
+      "physicalDeviceApprovalInferred": false
+    },
+    "hosting": {
+      "contractSchema": "reborn-hosting-contract-v1",
+      "canonicalOrigin": "https://reborn.tahai.net",
+      "staticFrontEndOnly": true,
+      "backendRequired": false,
+      "serviceWorkerPath": "/play/sw.js",
+      "serviceWorkerScope": "/play/",
+      "missingAssetStatus": 404,
+      "missingAssetMustNotReturnHtml": true,
+      "deploymentClaimed": false
+    },
+    "sourceBoundaries": {
+      "schema": "reborn-source-boundaries-contract-v1",
+      "status": "engineering-complete",
+      "moduleCount": 10,
+      "inlineRuntimeScripts": 0,
+      "behaviorPreservingExtraction": true,
+      "engineRewrite": false,
+      "currentRuntime": "0.65.0-full-map-p068"
+    },
+    "qualification": {
+      "contractSchema": "reborn-qualification-contract-v1",
+      "aggregateRegistrySchema": "reborn-ga-gate-registry-v1",
+      "aggregateSuites": 43,
+      "expectedPassed": 1123,
+      "expectedFailed": 0,
+      "expectedBlocked": 1,
+      "j01EngineeringComplete": true,
+      "j02OwnerApproved": false,
+      "j03PhysicalEvidenceComplete": false,
+      "requiredProfiles": [
+        "desktopChromiumIntegrated",
+        "desktopChromiumDiscrete",
+        "androidChromeMidrangeTouch"
+      ],
+      "localOnly": true,
+      "networkUpload": false
+    },
+    "northBerwickPresentation": {
+      "schema": "reborn-north-berwick-presentation-v1",
+      "contractId": "north-berwick-route-coherence-v1",
+      "clusters": 5,
+      "richDesktopMinimumProps": 1000,
+      "lowerMobileMinimumProps": 200,
+      "routeCriticalPreserved": true,
+      "ownerVisualApproval": "pending",
+      "d04OwnerAcceptance": "pending",
+      "d05WorldExpansion": "pending"
+    },
+    "northBerwickWorld": {
+      "schema": "reborn-north-berwick-world-v1",
+      "contractId": "north-berwick-world-coherence-v1",
+      "districtsRepresented": 11,
+      "expansionClusters": 7,
+      "richDesktopMinimumProps": 3000,
+      "balancedMinimumProps": 1400,
+      "lowerMobileMinimumProps": 300,
+      "worldCriticalPreserved": true,
+      "ownerVisualApproval": "pending",
+      "d05WorldExpansion": "pending"
+    },
+    "blackwaterPresentation": {
+      "schema": "reborn-blackwater-presentation-v1",
+      "contractId": "blackwater-chapter-activity-coherence-v1",
+      "clusters": 7,
+      "activities": 7,
+      "richDesktopMinimumProps": 1500,
+      "balancedMinimumProps": 650,
+      "lowerMobileMinimumProps": 200,
+      "activityCriticalPreserved": true,
+      "ownerWorldApproval": "pending",
+      "d06BlackwaterCoherence": "pending"
+    },
+    "worldAtmosphere": {
+      "schema": "reborn-world-atmosphere-contract-v1",
+      "contractId": "reborn-unified-lighting-weather-v1",
+      "worlds": [
+        "north-berwick",
+        "blackwater"
+      ],
+      "weatherKinds": 10,
+      "captureScenarios": 4,
+      "captureComparisons": 16,
+      "minimumVisibilityM": 85,
+      "criticalObjectsMayBeRemoved": false,
+      "d07UnifiedLightingWeather": "engineering-complete",
+      "ownerWorldApproval": "pending",
+      "physicalDesktopEvidence": "pending",
+      "physicalMobileEvidence": "pending"
+    }
+  },
+  "ambienceMixContract": "reborn-ambience-mix-contract-v1",
+  "offlineShellContract": "reborn-offline-shell-manifest-v1",
+  "offlineShellPolicy": "A generated complete-shell manifest pins every packaged game file by SHA-256, byte count and type. Installation is staged and atomic, explicit repair never mutates saves, all-tabs-idle activation is required, and one previous generation is retained as fallback.",
+  "tributeSitePolicy": "The memorial, play path, plain-language project explanation, accessibility, privacy and download lead the site. Engineering tools remain available in a bounded disclosure; desktop width and mobile containment are both preserved.",
+  "audioLifecycleContract": "reborn-audio-lifecycle-contract-v1",
+  "experienceLifecycleContract": "reborn-experience-lifecycle-contract-v1",
+  "dataLifecycleContract": "reborn-data-lifecycle-contract-v1",
+  "audioLifecyclePolicy": "A user gesture creates at most one AudioContext per page. Visibility, pagehide, bfcache, mute and interruption states are coordinated without blocking gameplay or creating automatic network audio.",
+  "experienceLifecyclePolicy": "Workshop, Free Drive memory drafts, ghosts and replays remain inside the existing primary save. Replay begins paused and must restore the exact entry world capsule before completion is accepted.",
+  "localDataPolicy": "Only enumerated app-owned keys are exported or deleted. Exports are manual and SHA-256 bound. Cache repair, activation, rollback and cache clearing are explicit and never use localStorage.clear or mutate saves.",
+  "sourceExtractionPolicy": "A05 is complete: the ten former inline production blocks are separate ordered source files with a versioned contract, exact source-baseline fingerprints, syntax checks and full production-browser proof. This is a behavior-preserving extraction, not an engine rewrite.",
+  "contentCompletionContract": "reborn-content-completion-contract-v1",
+  "hostingContract": "reborn-hosting-contract-v1",
+  "contentCompletionPolicy": "A read-only evaluator requires all four chapters, three graded standalone activities, every exact town-event type, all three passenger stories, all six two-era Echo anchors with choices, completed Workshop, a valid Drive Memory, ghost playback/stop and replay with exact world return. Fresh-save and upgraded-save scenarios are tested separately.",
+  "hostingPolicy": "The release remains static front-end-only. Canonical origin, redirects, MIME types, missing-asset behavior, service-worker scope, cache rules and standalone filename are versioned. Local preview is allowed; production deployment is not claimed.",
+  "sourceBoundariesContract": "reborn-source-boundaries-contract-v1",
+  "sourceBoundaries": {
+    "schema": "reborn-source-boundaries-contract-v1",
+    "status": "engineering-complete",
+    "moduleCount": 10,
+    "inlineRuntimeScripts": 0,
+    "behaviorPreservingExtraction": true,
+    "engineRewrite": false
+  },
+  "gaReadiness": {
+    "status": "pre-RC",
+    "aggregateGate": "engineering-complete",
+    "unifiedLightingWeather": "engineering-complete-pending-owner-and-device-acceptance",
+    "representativeRoute": "engineering-candidate-pending-owner-and-device-acceptance",
+    "northBerwickExpansion": "wider-world-engineering-candidate-not-closed",
+    "blackwaterCoherence": "chapter-and-activity-engineering-candidate-not-closed",
+    "supportMatrix": "pending-owner-approval",
+    "physicalQualification": "pending",
+    "ownerAcceptance": "pending",
+    "rc": false,
+    "ga": false
+  },
+  "archivedStandaloneZip": "REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+  "fullMap": {
+    "manifest": "/play/assets/worlds/north-berwick/full-map/manifest.json",
+    "version": "R1-runtime-20261222",
+    "coverageKm2": 98.800408,
+    "buildings": 2748,
+    "geometryFiles": 906,
+    "terrainYear": 2022,
+    "aerialImageryYear": 2025,
+    "downtownGridMeters": 0.5,
+    "regionalGridMeters": 4,
+    "loading": "same-origin tiles streamed around the car",
+    "offline": "core shell retained; uncached detailed map areas require a connection",
+    "physics": "retained horizontal fixed-step simulation with terrain-following presentation and modeled road-deck contact",
+    "sourceOffer": "/play/assets/worlds/north-berwick/full-map/sources/North_Berwick_OSM_Derived_Source_R1.zip",
+    "validation": "/full-map/verification.json"
+  }
+}

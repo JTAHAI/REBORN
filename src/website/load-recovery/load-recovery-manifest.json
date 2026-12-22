@@ -1,0 +1,13 @@
+{
+  "schema": "reborn-load-recovery-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/load-recovery-contract.json",
+  "bundleResources": 4,
+  "timeoutMs": 12000,
+  "automaticRetry": false,
+  "atomicCommit": true,
+  "saveResetOnFailure": false,
+  "physicalOfflineRepairTest": "pending"
+}

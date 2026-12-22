@@ -1,0 +1,97 @@
+{
+  "schema": "reborn-north-berwick-vertical-slice-v1",
+  "id": "buttercup-drive-north-berwick-v1",
+  "title": "The Buttercup Drive",
+  "purpose": "One continuous representative North Berwick drive used to finish and compare the game's owner-correct vehicle, driving, camera, world, weather, map, photo and save-resume experience before scaling the visual bar across both worlds.",
+  "world": {
+    "mapName": "NORTH BERWICK, ME",
+    "seed": 995,
+    "version": "REBORN_WORLD_V2",
+    "runtimeNetworkRequired": false
+  },
+  "checkpoints": [
+    {
+      "id": "woolen-mill",
+      "name": "Olde Woolen Mill",
+      "source": "landmark",
+      "landmarkId": "olde-woolen-mill",
+      "section": "town",
+      "captureId": "slice-town-mill",
+      "arrivalRadiusM": 75,
+      "profile": "direct"
+    },
+    {
+      "id": "allards-market",
+      "name": "Allard's Market & Deli",
+      "source": "landmark",
+      "landmarkId": "allards-market",
+      "section": "neighborhood",
+      "captureId": "slice-neighborhood-market",
+      "arrivalRadiusM": 75,
+      "profile": "direct"
+    },
+    {
+      "id": "hannaford",
+      "name": "Hannaford Supermarket",
+      "source": "landmark",
+      "landmarkId": "hannaford",
+      "section": "commercial",
+      "captureId": "slice-commercial-hannaford",
+      "arrivalRadiusM": 90,
+      "profile": "direct"
+    },
+    {
+      "id": "riverside-farm",
+      "name": "Riverside Farm Stand & Greenhouse",
+      "source": "landmark",
+      "landmarkId": "riverside-farm-stand",
+      "section": "rural",
+      "captureId": "slice-rural-riverside",
+      "arrivalRadiusM": 105,
+      "profile": "direct"
+    },
+    {
+      "id": "downtown-return",
+      "name": "Downtown North Berwick",
+      "source": "spawn",
+      "section": "return",
+      "captureId": "slice-return-downtown",
+      "arrivalRadiusM": 65,
+      "profile": "direct"
+    }
+  ],
+  "requiredInteractions": [
+    "map",
+    "weather-change",
+    "pause-resume",
+    "photo-capture",
+    "local-save-resume"
+  ],
+  "tierInvariants": {
+    "richDesktop": [
+      "Buttercup retains all protected panels and owner-specific front treatment.",
+      "Town, neighborhood, commercial and rural sections remain readable from the driver's normal camera.",
+      "Weather, map route, checkpoint and photo-state changes remain coherent through the full drive."
+    ],
+    "lowerMobile": [
+      "Buttercup panels, road readability and route-critical objects remain present.",
+      "Secondary vegetation, particles and reflection cadence may reduce before protected content.",
+      "Touch HUD may reflow but may not create horizontal document scrolling."
+    ]
+  },
+  "acceptance": {
+    "targetMinutes": [
+      8,
+      12
+    ],
+    "mappedDistanceM": [
+      6100,
+      6350
+    ],
+    "fixedCapturePoints": 5,
+    "ownerVisualApproval": "pending",
+    "ownerDrivingApproval": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "reborn-data-lifecycle-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "privacy": {
+    "localOnly": true,
+    "networkUpload": false,
+    "telemetry": false,
+    "account": false,
+    "cloudSave": false,
+    "localStorageClearForbidden": true,
+    "manualExportsOnly": true
+  },
+  "ownedStorage": {
+    "progress": [
+      "995.reborn.save.v1",
+      "995.reborn.story.v1",
+      "995.reborn.resume.v1",
+      "995.reborn.vertical-drive.v1",
+      "995.reborn.before-restore.v1"
+    ],
+    "acceptance": [
+      "995.reborn.acceptance.v1",
+      "995.reborn.acceptance.imports.v1"
+    ],
+    "temporary": [
+      "995.reborn.save-owner.v1"
+    ],
+    "prefixes": [
+      "995.reborn.session.export."
+    ]
+  },
+  "deletion": {
+    "progressConfirmation": "DELETE LOCAL PROGRESS",
+    "acceptanceConfirmation": "DELETE ACCEPTANCE DATA",
+    "temporaryConfirmation": "DELETE TEMPORARY DATA",
+    "offlineConfirmation": "CLEAR OFFLINE FILES",
+    "exportOfferedBeforeDelete": true,
+    "exactOwnedKeysOnly": true,
+    "saveAndCacheDeletionSeparated": true
+  },
+  "activation": {
+    "allTabsIdleRequired": true,
+    "activeDriveNeverReloaded": true,
+    "explicitConsentRequired": true,
+    "currentGenerationPromotedAtomically": true,
+    "previousGenerationRetained": true,
+    "rollbackUsesCachedPreviousGeneration": true,
+    "rollbackRequiresIdleTabs": true,
+    "rollbackNeverMutatesLocalStorage": true,
+    "returnToCurrentSupported": true,
+    "cacheClearRequiresExplicitAction": true
+  },
+  "bundle": {
+    "schema": "reborn-local-data-export-v1",
+    "integrity": "SHA-256",
+    "maximumBytes": 4194304,
+    "includeValuesOnlyForOwnedKeys": true,
+    "cacheMetadataOnly": true
+  },
+  "acceptance": {
+    "unknownOriginKeysNeverExportedOrDeleted": true,
+    "tamperedBundleRejected": true,
+    "wrongRuntimeBundleRejected": true,
+    "rollbackPlanFailsClosedWithoutPreviousGeneration": true,
+    "activationPlanFailsClosedWhenAnyTabBusy": true,
+    "cacheClearDoesNotDeleteSaves": true,
+    "physicalCrossTabActivationQualification": "pending"
+  }
+}

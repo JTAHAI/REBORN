@@ -1,0 +1,44 @@
+{
+  "schema": "reborn-save-ownership-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "primaryKeys": [
+    "995.reborn.save.v1",
+    "995.reborn.story.v1"
+  ],
+  "leaseKey": "995.reborn.save-owner.v1",
+  "channel": "995.reborn.save-owner.v1",
+  "policy": {
+    "writersPerOrigin": 1,
+    "webLocksPreferred": true,
+    "leaseFallback": true,
+    "leaseDurationMs": 8000,
+    "heartbeatMs": 2000,
+    "silentTakeoverWhileOwnerAlive": false,
+    "explicitRequestRequiredAfterConflict": true,
+    "secondaryTabsRemainPlayable": true,
+    "secondaryTabsSessionOnly": true,
+    "rawPairConflictCheckRetained": true,
+    "existingSaveKeysChanged": false
+  },
+  "messages": {
+    "owner": "This tab owns local saving.",
+    "secondary": "Another REBORN tab owns local saving. This tab is session-only.",
+    "conflict": "Stored progress changed elsewhere. Export this session or reload the stored game.",
+    "released": "Save ownership was released."
+  },
+  "recovery": {
+    "sessionExportAvailable": true,
+    "storedOriginalExportAvailable": true,
+    "reloadRequiresConfirmation": true,
+    "ownerTransferNeverOverwritesUnknownBytes": true
+  },
+  "acceptance": {
+    "simultaneousClaimsProduceOneOwner": true,
+    "heartbeatPreventsTakeover": true,
+    "expiredLeaseCanBeClaimedExplicitly": true,
+    "releaseAllowsExplicitClaim": true,
+    "nonOwnerWriteRejected": true
+  }
+}

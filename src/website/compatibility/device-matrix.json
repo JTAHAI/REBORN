@@ -1,0 +1,55 @@
+{
+  "schema": "reborn-support-matrix-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "status": "proposed-and-code-locked-pending-owner-approval",
+  "ownerApproved": false,
+  "requiredProfiles": [
+    {
+      "id": "desktopChromiumIntegrated",
+      "label": "Desktop Chromium · integrated GPU · keyboard",
+      "targetPresentedFps": 60,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 7200,
+      "hardwareFloor": null,
+      "status": "pending-owner-approval-and-physical-evidence"
+    },
+    {
+      "id": "desktopChromiumDiscrete",
+      "label": "Desktop Chromium · discrete GPU · controller",
+      "targetPresentedFps": 60,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 7200,
+      "hardwareFloor": null,
+      "status": "pending-owner-approval-and-physical-evidence"
+    },
+    {
+      "id": "androidChromeMidrangeTouch",
+      "label": "Android Chrome · representative midrange · landscape touch",
+      "targetPresentedFps": 30,
+      "minimumMixedWeatherSeconds": 1800,
+      "minimumSoakSeconds": 0,
+      "hardwareFloor": null,
+      "status": "pending-owner-approval-and-physical-evidence"
+    }
+  ],
+  "bestEffortProfiles": [
+    "desktopFirefox",
+    "desktopSafari",
+    "iosSafari"
+  ],
+  "thresholds": {
+    "minimumAverageRatio": 0.95,
+    "maximumP95PeriodMultiplier": 1.25,
+    "maximumP99PeriodMultiplier": 2,
+    "longFrameThresholdMs": 100,
+    "silentThresholdChangeAllowed": false
+  },
+  "claims": {
+    "physicalDeviceCertification": false,
+    "ownerApproval": false,
+    "rc": false,
+    "ga": false
+  }
+}

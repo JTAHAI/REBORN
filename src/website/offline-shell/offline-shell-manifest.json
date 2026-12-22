@@ -1,0 +1,32 @@
+{
+  "schema": "reborn-offline-shell-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "manifest": "/play/shell-manifest.json",
+  "hash": "SHA-256",
+  "atomicInstallation": true,
+  "explicitRepair": true,
+  "previousGenerationFallback": true,
+  "saveMutation": false,
+  "physicalOfflineQualification": "pending",
+  "generation": "3d614b4711413d67bcab",
+  "inventorySha256": "3d614b4711413d67bcab55be9aad82a69214475367d9c8e1b7a810b757799afc",
+  "assetCount": 168,
+  "totalBytes": 31483028,
+  "policy": {
+    "completeStaticShell": true,
+    "preserveSaveData": true,
+    "explicitRepair": true,
+    "allTabsIdleActivation": true,
+    "previousGenerationFallback": true,
+    "automaticSaveReset": false,
+    "automaticReloadDuringDrive": false,
+    "maximumRetainedGenerations": 2,
+    "explicitRollback": true,
+    "returnToCurrent": true,
+    "controlPointerSeparateFromGenerations": true,
+    "cacheClearSeparatedFromSaveDelete": true,
+    "localStorageMutation": false
+  }
+}

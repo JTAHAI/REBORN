@@ -1,0 +1,48 @@
+{
+  "project": "99½ REBORN",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 22,
+  "kit": "credits-kit",
+  "purpose": "Public credits, license-reference, and attribution readiness materials for the free playable pre-alpha.",
+  "status": {
+    "deployed": false,
+    "storeSubmitted": false,
+    "storeApproved": false,
+    "legalCertification": false,
+    "formalLicenseAudit": false
+  },
+  "coreCredit": "In loving memory — Buttercup, Justin Tahai's 99.5 mkIV",
+  "primaryFiles": [
+    "/credits/",
+    "/credits/credits-manifest.json",
+    "/credits/third-party-attribution.json",
+    "/credits/attribution-checklist.md",
+    "/license/",
+    "/LICENSE.txt",
+    "/EXHIBIT-B.txt",
+    "/NOTICE.txt",
+    "/MEDIA-NOTICE.txt",
+    "/play/CREDITS.md",
+    "/play/assets/vehicles/jetta-mkiv/CREDITS.md",
+    "/play/assets/worlds/north-berwick/CREDITS.md",
+    "/play/assets/worlds/north-berwick/facades-atlas.json"
+  ],
+  "claims": {
+    "noNewThirdPartyScripts": true,
+    "noNewThirdPartyFonts": true,
+    "noNewMusic": true,
+    "noTelemetry": true,
+    "manualAttributionReviewStillRecommended": true,
+    "notLegalAdvice": true,
+    "notStoreCertification": true
+  },
+  "retainedPromises": [
+    "Free to play",
+    "No account required",
+    "No ads",
+    "No microtransactions",
+    "No premium currency",
+    "Local saves and manual exports"
+  ]
+}

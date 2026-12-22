@@ -1,0 +1,16 @@
+{
+  "project": "99½ REBORN",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "cacheTag": "f59fullmap68",
+  "prefix": "REBORN-PASS-59-NORTH-BERWICK-FULL-MAP",
+  "sourceWebsite": "src/website",
+  "standaloneSource": "src/website/play",
+  "determinism": {
+    "zipTimestamp": "1980-01-01T00:00:00Z",
+    "fileMode": "0644",
+    "compression": "ZIP_DEFLATED level 9",
+    "pathOrder": "UTF-8 lexical"
+  }
+}

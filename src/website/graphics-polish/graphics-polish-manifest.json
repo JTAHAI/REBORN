@@ -1,0 +1,21 @@
+{
+  "project": "99½ REBORN",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 042 / Pass 33",
+  "name": "Graphics Polish Kit",
+  "status": "local static optimization notes and browser smoke tests only",
+  "features": [
+    "adaptive desktop/mobile render budgets",
+    "mobile lower DPR cap in auto quality",
+    "auto downscale/upscale based on FPS",
+    "reduced reflection cadence on mobile",
+    "reduced rain overlay density on mobile/low quality",
+    "context-loss recovery retained",
+    "no telemetry or hosted benchmarks"
+  ],
+  "notClaims": [
+    "not physical-device certification",
+    "not final FPS guarantee",
+    "not storefront certification"
+  ]
+}

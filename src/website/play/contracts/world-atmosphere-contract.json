@@ -1,0 +1,76 @@
+{
+  "schema": "reborn-world-atmosphere-contract-v1",
+  "id": "reborn-unified-lighting-weather-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "purpose": "One deterministic lighting, weather, visibility, exposure and readability contract shared by North Berwick, Blackwater, WebGL2, Canvas compatibility, Photo Mode and fixed production captures.",
+  "worlds": [
+    "north-berwick",
+    "blackwater"
+  ],
+  "weatherKinds": [
+    "clear",
+    "overcast",
+    "rain",
+    "heavy-rain",
+    "fog",
+    "frost",
+    "snow",
+    "sleet",
+    "freezing-rain",
+    "thaw"
+  ],
+  "qualityTiers": [
+    "richDesktop",
+    "balanced",
+    "lowerMobile"
+  ],
+  "sharedModel": {
+    "sunAndTime": "minute-of-day solar model with dawn, dusk and night bands",
+    "weather": "clear, cloud, rain, snow, sleet, freezing precipitation, fog, wetness and ground snow",
+    "visibility": "bounded near/far fog derived from the same frame used by gameplay and audits",
+    "color": "world-specific palette layered over one weather and time model",
+    "readability": "road, hero and mission-critical contrast floors survive every quality tier",
+    "transition": "bounded temporal interpolation in live play; exact resolved frames in Photo Mode and audits"
+  },
+  "readability": {
+    "minimumVisibilityM": 85,
+    "criticalObjectsMayBeRemoved": false,
+    "roadReadabilityRequiredEveryTier": true,
+    "missionReadabilityRequiredEveryTier": true,
+    "heroReadabilityRequiredEveryTier": true,
+    "lowerMobileMayReduce": [
+      "precipitation density",
+      "wet-road reflection strength",
+      "bloom strength"
+    ],
+    "lowerMobileMayNotReduce": [
+      "Buttercup panels",
+      "route-critical objects",
+      "activity-critical objects",
+      "world-critical objects",
+      "minimum visibility",
+      "road edge contrast"
+    ]
+  },
+  "transitions": {
+    "normalSeconds": 0.72,
+    "worldChangeSeconds": 1.1,
+    "photoModeExactFrame": true,
+    "auditExactFrame": true
+  },
+  "privacyAndArchitecture": {
+    "staticFrontEndOnly": true,
+    "runtimeWeatherApi": false,
+    "telemetry": false,
+    "account": false,
+    "cloudSave": false
+  },
+  "approval": {
+    "d07UnifiedLightingWeather": "engineering-candidate",
+    "ownerWorldApproval": "pending",
+    "physicalDesktopEvidence": "pending",
+    "physicalMobileEvidence": "pending"
+  }
+}

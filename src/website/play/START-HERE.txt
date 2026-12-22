@@ -1,0 +1,23 @@
+99½ REBORN — Pass 59 / Build 068
+Runtime: 0.65.0-full-map-p068
+Baseline: user-supplied Pass 58 full website, all 351 files verified against the saved release.
+
+North Berwick R1 is integrated into the existing renderer and game. The full
+98.8 km² town has streamed terrain, 2,748 buildings, mapped roads, water,
+railway and vegetation. Downtown terrain reaches a 0.5 m sample grid;
+regional terrain reaches 4 m, with coarser distance levels. These sample
+spacings are not claims of surveyed horizontal accuracy.
+
+The original fixed-step horizontal vehicle simulation, car, Blackwater,
+story activities, input modes, memories and local save keys are retained.
+Car presentation follows ground and modeled road decks. This is not a
+replacement suspension or 3D rigid-body physics engine.
+
+Detailed map files load from this site on demand. The bounded game shell is
+cached separately; an initial connection is needed for uncached map areas.
+The Pass 58 standalone ZIP remains an explicitly historical archive.
+
+Public sources, distinctions and licenses: /full-map/
+Engineering verification: /full-map/verification.json
+Older audit pages and pixel baselines describe their original passes.
+Physical hardware performance and owner visual acceptance are not inferred.

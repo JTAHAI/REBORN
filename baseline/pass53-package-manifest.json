@@ -1,0 +1,25 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 53,
+  "build": 62,
+  "runtime": "0.59.0-source-boundaries-p062",
+  "inputFilename": "REBORN-PASS-53-SOURCE-BOUNDARIES-FULL-WEBSITE.zip",
+  "inputSha256": "29a2baf850889db88deca839441a9c82f4f5c84adab4537ca46f33781b3b397e",
+  "inputBytes": 21178978,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-53-SOURCE-BOUNDARIES-Standalone.zip",
+    "sha256": "a5516459396a1f88ad7dcfe6590c8b57d1a7d896758f8103b988eca31019c1af",
+    "bytes": 9995641
+  },
+  "externalStandalone": {
+    "filename": "REBORN-PASS-53-SOURCE-BOUNDARIES-Standalone.zip",
+    "sha256": "a5516459396a1f88ad7dcfe6590c8b57d1a7d896758f8103b988eca31019c1af",
+    "bytes": 9995641
+  },
+  "evidenceSha256": "0336ba7e7bc0f76d81a8aea3ca6a7d228eab61a68ac3a09c9fb8c2f10842da30",
+  "verificationSha256": "186447bcfe11a738e00936318174d51e7d745ab978646058c65d0f9c4413f78f",
+  "readmeSha256": "f88fcfeb642f75ec52e9b61642f7070d64770143f41d0a50899a124319ce7070",
+  "playIndexSha256": "528423df6e9d639173513d5c516f6bfec5446a4cd4b80b952fc51c88d0495205",
+  "sourceTreeSha256": "adf7db487f8c0af9fac8c29cdfa7e7cd1258ad63cc6b0dfd7cc1886b460e281a",
+  "note": "Hashes identify the exact Pass 53 package that must be used as the Pass 54 source baseline. The editable canonical source is workspace/ inside the Pass 53 test-evidence ZIP."
+}

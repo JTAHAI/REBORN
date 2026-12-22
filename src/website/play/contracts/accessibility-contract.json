@@ -1,0 +1,93 @@
+{
+  "schema": "reborn-accessibility-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "storage": {
+    "location": "995.reborn.save.v1/settings/accessibility",
+    "newTopLevelKey": false,
+    "account": false,
+    "network": false
+  },
+  "preferences": {
+    "captionModes": [
+      "all",
+      "critical",
+      "off"
+    ],
+    "defaultCaptionMode": "all",
+    "screenShakeModes": [
+      "full",
+      "reduced",
+      "off"
+    ],
+    "defaultScreenShake": "reduced",
+    "colorAidModes": [
+      "standard",
+      "labels",
+      "patterns"
+    ],
+    "defaultColorAid": "labels",
+    "textScales": [
+      1,
+      1.25,
+      1.5,
+      2
+    ],
+    "defaultTextScale": 1,
+    "dialogueModes": [
+      "live",
+      "pause"
+    ],
+    "defaultDialogueMode": "live",
+    "reduceFlashesDefault": false,
+    "largeTargetsDefault": false,
+    "highContrastDefault": false,
+    "reducedMotionDefault": false
+  },
+  "captions": {
+    "criticalEvents": [
+      "hit",
+      "finish",
+      "checkpoint",
+      "starter",
+      "bearing-event",
+      "cooling-event"
+    ],
+    "vehicleEvents": [
+      "shift-up",
+      "shift-down",
+      "surface-change",
+      "tire-slip-event",
+      "transform",
+      "pulse",
+      "pickup"
+    ],
+    "liveRegion": "polite",
+    "maximumCharacters": 140,
+    "queueLimit": 12,
+    "audibleAudioNotRequired": true
+  },
+  "visual": {
+    "damageFlashCanBeDisabled": true,
+    "screenShakeCanBeDisabled": true,
+    "colorIsNeverOnlyStatusCue": true,
+    "largeTargetsMinimumCssPixels": 44,
+    "highContrastAvailable": true,
+    "reducedMotionRespected": true
+  },
+  "reading": {
+    "pauseToReadAvailable": true,
+    "twoHundredPercentTextScaleAvailable": true,
+    "menusRemainScrollable": true
+  },
+  "acceptance": {
+    "savedPreferencesDriveProductionDocument": true,
+    "criticalCaptionsRemainWhenCaptionModeCritical": true,
+    "offModeSuppressesCaptions": true,
+    "damageFlashSuppressedWhenRequested": true,
+    "automatedKeyboardFocusChecks": true,
+    "physicalAssistiveTechnologyReview": "pending",
+    "ownerApproval": "pending"
+  }
+}

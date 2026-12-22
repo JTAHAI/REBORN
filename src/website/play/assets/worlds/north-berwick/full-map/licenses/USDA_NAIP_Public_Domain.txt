@@ -1,0 +1,15 @@
+2025 USDA NAIP aerial imagery
+Requested credit: NAIP imagery provided by USDA Farm Service Agency
+
+Specific downtown source raster statement:
+Image courtesy of USDA Farm Service Agency's National Agriculture Imagery Program (NAIP) under FPAC-Geo, Farm Production and Conservation contract 12FPC222A0007. Imagery has been placed in the public domain and may be used and reproduced without permission or fee. Please credit 'NAIP imagery provided by USDA Farm Service Agency' on any use.
+
+Specific raster source:
+https://apps.geo.fpac.usda.gov/geo-imagery/rest/services/naip/conus_naip/ImageServer/61158/info/keyProperties?f=json
+
+Federal dataset catalog:
+https://catalog.data.gov/dataset/national-agriculture-imagery-program-naip-imagery
+Public-domain identifier:
+https://www.usa.gov/publicdomain/label/1.0/
+
+This project exports RGB aerial imagery, including source-resolution 30cm downtown and resampled whole-town context textures. Original ground pixel size does not establish absolute positional accuracy. Images are not facade/interior photographs.

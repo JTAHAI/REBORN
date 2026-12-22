@@ -1,0 +1,24 @@
+{
+  "name": "99½ REBORN Frame Pacer Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 40,
+  "route": "/frame-pacer/",
+  "gameRoute": "/play/",
+  "standaloneZip": "REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+  "features": [
+    "adaptive frame cap for mobile auto quality",
+    "desktop heavy-scene pacing",
+    "graphics recovery cooldown cap",
+    "frame jitter diagnostics",
+    "in-game Frame Pacer overlay",
+    "local JSON report export",
+    "no telemetry"
+  ],
+  "claims": {
+    "noTelemetry": true,
+    "localOnly": true,
+    "notPhysicalDeviceCertification": true,
+    "notBenchmarkCertification": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 49,
+  "build": 58,
+  "runtime": "0.55.0-audio-access-recovery-p058",
+  "inputFilename": "REBORN-PASS-49-AUDIO-ACCESS-RECOVERY-FULL-WEBSITE.zip",
+  "inputSha256": "5afc5fea08225129fc1b392f297460e5739221eaae7af819399f1c9ba6876cb6",
+  "inputBytes": 21038068,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-49-AUDIO-ACCESS-RECOVERY-Standalone.zip",
+    "sha256": "05c0090d682f060db8130c743f64632a8ec31c8d3630d7bdcf2b7adc94ae5ccb",
+    "bytes": 9935751
+  },
+  "evidenceSha256": "0585a8a659bcd47af54140af04572b9ec75c6de2c03ca5a628e440f0eb5cfd75",
+  "verificationSha256": "4ee2ed90ddaadd4542e059d24bd23583afdd96e6ef4a9f7d4163ba363da00040",
+  "playIndexSha256": "653599cfc54941979f4ac65c5084c3f992f05fb3e52a79821bf79bfdddeba789",
+  "sourceTreeSha256": "5d83b3dacf96d140f3d2ea0714b2e7c1d5bd2de71cedec4f47696d3732c37359",
+  "note": "Hashes identify the exact Pass 49 package that must be used as the Pass 50 source baseline. The editable canonical source is workspace/ inside the Pass 49 test-evidence ZIP."
+}

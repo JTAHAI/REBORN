@@ -1,0 +1,48 @@
+{
+  "schema": "reborn-driving-camera-target-v1",
+  "project": "99½ REBORN",
+  "status": "characterized-production-baseline-owner-feel-approval-pending",
+  "simulation": {
+    "fixedStepHz": 120,
+    "model": "responsive assisted arcade road car",
+    "exactRealCarPowertrainClaim": false,
+    "unknownMechanicalSpecificationsAreNotInferred": true
+  },
+  "handlingIntent": [
+    "Stable ordinary road driving without random yaw kicks.",
+    "Steering response remains readable at town speed and progressively calmer at higher speed.",
+    "Braking and surface grip remain deterministic and weather-aware.",
+    "World-space momentum persists through turns rather than snapping to the vehicle nose."
+  ],
+  "characterization": {
+    "source": "production RebornCore stepCar at 120 Hz",
+    "tests": [
+      "0-to-30-mph asphalt acceleration",
+      "30-to-0-mph asphalt braking",
+      "steady steering response",
+      "wet-versus-dry stopping comparison",
+      "deterministic replay of identical inputs"
+    ],
+    "notPhysicalVehicleEvidence": true
+  },
+  "camera": {
+    "contract": "reborn-camera-plan-v1",
+    "rigs": [
+      "chase",
+      "wide",
+      "driver"
+    ],
+    "requirements": [
+      "speed-aware look-ahead",
+      "bounded turn lead",
+      "portrait framing without hiding the road",
+      "reduced-motion follow behavior",
+      "collision fallback retained for exterior cameras"
+    ]
+  },
+  "approval": {
+    "engineeringCharacterization": "active",
+    "ownerDrivingFeel": "pending",
+    "physicalControllerAndTouch": "pending"
+  }
+}

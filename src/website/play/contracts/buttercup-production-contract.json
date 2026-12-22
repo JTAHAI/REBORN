@@ -1,0 +1,93 @@
+{
+  "schema": "reborn-buttercup-production-contract-v1",
+  "project": "99½ REBORN",
+  "ownerReferenceSchema": "reborn-buttercup-owner-reference-v1",
+  "sourceModel": {
+    "path": "assets/vehicles/jetta-mkiv/volkswagen-bora-jetta-mk4-2005.cc-by-4.0.glb",
+    "sha256": "ac9f1d907807e5cdb0cb02beeb676f2f4ebe6c53f363d5fec3cbe183604d2e3f",
+    "bytes": 13367496,
+    "license": "CC-BY-4.0",
+    "author": "szymonpasterczyk734"
+  },
+  "componentOracle": {
+    "schema": "reborn-mkiv-component-oracle-v1",
+    "componentCount": 30,
+    "sourcePrimitiveCount": 107,
+    "vertexCount": 120933,
+    "triangleCount": 147954,
+    "expectedRuntimeMaterialBatches": 6,
+    "gameBounds": {
+      "min": [
+        -1.064321,
+        -0.028371,
+        -2.231049
+      ],
+      "max": [
+        1.064321,
+        1.410393,
+        2.322142
+      ]
+    },
+    "excluded": [
+      {
+        "component": "BoraVR6_trunk",
+        "nodeIndex": 158,
+        "meshIndex": 96,
+        "reason": "Bora trunk badge omitted for Jetta identity"
+      }
+    ]
+  },
+  "identityProtection": {
+    "requiredComponents": [
+      "BoraVR6_backlight",
+      "BoraVR6_body",
+      "BoraVR6_bumper_F",
+      "BoraVR6_bumper_R",
+      "BoraVR6_door_FL",
+      "BoraVR6_door_FR",
+      "BoraVR6_door_RL",
+      "BoraVR6_door_RR",
+      "BoraVR6_fender_L",
+      "BoraVR6_fender_R",
+      "BoraVR6_hood",
+      "BoraVR6_roof_plain",
+      "BoraVR6_trunk",
+      "BoraVR6_windshield"
+    ],
+    "bodyKitScope": "front-only-lower-overlay",
+    "genericSedanSubstitutionAllowed": false,
+    "boraBadgeAllowed": false
+  },
+  "runtime": {
+    "axisMap": "source (X lateral, Y longitudinal, Z vertical) -> game (X, Z-0.134, Y)",
+    "failurePolicy": "fail-closed-to-established-fallback",
+    "protectedRenderRole": "hero",
+    "mergedMaterialPolicy": "merge only identical complete game-material tuples",
+    "ordinaryCanvasPolicy": "retain the established memory-light fallback; imported triangle faces are audit-only"
+  },
+  "qualityTiers": {
+    "desktop": {
+      "requiredComponentCount": 30,
+      "requiredMaterialBatches": 6,
+      "mayReduceSecondaryEffects": true
+    },
+    "lowerMobile": {
+      "mayDropButtercupPanels": false,
+      "mayDropMissionCriticalObjects": false,
+      "mayReduceSecondaryVegetation": true,
+      "mayReduceParticles": true,
+      "mayReduceReflectionCadence": true
+    }
+  },
+  "animation": {
+    "wheelSpinUsesSimulationDistance": true,
+    "bodyRollAndPitchUseSimulationState": true,
+    "inventedPanelAnimationAllowed": false
+  },
+  "replacementPolicy": {
+    "requiresOwnerReview": true,
+    "requiresPermittedLicense": true,
+    "requiresDemonstrablyMoreFaithful": true,
+    "requiresOracleAndImageBaselineRefreshWithApproval": true
+  }
+}

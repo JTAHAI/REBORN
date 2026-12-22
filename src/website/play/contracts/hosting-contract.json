@@ -1,0 +1,71 @@
+{
+  "schema": "reborn-hosting-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "canonicalOrigin": "https://reborn.tahai.net",
+  "architecture": {
+    "staticFrontEndOnly": true,
+    "backendRequired": false,
+    "accountRequired": false,
+    "telemetry": false,
+    "runtimeThirdPartyApi": false
+  },
+  "paths": {
+    "home": "/",
+    "game": "/play/",
+    "serviceWorker": "/play/sw.js",
+    "serviceWorkerScope": "/play/",
+    "standalone": "/downloads/REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+    "source": "https://github.com/JTAHAI/reborn"
+  },
+  "redirects": [
+    {
+      "from": "/play",
+      "to": "/play/",
+      "status": 301
+    },
+    {
+      "from": "/game",
+      "to": "/play/",
+      "status": 302
+    },
+    {
+      "from": "/tribute",
+      "to": "/#tribute",
+      "status": 302
+    },
+    {
+      "from": "/source",
+      "to": "https://github.com/JTAHAI/reborn",
+      "status": 302
+    },
+    {
+      "from": "/downloads/99-5-REBORN-Memorial-PLAY.html",
+      "to": "/downloads/REBORN-PASS-58-WORLD-ATMOSPHERE-Standalone.zip",
+      "status": 302
+    }
+  ],
+  "mime": {
+    ".html": "text/html",
+    ".js": "text/javascript",
+    ".json": "application/json",
+    ".webmanifest": "application/manifest+json",
+    ".css": "text/css",
+    ".glb": "model/gltf-binary",
+    ".png": "image/png",
+    ".webp": "image/webp",
+    ".svg": "image/svg+xml",
+    ".zip": "application/zip"
+  },
+  "policy": {
+    "missingAssetStatus": 404,
+    "missingAssetMustNotReturnHtml": true,
+    "serviceWorkerNoCache": true,
+    "playShellNoCache": true,
+    "downloadContentDispositionAttachment": true,
+    "localPreviewAllowed": true,
+    "fileProtocolServiceWorkerUnsupported": true,
+    "deploymentClaimed": false
+  }
+}

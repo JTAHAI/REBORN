@@ -1,0 +1,83 @@
+{
+  "schema": "reborn-world-state-collision-test-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "scope": "Production RebornCore extracted from the shipped game HTML; no duplicate collision or simulation implementation is used.",
+  "claims": {
+    "simulationSnapshotRoundTrip": true,
+    "deterministicRandomStateRestored": true,
+    "crossWorldTemporaryTransitionRoundTrip": true,
+    "rendererMatchedOrientedFootprints": true,
+    "exactSegmentOrientedBoxLineOfSight": true,
+    "physicalDeviceCertification": false
+  },
+  "checks": [
+    {
+      "name": "rotated footprint AABB matches renderer rotation convention",
+      "status": "passed"
+    },
+    {
+      "name": "spatial hash indexes the complete rotated footprint",
+      "status": "passed"
+    },
+    {
+      "name": "point membership uses the oriented box rather than its broad AABB",
+      "status": "passed"
+    },
+    {
+      "name": "circle contact rejects legacy axis-aligned phantom overlap",
+      "status": "passed"
+    },
+    {
+      "name": "circle contact returns rotated normal and exact penetration",
+      "status": "passed"
+    },
+    {
+      "name": "world collision resolves against the visible rotated wall",
+      "status": "passed"
+    },
+    {
+      "name": "exact segment test detects a crossing through a rotated footprint",
+      "status": "passed"
+    },
+    {
+      "name": "line of sight is blocked by a rotated wall",
+      "status": "passed"
+    },
+    {
+      "name": "line of sight remains clear for an oriented near miss",
+      "status": "passed"
+    },
+    {
+      "name": "deterministic RNG exposes restorable internal state",
+      "status": "passed"
+    },
+    {
+      "name": "simulation capture is a detached deep snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "simulation restore recovers car, mission, agents, effects, events, counters and pickups",
+      "status": "passed"
+    },
+    {
+      "name": "simulation restore also rewinds the random stream",
+      "status": "passed"
+    },
+    {
+      "name": "simulation restore rejects a state from a different world",
+      "status": "passed"
+    },
+    {
+      "name": "simulation restore rejects an incomplete snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "temporary cross-world transition round-trips exact state without dropping extensions",
+      "status": "passed"
+    }
+  ],
+  "summary": {
+    "passed": 16,
+    "failed": 0
+  }
+}

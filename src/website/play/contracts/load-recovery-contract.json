@@ -1,0 +1,97 @@
+{
+  "schema": "reborn-load-recovery-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "bundle": {
+    "id": "north-berwick-driving-bundle-v3",
+    "resources": [
+      {
+        "id": "world",
+        "url": "assets/worlds/north-berwick/world.json",
+        "maximumBytes": 8388608,
+        "required": true,
+        "timeoutMs": 120000
+      },
+      {
+        "id": "vertical-slice",
+        "url": "contracts/north-berwick-vertical-slice.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "route-captures",
+        "url": "contracts/north-berwick-route-captures.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "driving-input",
+        "url": "contracts/driving-input-tune.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "world-expansion",
+        "url": "contracts/north-berwick-world-contract.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "world-captures",
+        "url": "contracts/north-berwick-world-captures.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "world-atmosphere",
+        "url": "contracts/world-atmosphere-contract.json",
+        "maximumBytes": 524288,
+        "required": true
+      },
+      {
+        "id": "atmosphere-captures",
+        "url": "contracts/world-atmosphere-captures.json",
+        "maximumBytes": 524288,
+        "required": true
+      }
+    ]
+  },
+  "policy": {
+    "timeoutMs": 12000,
+    "maximumAttemptsPerSession": 12,
+    "automaticRetry": false,
+    "manualRetryAvailable": true,
+    "abortPreviousAttempt": true,
+    "staleCompletionIgnored": true,
+    "rejectHtmlMasqueradingAsJson": true,
+    "rejectEmptyBody": true,
+    "rejectOversizeBody": true,
+    "recordHttpStatus": true,
+    "recordContentType": true,
+    "failureReportExportable": true,
+    "otherActivitiesRemainAvailable": true,
+    "userSaveResetOnFailure": false,
+    "storedProgressOverwrittenOnFailure": false
+  },
+  "errorKinds": [
+    "network",
+    "timeout",
+    "http",
+    "empty",
+    "oversize",
+    "html-instead-of-json",
+    "json-parse",
+    "validation",
+    "aborted",
+    "stale"
+  ],
+  "acceptance": {
+    "freshSuccessfulBundleCommitsAtomically": true,
+    "partialBundleNeverCommits": true,
+    "olderAttemptCannotReplaceNewerSuccess": true,
+    "retryDoesNotResetSave": true,
+    "reportContainsNoSavePayload": true,
+    "physicalOfflineRepairTest": "pending"
+  }
+}

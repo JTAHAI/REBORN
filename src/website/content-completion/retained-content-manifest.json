@@ -1,0 +1,9 @@
+{
+  "schema": "reborn-retained-content-page-v4",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "currentManifest": "content-completion-manifest.json",
+  "contract": "/play/contracts/content-completion-contract.json",
+  "externalApproval": "pending"
+}

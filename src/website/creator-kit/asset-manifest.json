@@ -1,0 +1,56 @@
+{
+  "title": "99½ REBORN Creator Kit",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 14,
+  "cacheTag": "f58atmosphere67",
+  "licenseSummary": "Code is CPAL-1.0. Media/vehicle/map/source attribution remains separated in the package notices.",
+  "publicPromise": [
+    "free to play",
+    "no account required",
+    "no ads",
+    "no microtransactions",
+    "no paid boosts",
+    "no cloud-save dependency",
+    "standalone ZIP included"
+  ],
+  "routes": [
+    "/play/",
+    "/free-play/",
+    "/store-kit/",
+    "/launch-check/",
+    "/creator-kit/",
+    "/repair/"
+  ],
+  "assets": [
+    {
+      "path": "/assets/creator-kit/hero-1920x1080.svg",
+      "use": "hero/card/video thumbnail source"
+    },
+    {
+      "path": "/assets/creator-kit/social-square-1080.svg",
+      "use": "square social post"
+    },
+    {
+      "path": "/assets/creator-kit/social-wide-1600x900.svg",
+      "use": "wide social post"
+    },
+    {
+      "path": "/assets/creator-kit/banner-1600x400.svg",
+      "use": "profile/banner/header"
+    },
+    {
+      "path": "/creator-kit/social-posts.txt",
+      "use": "copy/paste announcement drafts"
+    },
+    {
+      "path": "/creator-kit/trailer-script.txt",
+      "use": "30/45/60 second trailer outline"
+    },
+    {
+      "path": "/creator-kit/creator-notes.txt",
+      "use": "streamer/reviewer context"
+    }
+  ],
+  "status": "local package only; not deployed; not submitted to any storefront; not certified by any platform"
+}

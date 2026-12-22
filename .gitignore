@@ -3,3 +3,28 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+# Current source workspace: generated outputs and historical capture binaries.
+__pycache__/
+*.pyc
+*.pyo
+/evidence/
+/build/
+/src/website/downloads/
+/src/website/play/audit/**/*.png
+/src/website/play/audit/**/*.jpg
+/src/website/play/audit/**/*.jpeg
+/src/website/play/audit/**/*.webp
+/src/website/play/audit/**/*.avif
+
+# Restore these exact runtime bytes with tools/download_full_map.py.
+/src/website/play/assets/worlds/north-berwick/full-map/*
+!/src/website/play/assets/worlds/north-berwick/full-map/manifest.json
+!/src/website/play/assets/worlds/north-berwick/full-map/file-index.json
+!/src/website/play/assets/worlds/north-berwick/full-map/CREDITS.md
+!/src/website/play/assets/worlds/north-berwick/full-map/RUNTIME.md
+!/src/website/play/assets/worlds/north-berwick/full-map/licenses/
+!/src/website/play/assets/worlds/north-berwick/full-map/licenses/**
+!/src/website/play/assets/worlds/north-berwick/full-map/sources/
+/src/website/play/assets/worlds/north-berwick/full-map/sources/*
+!/src/website/play/assets/worlds/north-berwick/full-map/sources/North_Berwick_OSM_Derived_Source_R1.zip

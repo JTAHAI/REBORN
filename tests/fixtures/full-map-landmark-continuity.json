@@ -1,0 +1,95 @@
+{
+  "schema": "reborn-landmark-continuity-v1",
+  "source": "User-supplied Pass58 world.json; authored narrative pins and frontage retained across map source change",
+  "landmarks": [
+    {
+      "id": "hurd-manor",
+      "x": 3566.649991598436,
+      "z": 4192.236686106547
+    },
+    {
+      "id": "olde-woolen-mill",
+      "x": 3744.3734223575825,
+      "z": 4218.7227820124535
+    },
+    {
+      "id": "allards-market",
+      "x": 3352.9245518694056,
+      "z": 4624.024487021125
+    },
+    {
+      "id": "mary-hurd-academy",
+      "x": 3551.4626576342785,
+      "z": 3555.31496119665
+    },
+    {
+      "id": "hannaford",
+      "x": 3139.547780246445,
+      "z": 4929.136757097272
+    },
+    {
+      "id": "pratt-whitney",
+      "x": 4462.2486160549215,
+      "z": 3726.930197545877
+    },
+    {
+      "id": "noble-high-school",
+      "x": 370.9770734394328,
+      "z": 4278.9942041137965
+    },
+    {
+      "id": "riverside-farm-stand",
+      "x": 3073.179211910648,
+      "z": 6547.099474781848
+    },
+    {
+      "id": "cumberland-farms",
+      "x": 3953.9634961916413,
+      "z": 4300.303068185254,
+      "frontRoad": "Main Street",
+      "frontYaw": 2.445
+    },
+    {
+      "id": "town-office-police",
+      "x": 3973.3429559737547,
+      "z": 4176.316142720446,
+      "frontRoad": "Main Street",
+      "frontYaw": -0.69
+    },
+    {
+      "id": "aroma-joes",
+      "x": 3902.539005002108,
+      "z": 4164.9840043708755,
+      "frontRoad": "Main Street",
+      "frontYaw": -0.70615
+    },
+    {
+      "id": "fire-department",
+      "x": 3867.5262404239925,
+      "z": 4266.195553742824,
+      "frontRoad": "Market Street",
+      "frontYaw": 2.003868
+    },
+    {
+      "id": "north-berwick-crossing",
+      "x": 3772.8993384731334,
+      "z": 4051.8848196728677,
+      "frontRoad": "Wells Street",
+      "frontYaw": 0.48
+    },
+    {
+      "id": "kennebunk-savings",
+      "x": 3782.791782379293,
+      "z": 4149.318989594432,
+      "frontRoad": "Main Street",
+      "frontYaw": 1.87
+    },
+    {
+      "id": "post-office",
+      "x": 3897.5116974434477,
+      "z": 4085.1368687688228,
+      "frontRoad": "Wells Street",
+      "frontYaw": -2.61153
+    }
+  ]
+}

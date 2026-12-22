@@ -1,0 +1,12 @@
+{
+  "schema": "reborn-player-flow-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/player-flow-contract.json",
+  "states": 13,
+  "overlays": 5,
+  "entryPoints": 11,
+  "contentRemoved": false,
+  "networkRequired": false
+}

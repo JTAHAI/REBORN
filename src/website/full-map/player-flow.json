@@ -1,0 +1,92 @@
+{
+  "schema": "reborn-player-flow-test-evidence-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "player-flow contract validates exact Build 068 runtime",
+      "status": "passed"
+    },
+    {
+      "name": "state inventory is unique and includes every top-level terminal",
+      "status": "passed"
+    },
+    {
+      "name": "entry-point inventory is unique",
+      "status": "passed"
+    },
+    {
+      "name": "every declared entry point has a production element marker",
+      "status": "passed"
+    },
+    {
+      "name": "ordinary menu keeps content while hiding diagnostics by default",
+      "status": "passed"
+    },
+    {
+      "name": "menu to drive transition is admitted",
+      "status": "passed"
+    },
+    {
+      "name": "menu to story transition is admitted",
+      "status": "passed"
+    },
+    {
+      "name": "confirmed road checkpoint restores from menu directly into pause",
+      "status": "passed"
+    },
+    {
+      "name": "play map round trip is admitted",
+      "status": "passed"
+    },
+    {
+      "name": "fatal transition is admitted from every state",
+      "status": "passed"
+    },
+    {
+      "name": "invented state transition is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "ledger records a known path without unknown transitions",
+      "status": "passed"
+    },
+    {
+      "name": "ledger identifies an unknown pair",
+      "status": "passed"
+    },
+    {
+      "name": "first-run choices sanitize invalid values",
+      "status": "passed"
+    },
+    {
+      "name": "comfort preset enables reduced motion and reading pause",
+      "status": "passed"
+    },
+    {
+      "name": "minimal preset removes hints without removing controls",
+      "status": "passed"
+    },
+    {
+      "name": "fresh local player receives setup once",
+      "status": "passed"
+    },
+    {
+      "name": "existing players and audit harnesses are never forced through setup",
+      "status": "passed"
+    },
+    {
+      "name": "production runtime loads save lifecycle before app and player flow after app",
+      "status": "passed"
+    },
+    {
+      "name": "production bridge exposes local first-run and resume actions",
+      "status": "passed"
+    },
+    {
+      "name": "player menu stylesheet contains bounded responsive grids",
+      "status": "passed"
+    }
+  ]
+}

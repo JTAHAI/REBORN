@@ -1,0 +1,221 @@
+{
+  "schema": "reborn-vertical-slice-contract-test-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "scope": "Owner-reference, production-vehicle, production-router, guided-drive, production-stepCar characterization and camera-plan contracts.",
+  "claims": {
+    "ownerReferenceContract": true,
+    "productionVehicleOracleBinding": true,
+    "productionRouterRoute": true,
+    "mappedRouteDistanceM": 6148.595292913705,
+    "mappedRouteMiles": 3.8205599877426484,
+    "syntheticDrivingCharacterization": true,
+    "physicalVehicleEvidence": false,
+    "ownerVisualApproval": false,
+    "ownerDrivingApproval": false,
+    "physicalDeviceCertification": false,
+    "d04VisualFinishComplete": false
+  },
+  "route": {
+    "contractId": "buttercup-drive-north-berwick-v1",
+    "totalDistanceM": 6148.595292913705,
+    "totalMiles": 3.8205599877426484,
+    "targetMinutes": [
+      8,
+      12
+    ],
+    "legs": [
+      {
+        "id": "woolen-mill",
+        "section": "town",
+        "distanceM": 408.0522982090228,
+        "approachM": 17.514096481126767,
+        "segments": 26,
+        "roads": [
+          "Market Street",
+          "Canal Street"
+        ]
+      },
+      {
+        "id": "allards-market",
+        "section": "neighborhood",
+        "distanceM": 747.6706866287174,
+        "approachM": 9.734380426164543,
+        "segments": 31,
+        "roads": [
+          "Canal Street",
+          "Wells Street",
+          "Elm Street",
+          "Sunset Avenue"
+        ]
+      },
+      {
+        "id": "hannaford",
+        "section": "commercial",
+        "distanceM": 528.0527502964195,
+        "approachM": 34.86987565515224,
+        "segments": 20,
+        "roads": [
+          "Sunset Avenue",
+          "Elm Street",
+          "Somersworth Road",
+          "North Berwick unclassified",
+          "North Berwick service"
+        ]
+      },
+      {
+        "id": "riverside-farm",
+        "section": "rural",
+        "distanceM": 1763.3294009903861,
+        "approachM": 27.575194749385382,
+        "segments": 40,
+        "roads": [
+          "North Berwick service",
+          "North Berwick unclassified",
+          "Elm Street"
+        ]
+      },
+      {
+        "id": "downtown-return",
+        "section": "return",
+        "distanceM": 2701.490156789159,
+        "approachM": 1.3749999999998468,
+        "segments": 64,
+        "roads": [
+          "Elm Street",
+          "Madison Street",
+          "Market Street"
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "acceleration": {
+      "seconds": 1.908333333333329,
+      "distanceM": 13.580758035873925
+    },
+    "brakingDry": {
+      "seconds": 0.6916666666666667,
+      "distanceM": 4.539900303095289,
+      "finalSpeedMps": 0
+    },
+    "brakingWet": {
+      "seconds": 0.8916666666666659,
+      "distanceM": 5.9327292428913,
+      "finalSpeedMps": 0.04511506627519071
+    },
+    "steering": {
+      "yawDeltaRad": 2.1385231826681363,
+      "yawRateRadPerSecond": 1.0869986723706846,
+      "x": 16.543594252253502,
+      "z": 13.23831120372517,
+      "forwardSpeedMps": 9.081376368485754,
+      "lateralSpeedMps": -2.975229085451443
+    }
+  },
+  "checks": [
+    {
+      "name": "C01 owner reference validates only confirmed Buttercup identity",
+      "status": "passed"
+    },
+    {
+      "name": "C01 owner reference rejects body-kit scope expansion",
+      "status": "passed"
+    },
+    {
+      "name": "C01 source priorities keep owner evidence above generated concepts",
+      "status": "passed"
+    },
+    {
+      "name": "C02 production vehicle contract matches the independent GLB oracle",
+      "status": "passed"
+    },
+    {
+      "name": "C02 production vehicle contract rejects a mutated model hash",
+      "status": "passed"
+    },
+    {
+      "name": "C02 all critical components have protected identity roles",
+      "status": "passed"
+    },
+    {
+      "name": "C02 lower mobile tier cannot drop Buttercup panels or mission objects",
+      "status": "passed"
+    },
+    {
+      "name": "D03 route contract binds to the exact North Berwick production world",
+      "status": "passed"
+    },
+    {
+      "name": "D03 route contract rejects a missing rural section",
+      "status": "passed"
+    },
+    {
+      "name": "D03 route contract rejects the wrong world identity",
+      "status": "passed"
+    },
+    {
+      "name": "D03 production router builds all five continuous route legs",
+      "status": "passed"
+    },
+    {
+      "name": "D03 mapped route remains inside its retained acceptance envelope",
+      "status": "passed"
+    },
+    {
+      "name": "D03 every destination has a mapped road approach under 100 meters",
+      "status": "passed"
+    },
+    {
+      "name": "D03 route traverses named town, commercial and rural corridors",
+      "status": "passed"
+    },
+    {
+      "name": "E02 camera plans are finite and preserve chase-wide-driver ordering",
+      "status": "passed"
+    },
+    {
+      "name": "E02 portrait camera adds exterior distance and height without changing the rig",
+      "status": "passed"
+    },
+    {
+      "name": "E02 reduced-motion camera uses the reviewed faster settling rate",
+      "status": "passed"
+    },
+    {
+      "name": "E02 camera output is deterministic for identical input",
+      "status": "passed"
+    },
+    {
+      "name": "D03 drive controller advances, captures and restores exact route state",
+      "status": "passed"
+    },
+    {
+      "name": "D03 drive controller completes only after every mapped checkpoint",
+      "status": "passed"
+    },
+    {
+      "name": "D03 drive controller rejects state from a different route contract",
+      "status": "passed"
+    },
+    {
+      "name": "E01 production 0-to-30 and dry braking remain inside the frozen characterization",
+      "status": "passed"
+    },
+    {
+      "name": "E01 weather-aware road braking produces the frozen longer wet stop",
+      "status": "passed"
+    },
+    {
+      "name": "E01 steering response remains deterministic and inside the frozen envelope",
+      "status": "passed"
+    },
+    {
+      "name": "E01 contract labels synthetic handling evidence and leaves owner approval pending",
+      "status": "passed"
+    }
+  ],
+  "summary": {
+    "passed": 25,
+    "failed": 0
+  }
+}

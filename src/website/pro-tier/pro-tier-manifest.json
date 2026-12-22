@@ -1,0 +1,38 @@
+{
+  "name": "99½ REBORN Pro Tier Pass",
+  "version": "0.64.0-world-atmosphere-p067",
+  "build": "Build 058",
+  "pass": 23,
+  "status": "local static pro-tier quality pass; not deployed, not storefront certified",
+  "promise": [
+    "free to play",
+    "no account",
+    "no ads",
+    "no microtransactions",
+    "no telemetry",
+    "local-first saves"
+  ],
+  "focus": [
+    "first impression polish",
+    "navigation clarity",
+    "launch-readiness links",
+    "visual QA evidence",
+    "manual pro-review checklist"
+  ],
+  "retained": [
+    "Build 031 credits kit",
+    "Build 030 terms kit",
+    "Build 029 privacy kit",
+    "Build 028 compatibility kit",
+    "Build 027 accessibility kit",
+    "Build 026 roadmap kit",
+    "Build 025 feedback kit",
+    "Build 024 playtest kit",
+    "Build 023 creator kit",
+    "Build 022 store kit",
+    "Build 021 free-to-play page",
+    "Build 020 launch check",
+    "Build 019 graphics recovery",
+    "Build 018 save safety"
+  ]
+}

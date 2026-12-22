@@ -1,0 +1,137 @@
+{
+  "version": "0.65.0-full-map-p068",
+  "build": "068",
+  "history": [
+    {
+      "build": "068",
+      "pass": 59,
+      "name": "North Berwick Full Map",
+      "notes": "Complete R1 terrain and scenery stream inside the existing driving game; preserved OSM junctions, precise footprint collisions and terrain-following presentation."
+    },
+    {
+      "build": "067",
+      "pass": 58,
+      "name": "Unified Lighting, Weather & Visibility Candidate",
+      "notes": "D07 engineering complete: one atmosphere model now drives both worlds, both renderers, Photo Mode and sixteen cross-world comparisons. Owner/device acceptance remains pending."
+    },
+    {
+      "build": "066",
+      "pass": 57,
+      "name": "Blackwater Chapter & Activity Coherence Candidate",
+      "notes": "Seven Blackwater districts now provide deterministic chapter/activity identity across rich-desktop, balanced and lower-mobile tiers. D06 and owner/device acceptance remain pending."
+    },
+    {
+      "build": "065",
+      "pass": 56,
+      "name": "North Berwick World Expansion Candidate",
+      "notes": "Seven additional North Berwick districts now use deterministic production presentation at rich-desktop, balanced and lower-mobile tiers. Owner and physical-device acceptance remain pending."
+    },
+    {
+      "build": "064",
+      "pass": 55,
+      "name": "North Berwick Coherence Candidate",
+      "notes": "A deterministic North Berwick production-world coherence candidate now covers the five Buttercup Drive locations at rich-desktop and lower-mobile tiers. Owner and physical-device acceptance remain pending."
+    },
+    {
+      "build": "063",
+      "pass": 54,
+      "name": "Qualification Gate & Support Policy",
+      "notes": "J01 engineering-complete: one fail-closed aggregate registry owns every executable suite. J02/J03 policy and local recording workflow are ready, but owner and physical-device evidence remain pending."
+    },
+    {
+      "build": "062",
+      "pass": 53,
+      "name": "Runtime Source Boundaries",
+      "notes": "A05 engineering completion: ten remaining inline production runtimes are external ordered source modules with exact Pass 52 fingerprints, syntax checks and production-browser regression proof. No engine rewrite is claimed."
+    },
+    {
+      "build": "061",
+      "pass": 52,
+      "name": "Completion, Hosting & Source Boundaries",
+      "notes": "G06/A06 engineering completion: fresh and upgraded saves prove all advertised content through production APIs; exact static-host metadata, redirects, MIME, service-worker scope and failure behavior are versioned. A05 advances to five bounded modules and remains open."
+    },
+    {
+      "build": "060",
+      "pass": 51,
+      "name": "Lifecycle, Replay & Privacy",
+      "notes": "F04/G05/I05 engineering completion: one-context gesture-owned audio lifecycle, explicit workshop/memory/ghost/replay state with exact replay world return, and local-only owned-key export/deletion plus idle-only cached-generation activation/rollback. A05 advances through three extracted lifecycle modules but remains open."
+    },
+    {
+      "build": "059",
+      "pass": 50,
+      "name": "Ambience, Stories & Offline",
+      "notes": "F03/G04/H05/I04 engineering completion: world-aware final ambience, three passenger stories and six two-era Echo anchors in the retained ledger, visitor-first responsive tribute site, and generated hash-verified complete-shell offline installation/repair. Owner and physical-device gates remain open."
+    },
+    {
+      "build": "058",
+      "pass": 49,
+      "name": "Audio, Accessibility & Recovery",
+      "notes": "F02/G03/H04/I03 engineering completion: deterministic 19-layer vehicle and surface mix, graded retained activities and town-event coverage, saved production accessibility controls, and atomic generation-safe North Berwick load recovery. Owner and physical-device gates remain open."
+    },
+    {
+      "build": "055",
+      "pass": 46,
+      "name": "Photo Mode Integrity",
+      "notes": "Reliable production-renderer Photo Mode with simulation freeze, explicit WebGL/Canvas readback, current-world captions and PNG-bound SHA-256 local reports. B07 engineering complete; owner/device gates remain open."
+    },
+    {
+      "build": "018",
+      "pass": 9,
+      "name": "Session Save Safety",
+      "notes": "Protected local saves across cooperating tabs."
+    },
+    {
+      "build": "019",
+      "pass": 10,
+      "name": "Graphics Recovery",
+      "notes": "Added WebGL loss/restart recovery flow."
+    },
+    {
+      "build": "020",
+      "pass": 11,
+      "name": "Launch Check",
+      "notes": "Added browser preflight diagnostics."
+    },
+    {
+      "build": "021",
+      "pass": 12,
+      "name": "Free-to-Play Launch",
+      "notes": "Added free/no-account/no-ads/no-microtransactions framing."
+    },
+    {
+      "build": "022",
+      "pass": 13,
+      "name": "Store Kit",
+      "notes": "Added store-prep copy and readiness files."
+    },
+    {
+      "build": "023",
+      "pass": 14,
+      "name": "Creator Kit",
+      "notes": "Added social/trailer/creator assets."
+    },
+    {
+      "build": "024",
+      "pass": 15,
+      "name": "Playtest Kit",
+      "notes": "Added public playtest instructions and templates."
+    },
+    {
+      "build": "025",
+      "pass": 16,
+      "name": "Feedback Kit",
+      "notes": "Added local-only feedback builder."
+    },
+    {
+      "build": "026",
+      "pass": 17,
+      "name": "Roadmap Kit",
+      "notes": "Adds public roadmap and build-history kit."
+    },
+    {
+      "build": "Build 042",
+      "name": "Accessibility Kit",
+      "summary": "Keyboard/readability/touch testing hub and local static accessibility references."
+    }
+  ]
+}

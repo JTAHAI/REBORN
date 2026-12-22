@@ -1,0 +1,9 @@
+99½ REBORN — privacy summary draft
+
+This package is static front-end only. It does not add a backend, login, analytics SDK, ad SDK, telemetry endpoint, cloud save, or payment flow.
+
+Browser saves, Drive Memories, vehicle condition, settings, and Launch Check reports remain local to the player's browser unless the player manually exports a JSON or ZIP file. Browser storage may be cleared by the browser or by the player.
+
+Launch Check reads release files and browser capability information locally and can export a JSON report only when the player presses Export.
+
+This privacy summary is a release-prep draft and not legal advice.

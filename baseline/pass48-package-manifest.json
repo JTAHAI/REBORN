@@ -1,0 +1,19 @@
+{
+  "schema": "reborn-input-package-manifest-v1",
+  "pass": 48,
+  "build": 57,
+  "runtime": "0.54.0-content-controls-p057",
+  "inputFilename": "REBORN-PASS-48-CONTENT-CONTROLS-FULL-WEBSITE.zip",
+  "inputSha256": "5b6e016f2e6668a74251c3d0cba836fe5dc4e79c5ffe007fd72efbe218e55965",
+  "inputBytes": 21029136,
+  "embeddedStandalone": {
+    "filename": "REBORN-PASS-48-CONTENT-CONTROLS-Standalone.zip",
+    "sha256": "98be900110326188621a5e312a1d26f475c480eb406a108b3d817c38bddc22b2",
+    "bytes": 9929025
+  },
+  "evidenceSha256": "45ebd4dd45c7c8c669bf0cd2b8f097ff6dd7a73ca57b50ac73f6934df2158f9d",
+  "verificationSha256": "05ed1639188394a5e01d86fd53723a1a272ab080901bf998523858504353fd15",
+  "playIndexSha256": "787cd8f6283d2c668a853c61ba28b32908af123888a95ee85f6deb13c23d72ee",
+  "sourceTreeSha256": "1101109d7b4954d33696bfeefa0554282ee56321b249842a83815eaff4441f09",
+  "note": "Hashes identify the exact Pass 48 package used as the Pass 49 source baseline."
+}

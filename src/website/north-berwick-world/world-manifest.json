@@ -1,0 +1,12 @@
+{
+  "schema": "reborn-north-berwick-world-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/north-berwick-world-contract.json",
+  "captures": "/play/contracts/north-berwick-world-captures.json",
+  "districtsRepresented": 11,
+  "expansionClusters": 7,
+  "ownerVisualApproval": "pending",
+  "d05WorldExpansion": "pending"
+}

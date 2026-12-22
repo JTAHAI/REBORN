@@ -1,0 +1,1 @@
+Deploy this entire directory as static assets to the existing reborn Worker. Preserve _headers and _redirects. Each file must remain below 25 MiB. Missing assets must return 404. Do not prefetch the full-map directory into the service-worker install.

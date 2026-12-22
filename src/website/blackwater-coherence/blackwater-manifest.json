@@ -1,0 +1,12 @@
+{
+  "schema": "reborn-blackwater-page-v1",
+  "runtime": "0.64.0-world-atmosphere-p067",
+  "pass": 58,
+  "build": 67,
+  "contract": "/play/contracts/blackwater-presentation-contract.json",
+  "captures": "/play/contracts/blackwater-captures.json",
+  "clusters": 7,
+  "activities": 7,
+  "ownerWorldApproval": "pending",
+  "d06BlackwaterCoherence": "pending"
+}

@@ -1,3 +1,41 @@
+# 99½ REBORN — full North Berwick map
+
+The current source is **Pass 59 / Build 068**, runtime `0.65.0-full-map-p068`. The canonical static website is in [`src/website`](src/website), with the game at [`src/website/play`](src/website/play). This branch brings in the user-supplied Pass 58 workspace and integrates the full North Berwick R1 terrain, buildings, roads, water, rail and vegetation.
+
+## Restore, run and build
+
+Use Python 3.10+ and Node.js 22+. No npm dependencies need to be installed.
+
+```sh
+npm run restore:map
+npm run restore:historical
+npm test
+npm run validate
+npm start
+```
+
+Open `http://127.0.0.1:4173/` or `/play/`. The map restore downloads approximately 1.10 GB from the public same-origin file inventory, verifies every file's size and SHA-256, and resumes already verified files. The historical restore supplies archived public screenshots/downloads without checking those generated files into Git.
+
+```sh
+npm run build
+```
+
+Deploy the complete `build/full-site` output through the existing Cloudflare deployment for [reborn.tahai.net](https://reborn.tahai.net). Preserve the current domain configuration, headers and redirects. Detailed instructions, source reuse, and verification limits are in [FULL_MAP_SOURCE_AND_DEPLOYMENT.md](docs/FULL_MAP_SOURCE_AND_DEPLOYMENT.md).
+
+The 906 geometry tiles cover the R1 source scene, including 2,748 building footprints and town-wide terrain, with finer downtown sampling. The game streams nearby map files. Output grid spacing is not a measurement-accuracy claim. See the [map credits](src/website/play/assets/worlds/north-berwick/full-map/CREDITS.md) and [public source offer](src/website/play/assets/worlds/north-berwick/full-map/licenses/OSM_USE_AND_SOURCE_OFFER.md) for data sources and reuse terms.
+
+## Release scope
+
+Focused full-map engineering checks are separate from owner visual acceptance and physical-device performance. This source branch does not claim RC or GA. Earlier aggregate-gate records and archived screenshots retain their original release labels.
+
+The public preview verified the online native map, driving, Photo Mode and local progress persistence. Its cloud browser could not install the offline shell because browser storage returned `Quota exceeded`; the game now reports that bounded failure and returns control without clearing caches or saves. Successful offline installation and live worker upgrade remain unverified in that environment. See the [published verification record](src/website/full-map/verification.json).
+
+The root `index.html`, root `assets/`, `dist/`, and earlier tests/tools remain historical reconstruction material. `legacy/99-5-REBORN-Build-004-PLAY.html` remains immutable. Historical commands are available with the `legacy:` npm-script prefix. The current deployment source is `src/website`.
+
+## Earlier reconstruction history
+
+The original Build 009–011 README is preserved below and separately in [docs/history/BUILD-011-README.md](docs/history/BUILD-011-README.md). Commands and runtime descriptions in this historical section apply to those earlier builds.
+
 # 99½ REBORN
 
 Browser-first WebGL2 driving-game reconstruction of a customized 1999½ Mk IV sedan.

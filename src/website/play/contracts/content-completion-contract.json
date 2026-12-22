@@ -1,0 +1,95 @@
+{
+  "schema": "reborn-content-completion-contract-v1",
+  "runtime": "0.65.0-full-map-p068",
+  "pass": 59,
+  "build": 68,
+  "primarySaveKey": "995.reborn.save.v1",
+  "acceptedSaveVersions": [
+    1
+  ],
+  "catalog": {
+    "storyChapters": [
+      "ignition",
+      "road",
+      "ghost",
+      "evolve"
+    ],
+    "standaloneActivities": [
+      "harbor-run",
+      "lose-the-tail",
+      "breaker-yard"
+    ],
+    "townEventTypes": [
+      "disabled-vehicle",
+      "stranded-motorist",
+      "overheating",
+      "flat-tire",
+      "dead-battery",
+      "loose-cargo",
+      "fallen-branch",
+      "storm-debris",
+      "utility-line",
+      "lane-obstruction",
+      "delivery-stall",
+      "construction",
+      "utility-work",
+      "public-works",
+      "power-outage",
+      "flooded-shoulder",
+      "deer",
+      "lost-pet",
+      "minor-collision",
+      "ambulance",
+      "fire-response",
+      "traffic-stop",
+      "school-arrival",
+      "school-dismissal",
+      "procession",
+      "community-traffic",
+      "plow-staging",
+      "jump-start",
+      "directions",
+      "detour",
+      "return-assistance"
+    ],
+    "passengerStories": [
+      "long-way-home",
+      "last-part",
+      "first-snow"
+    ],
+    "echoAnchors": [
+      "town-office-police",
+      "cumberland-farms",
+      "fire-department",
+      "olde-woolen-mill",
+      "hurd-manor",
+      "allards-market"
+    ]
+  },
+  "requirements": {
+    "story": "all-four-contiguous-chapters",
+    "activities": "all-three-completed-with-valid-grade",
+    "town": "every-authored-event-type-observed",
+    "passengers": "all-three-ordered-stories-completed",
+    "echoes": "all-six-anchors-present-and-memory-with-choice",
+    "workshop": "completed-or-explicitly-skipped-through-production-state",
+    "memory": {
+      "minimumRecordings": 1,
+      "minimumDurationSeconds": 3,
+      "minimumDistanceMeters": 3,
+      "minimumSamples": 2
+    },
+    "ghost": "valid-recording-played-and-stopped",
+    "replay": "valid-recording-replayed-with-exact-world-return"
+  },
+  "proof": {
+    "freshSaveScenarioRequired": true,
+    "upgradedSaveScenarioRequired": true,
+    "productionMethodsOnly": true,
+    "readOnlyEvaluator": true,
+    "automaticProgressMutation": false,
+    "unknownTopLevelSaveFieldsIgnoredNotDeleted": true,
+    "ownerApprovalInferred": false,
+    "physicalDeviceApprovalInferred": false
+  }
+}

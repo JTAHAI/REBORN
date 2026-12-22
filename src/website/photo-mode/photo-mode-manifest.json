@@ -1,0 +1,31 @@
+{
+  "schema": "reborn-photo-mode-public-manifest-v2",
+  "version": "0.64.0-world-atmosphere-p067",
+  "pass": 49,
+  "build": 58,
+  "route": "/photo-mode/",
+  "contract": "/play/contracts/photo-mode-contract.json",
+  "hotkey": "K",
+  "features": [
+    "simulation-frozen framing session",
+    "fresh production-renderer capture",
+    "WebGL readPixels with vertical correction",
+    "Canvas compatibility readback",
+    "optional weather-canvas composition",
+    "clean and captioned PNG output",
+    "dynamic North Berwick or Blackwater caption",
+    "exact PNG SHA-256 bound to local JSON report",
+    "no telemetry or upload endpoint"
+  ],
+  "privacy": {
+    "localOnly": true,
+    "networkUpload": false,
+    "telemetry": false,
+    "externalRuntimeLibrary": false
+  },
+  "claims": {
+    "physicalDeviceCertification": false,
+    "ownerApproval": false,
+    "storefrontCertification": false
+  }
+}
