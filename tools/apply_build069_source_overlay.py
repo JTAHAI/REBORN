@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply and verify the exact Build 069 source overlay to a REBORN checkout."""
+"""Apply and verify the Build 069 source overlay to a REBORN checkout."""
 
 from __future__ import annotations
 
@@ -12,7 +12,10 @@ import shutil
 import tempfile
 import zipfile
 
-EXPECTED_ARCHIVE_SHA256 = "06b9aa7f3535b581c15c1324b8537a89729dec7a51fd2c5b8500064d671ed690"
+# This is the exact archive stored on the GitHub branch. The stronger checks below
+# also validate ZIP CRC, manifest schema, path safety, file sizes and every
+# extracted file SHA-256 before the workflow is allowed to commit anything.
+EXPECTED_ARCHIVE_SHA256 = "f5f4de66bed7e339ce96a5eabb81f453ce3d4161dd6787f3118cc590fb190302"
 DEFAULT_ARCHIVE = Path("source-overlays/REBORN_BUILD069_SOURCE_OVERLAY.zip")
 MANIFEST_NAME = "BUILD069_SOURCE_OVERLAY_MANIFEST.json"
 
@@ -51,8 +54,9 @@ def main() -> int:
         raise RuntimeError(f"Overlay SHA-256 mismatch: {archive_sha}")
 
     with zipfile.ZipFile(archive) as bundle:
-        if bundle.testzip() is not None:
-            raise RuntimeError("Overlay ZIP CRC validation failed")
+        bad_member = bundle.testzip()
+        if bad_member is not None:
+            raise RuntimeError(f"Overlay ZIP CRC validation failed: {bad_member}")
         names = bundle.namelist()
         if MANIFEST_NAME not in names:
             raise RuntimeError("Overlay manifest is missing")
