@@ -1,0 +1,45 @@
+name: Materialize Build 069 source overlay
+
+on:
+  push:
+    branches:
+      - chatgpt/north-berwick-street-r2-fastload-20261222
+    paths:
+      - source-overlays/REBORN_BUILD069_SOURCE_OVERLAY.zip
+      - tools/apply_build069_source_overlay.py
+      - .github/workflows/materialize-build069-source.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: materialize-build069-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the source branch
+        uses: actions/checkout@11bd71901bbe5b163ceea73d27597364c9af683
+        with:
+          ref: chatgpt/north-berwick-street-r2-fastload-20261222
+          fetch-depth: 0
+
+      - name: Apply and verify the Build 069 source overlay
+        run: python tools/apply_build069_source_overlay.py
+
+      - name: Commit the materialized source
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet && git diff --cached --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "Build 069 source is already materialized."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Materialize Build 069 street detail and fast-load source"
+          git push origin HEAD:chatgpt/north-berwick-street-r2-fastload-20261222
