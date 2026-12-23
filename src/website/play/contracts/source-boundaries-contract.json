@@ -242,8 +242,8 @@
         "RebornRenderer",
         "RebornRenderer.Graphics"
       ],
-      "currentModuleSha256": "fbb370d75faf4bb87bb3284c2aab43de5ceefc10fb870d53e6ef9e2e0c68f869",
-      "currentModuleBytes": 83463,
+      "currentModuleSha256": "c666bf157109de51b587f5b70a9040d81541c0dc09044abe83797992cc952f3f",
+      "currentModuleBytes": 83787,
       "build63ModuleSha256": "6cff5155959b3f400c75a5f7ec2e78424dc136cd82bbf31d4f4a7f9d43884f39",
       "build63ModuleBytes": 81593,
       "build64ModuleSha256": "6cff5155959b3f400c75a5f7ec2e78424dc136cd82bbf31d4f4a7f9d43884f39",
@@ -253,7 +253,9 @@
       "build66ModuleSha256": "9fd694e5dcef33fc76d5ec3e6c88090509a7c928d4ba4536b073101d1cf37d8e",
       "build66ModuleBytes": 82983,
       "build68ModuleSha256": "fbb370d75faf4bb87bb3284c2aab43de5ceefc10fb870d53e6ef9e2e0c68f869",
-      "build68ModuleBytes": 83463
+      "build68ModuleBytes": 83463,
+      "build69ModuleSha256": "c666bf157109de51b587f5b70a9040d81541c0dc09044abe83797992cc952f3f",
+      "build69ModuleBytes": 83787
     },
     {
       "id": "input-runtime",
@@ -368,8 +370,8 @@
     },
     {
       "file": "full-map-runtime.js",
-      "sha256": "269e3aaa0eaa710891ce88977cbec2b4c3c947771f1f99405b52cb30b1f3471a",
-      "bytes": 41943
+      "sha256": "f5ce3714694ae4067e66f40a3aebac9bd356fd9f6c1cf57bb5d967223b2c9ce4",
+      "bytes": 69108
     }
   ],
   "extensionPolicy": {
