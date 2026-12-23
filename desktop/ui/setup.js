@@ -57,6 +57,7 @@
     $('saves').textContent = saves && saves.latestSavedAt
       ? 'Last copied ' + new Date(saves.latestSavedAt).toLocaleString() + '. ' + saves.backups + ' earlier copies kept in ' + saves.dir + '.'
       : 'No save yet. Your progress is copied to ' + (saves ? saves.dir : 'the saves folder') + ' as you play.';
+    for (const input of document.querySelectorAll('input[name="graphics"]')) input.checked = input.value === info.graphics;
     $('about').textContent = 'Game runtime ' + (info.runtime || 'not installed') + ' · Electron ' + info.electron + ' · Chromium ' + info.chrome;
   }
 
@@ -88,5 +89,11 @@
   $('verify').addEventListener('click', () => run(() => desk.packs.verify()));
   $('prune').addEventListener('click', () => run(() => desk.packs.prune(), r => r.removed.length ? 'Removed ' + r.removed.join(', ') + '.' : 'Nothing to remove.'));
   $('open-saves').addEventListener('click', () => desk.saves.openFolder());
+  for (const input of document.querySelectorAll('input[name="graphics"]')) {
+    input.addEventListener('change', async () => {
+      const r = await desk.settings.setGraphics(input.value);
+      $('graphics-note').textContent = r && r.ok ? (r.graphics === 'ultra' ? 'Ultra' : 'High') + ' is set. It applies the next time the game starts.' : 'That setting could not be saved.';
+    });
+  }
   refresh().catch(error => say(String(error.message || error), true));
 })();

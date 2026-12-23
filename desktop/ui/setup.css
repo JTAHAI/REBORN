@@ -19,3 +19,5 @@ th { color: var(--muted); font-weight: 500; font-size: 13px; }
 .bar { height: 8px; background: #232a33; border-radius: 4px; overflow: hidden; margin-top: 14px; }
 #bar-fill { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
 #message.bad { color: var(--bad); }
+.choice { display: block; padding: 8px 0; cursor: pointer; }
+.choice input { margin-right: 6px; accent-color: var(--accent); }

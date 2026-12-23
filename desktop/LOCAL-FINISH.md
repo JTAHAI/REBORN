@@ -18,7 +18,7 @@ Not done here, so these are yours to run:
 |---|---|---|
 | Running on Windows at all | No Windows machine here | Step 3 |
 | The real North Berwick map in the desktop app | The map binaries are only in your two Build 069 ZIP parts, and the public map host can't be reached from here | Step 4 |
-| Driving, frame rate, memory on a real GPU | Software WebGL only | Step 4 |
+| Driving, frame rate, memory on a real GPU, and how Ultra looks and performs | Software WebGL only, no map | Step 4 |
 | The NSIS installer (`.exe`) | Building it on Linux needs Wine | Step 5 |
 | Icon and version info stamped into `REBORN.exe` | Same reason | Step 5 |
 | Code signing, Microsoft Store package | Needs your certificate and Partner Center account | Step 6 |
@@ -80,10 +80,13 @@ Expect `REBORN smoke test PASSED`. It writes `smoke-report.json`; its `webgl` li
 
    The same thing from the command line: `npx electron . --install-map "D:\REBORN_BUILD069"`
 
-6. Drive the acceptance loop: Cumberland Farms → Town Hall → fire station → Mill Field gazebo → Kennebunk Savings → Hurd Mill.
-7. Save, quit (close the window), launch again with `npm start`, and confirm progress is there.
-8. Turn Wi-Fi off and launch again. It should start and drive exactly the same.
-9. Look in `%APPDATA%\REBORN\saves`: `current.json` should have today's time, and `history\` should hold earlier copies.
+6. The game starts on **Ultra** graphics (set on the Packs and Saves page). Press F11 for full screen.
+7. Drive the acceptance loop: Cumberland Farms → Town Hall → fire station → Mill Field gazebo → Kennebunk Savings → Hurd Mill.
+8. Save, quit (close the window), launch again with `npm start`, and confirm progress is there.
+9. Turn Wi-Fi off and launch again. It should start and drive exactly the same.
+10. Look in `%APPDATA%\REBORN\saves`: `current.json` should have today's time, and `history\` should hold earlier copies.
+
+11. Ultra has never run on a real GPU. If frames drop badly or the screen goes black and recovers, note your graphics card and how smooth it felt, then compare with **High** on the Packs and Saves page. Those numbers tell us how far Ultra can safely go.
 
 If the install refuses with "missing from the folder", one ZIP part wasn't extracted into the same folder. If it says a file "does not match file-index.json", that file is damaged: extract again.
 

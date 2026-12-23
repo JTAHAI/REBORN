@@ -14,6 +14,12 @@
   "optionalPacks": [
     "nb-survey-updates"
   ],
+  "graphicsDefault": "ultra",
+  "graphicsOptions": [
+    "ultra",
+    "high"
+  ],
+  "graphicsNote": "ultra: Windows-only budgets in renderer-runtime.js and full-map-runtime.js (2.6 km streaming, 2.2x LOD reach, 4096 shadows over 240 m, 8x MSAA, 1.5x supersampling, 16x anisotropic, 8K textures, 4.2 km far plane, longer clear-weather visibility). high: the browser edition's numbers.",
   "savePrefix": "995.reborn.",
   "saveExcludeKeys": [
     "995.reborn.save-owner.v1"

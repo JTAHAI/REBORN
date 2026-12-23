@@ -72,6 +72,7 @@ if (trusted) {
 
 const api = {
   edition: 'windows',
+  graphics: config.graphics === 'ultra' ? 'ultra' : 'high',
   restoredKeys: () => restored.slice(),
   saves: {
     flushNow: () => flush('manual'),
@@ -90,6 +91,9 @@ const api = {
       ipcRenderer.on('packs:progress', handler);
       return () => ipcRenderer.removeListener('packs:progress', handler);
     },
+  },
+  settings: {
+    setGraphics: value => ipcRenderer.invoke('settings:set-graphics', String(value)),
   },
   app: {
     launchGame: () => ipcRenderer.invoke('app:launch-game'),

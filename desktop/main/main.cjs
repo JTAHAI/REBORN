@@ -70,6 +70,19 @@ if (SMOKE && !argValue('--packs-dir')) {
 
 let store;
 let vault;
+
+// Desktop-only settings (graphics profile). Kept beside the saves, not in the game's save keys.
+function settingsFile() { return path.join(app.getPath('userData'), 'desktop-settings.json'); }
+function readSettings() {
+  try {
+    const raw = JSON.parse(fs.readFileSync(settingsFile(), 'utf8'));
+    return { graphics: edition.graphicsOptions.includes(raw.graphics) ? raw.graphics : edition.graphicsDefault };
+  } catch { return { graphics: argValue('--graphics') && edition.graphicsOptions.includes(argValue('--graphics')) ? argValue('--graphics') : edition.graphicsDefault }; }
+}
+function writeSettings(next) {
+  const { writeFileAtomicSync } = require('./fsutil.cjs');
+  writeFileAtomicSync(settingsFile(), JSON.stringify({ ...readSettings(), ...next }, null, 2) + '\n');
+}
 let mainWindow = null;
 const networkLog = { blocked: 0, urls: [] };
 const serveLog = { served: 0, missing: [] };
@@ -102,6 +115,10 @@ if (!SMOKE && !app.requestSingleInstanceLock()) {
 
 // ---- Network and permission guards -----------------------------------------------------------
 function installGuards(ses) {
+  // Chromium fetches spell-check dictionaries from Google in the browser process, which the
+  // request filter below cannot see. The game has no text editing that needs it.
+  ses.setSpellCheckerEnabled(false);
+  ses.setSpellCheckerLanguages([]);
   ses.webRequest.onBeforeRequest({ urls: ['http://*/*', 'https://*/*', 'ws://*/*', 'wss://*/*', 'ftp://*/*'] }, (details, callback) => {
     networkLog.blocked++;
     if (networkLog.urls.length < 50) networkLog.urls.push(details.url.slice(0, 200));
@@ -208,7 +225,8 @@ async function exclusive(fn) {
 
 function registerIpc() {
   ipcMain.on('desktop:config', event => {
-    event.returnValue = { prefix: edition.savePrefix, exclude: edition.saveExcludeKeys, intervalMs: edition.saveMirrorIntervalMs, origin: ORIGIN, edition: edition.edition };
+    const graphics = argValue('--graphics') && edition.graphicsOptions.includes(argValue('--graphics')) ? argValue('--graphics') : readSettings().graphics;
+    event.returnValue = { prefix: edition.savePrefix, exclude: edition.saveExcludeKeys, intervalMs: edition.saveMirrorIntervalMs, origin: ORIGIN, edition: edition.edition, graphics };
   });
 
   ipcMain.on('saves:load', event => {
@@ -280,7 +298,14 @@ function registerIpc() {
     return { ok: true };
   });
 
+  ipcMain.handle('settings:set-graphics', (event, value) => {
+    if (!fromTrustedPage(event) || !edition.graphicsOptions.includes(value)) return { ok: false };
+    writeSettings({ graphics: value });
+    return { ok: true, graphics: value };
+  });
+
   ipcMain.handle('app:info', event => (fromTrustedPage(event) ? {
+    graphics: readSettings().graphics,
     electron: process.versions.electron, chrome: process.versions.chrome, platform: process.platform,
     packsDir: packsDir(), savesDir: savesDir(), runtime: coreRuntime(), packaged: app.isPackaged,
   } : null));
@@ -380,6 +405,8 @@ async function runSmoke() {
     const notHtml404 = await win.webContents.executeJavaScript('fetch("/play/assets/worlds/north-berwick/full-map/no-such-tile.glb").then(async r => r.status === 404 && !(await r.text()).includes("<html"))');
     step('missing asset returns plain 404', notHtml404, null);
     report.webgl = await win.webContents.executeJavaScript('(() => { try { const c = document.createElement("canvas"); const g = c.getContext("webgl2"); if (!g) return null; const d = g.getExtension("WEBGL_debug_renderer_info"); return d ? g.getParameter(d.UNMASKED_RENDERER_WEBGL) : "webgl2"; } catch (e) { return null; } })()');
+    report.graphics = await win.webContents.executeJavaScript('({ requested: window.rebornDesktop.graphics, renderer: window.RebornRenderer && window.RebornRenderer.ultraProfile ? Object.assign({}, window.RebornRenderer.ultraProfile) : null })');
+    if (argv.includes('--expect-ultra')) step('ultra profile active in the renderer', !!(report.graphics.renderer && report.graphics.renderer.active), report.graphics);
     report.snapshot = booted ? await win.webContents.executeJavaScript('(() => { try { const s = window.REBORN.snapshot(); return { appState: s.appState, renderer: s.renderer }; } catch (e) { return String(e); } })()') : null;
     report.ok = report.steps.every(s => s.ok);
   } catch (error) {

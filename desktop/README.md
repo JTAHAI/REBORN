@@ -14,6 +14,27 @@ The shell is Electron 45.8.2, which bundles Chromium 156. It was chosen over Tau
 
 The cost is install size: the shell adds about 150 MB (zipped) on top of the map.
 
+## Ultra graphics (default)
+
+The Windows edition starts on **Ultra**, a profile the browser never turns on. It lives in the shared game code (`renderer-runtime.js`, `full-map-runtime.js`) behind one flag that only the desktop shell sets, so the browser keeps its existing numbers exactly. With the GPU governor in its top mode, Ultra changes:
+
+| Setting | Browser (High) | Windows Ultra |
+|---|---|---|
+| North Berwick streaming radius | 1,250 m | 2,600 m |
+| Finest LOD reach (0.5 m village terrain, near building/landmark variants) | as authored | about 2.2x farther |
+| Village 0.5 m / 2 m terrain | 130 m / 550 m | 380 m / 1,100 m |
+| Regional 4 m terrain | 1,400 m | 3,200 m |
+| Sun shadows | 1024 map over 80 m | 4096 map over 240 m, from 3x more casters |
+| Anti-aliasing | 4x MSAA | 8x MSAA (where the GPU supports it) plus 1.5x supersampling |
+| Texture size limit | 2,048 (renderer), 4,096 (map) | 8,192 |
+| Texture filtering | map only | 16x anisotropic on all mipmapped textures |
+| View distance | 1,800 m far plane | 4,200 m far plane; clear-weather haze pushed out up to 2.6x (fog, rain and snow keep their own visibility) |
+| Wet-road reflections | within 260 m | within 520 m |
+| Memory budgets | 224 MB map GPU, 240 MB map CPU | 1.5 GB map GPU, 2 GB map CPU, 3 GB total GPU estimate |
+| Parallel map loads | 6 (network) | 12 (local disk) |
+
+The game's own governors still step quality down if frames drop or GPU memory runs short, and the player's in-game Low setting still wins. **High** in the setup page switches back to the browser numbers. Ultra is meant for a strong gaming GPU; it has not been measured on real hardware yet.
+
 ## How it works
 
 ```
@@ -65,4 +86,4 @@ REBORN.exe --smoke-test [--smoke-report f.json]    automated launch check, then 
 
 `npm test` runs 26 unit tests: path safety, layout coverage of the real 1,181-file R1 index, Game Core contents, import from a Build 069-shaped folder, damaged-extraction refusal, launch-check detection, survey override and rollback, refusal of an update that leaves holes in the map, tampered-archive rejection, pruning, request handling, and the save vault.
 
-`npm run smoke` launches the real app and checks: setup page, game boot from `reborn://app`, desktop bridge, save mirroring, network blocking and plain-text 404s. Add `--expect-restore` with a fresh `--profile-dir` to check that saves come back into an empty profile.
+`npm run smoke` launches the real app and checks: setup page, game boot from `reborn://app`, desktop bridge, save mirroring, network blocking and plain-text 404s. Add `--expect-restore` with a fresh `--profile-dir` to check that saves come back into an empty profile, and `--expect-ultra` to check that the Ultra profile reached the renderer. `--graphics high|ultra` overrides the saved choice for one launch.
