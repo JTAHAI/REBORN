@@ -1,0 +1,59 @@
+# Windows packaging for the REBORN desktop edition.
+# Build on Windows with:  npm run dist:win      (installer + portable zip in desktop/dist)
+# The Microsoft Store target (appx) needs the values from Partner Center; see LOCAL-FINISH.md.
+appId: com.mainelycode.reborn
+productName: REBORN
+copyright: Copyright © 2026 Mainely Code LLC
+artifactName: REBORN-${version}-${os}-${arch}.${ext}
+directories:
+  output: dist
+  buildResources: assets
+files:
+  - main/**
+  - preload/**
+  - ui/**
+  - config/**
+  - assets/icon.png
+  - package.json
+  - "!**/*.map"
+extraResources:
+  # Game Core (the browser game's website) is always shipped. Map packs are shipped only if
+  # `node scripts/stage-game-core.cjs --map <folder>` put them in build/resources/packs.
+  - from: build/resources/game-core-packs
+    to: game-core-packs
+  - from: build/resources/packs
+    to: packs
+asar: true
+electronLanguages: [en-US]
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: zip
+      arch: [x64]
+  icon: assets/icon.ico
+  # On Windows this stamps the icon and version into REBORN.exe; with no certificate configured
+  # the signing step is skipped. Linux cross-builds turn it off (it needs Wine); see dist:win:linux-zip.
+  signAndEditExecutable: true
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: REBORN
+  # Keep the player's saves and installed map packs if the game is uninstalled.
+  deleteAppDataOnUninstall: false
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+appx:
+  # Fill these in from Microsoft Partner Center (Product management > Product identity)
+  # before running `npm run dist:win:store`. They are placeholders and will not pass Store upload.
+  applicationId: REBORN
+  identityName: REPLACE-WITH-PARTNER-CENTER-IDENTITY-NAME
+  publisher: CN=REPLACE-WITH-PARTNER-CENTER-PUBLISHER-ID
+  publisherDisplayName: Mainely Code LLC
+  displayName: REBORN
+  backgroundColor: "#000000"
+  languages: [en-US]

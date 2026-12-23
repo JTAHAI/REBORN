@@ -1,0 +1,33 @@
+{
+  "name": "reborn-desktop",
+  "productName": "REBORN",
+  "version": "0.66.0",
+  "description": "99.5 REBORN Windows edition: the browser game's own runtime in a desktop shell, with North Berwick installed locally as data packs.",
+  "private": true,
+  "main": "main/main.cjs",
+  "author": "Mainely Code LLC",
+  "license": "SEE LICENSE IN ../src/website/LICENSE.txt",
+  "scripts": {
+    "stage": "node scripts/stage-game-core.cjs",
+    "start": "node scripts/stage-game-core.cjs && electron .",
+    "test": "node --test \"test/*.test.cjs\"",
+    "smoke": "node scripts/stage-game-core.cjs && electron . --smoke-test",
+    "pack:build": "node scripts/build-packs.cjs",
+    "pack:verify": "node scripts/verify-pack.cjs",
+    "dist:win": "node scripts/stage-game-core.cjs && electron-builder --win nsis zip --x64 --publish never",
+    "dist:win:dir": "node scripts/stage-game-core.cjs && electron-builder --win dir --x64 --publish never",
+    "dist:win:store": "node scripts/stage-game-core.cjs && electron-builder --win appx --x64 --publish never",
+    "dist:win:linux-zip": "node scripts/stage-game-core.cjs && electron-builder --win zip --x64 --publish never -c.win.signAndEditExecutable=false"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JTAHAI/reborn.git"
+  }
+}

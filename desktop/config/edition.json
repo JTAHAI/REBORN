@@ -1,0 +1,26 @@
+{
+  "schema": "reborn-desktop-edition-v1",
+  "edition": "windows-flagship",
+  "productName": "REBORN",
+  "startPath": "play/",
+  "scheme": "reborn",
+  "host": "app",
+  "mapMount": "play/assets/worlds/north-berwick/full-map/",
+  "requiredPacks": [
+    "game-core",
+    "nb-base",
+    "nb-village-hd"
+  ],
+  "optionalPacks": [
+    "nb-survey-updates"
+  ],
+  "savePrefix": "995.reborn.",
+  "saveExcludeKeys": [
+    "995.reborn.save-owner.v1"
+  ],
+  "saveExcludeNote": "The save-owner lease is per running copy of the game; restoring an old lease could leave the game in session-only mode, so it is never mirrored.",
+  "saveHistoryLimit": 20,
+  "saveMirrorIntervalMs": 5000,
+  "network": "blocked",
+  "notes": "The Windows edition runs the same src/website runtime as the browser edition. Only the shell, pack loading and save mirroring are desktop-specific."
+}

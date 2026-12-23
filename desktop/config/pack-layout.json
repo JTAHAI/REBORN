@@ -1,0 +1,21 @@
+{
+  "schema": "reborn-pack-layout-v1",
+  "description": "How a North Berwick full-map folder is split into installable data packs. Paths are relative to the full-map folder. The first rule that matches wins; anything unmatched goes to the fallback pack.",
+  "mount": "play/assets/worlds/north-berwick/full-map/",
+  "packs": {
+    "game-core": { "title": "REBORN Game Core", "kind": "game-core", "priority": 0, "mount": "" },
+    "nb-base": { "title": "North Berwick Base", "kind": "map-base", "priority": 100 },
+    "nb-village-hd": { "title": "North Berwick Village HD", "kind": "map-village-hd", "priority": 200 },
+    "nb-survey-updates": { "title": "North Berwick Survey Updates", "kind": "map-survey-update", "priority": 300 }
+  },
+  "rules": [
+    { "pack": "nb-village-hd", "prefix": "terrain/downtown/lod0_0_5m/" },
+    { "pack": "nb-village-hd", "prefix": "terrain/downtown/lod1_2m/" },
+    { "pack": "nb-village-hd", "prefix": "heights/downtown/" },
+    { "pack": "nb-village-hd", "prefix": "street-detail/" },
+    { "pack": "nb-village-hd", "prefix": "metadata/street_detail" },
+    { "pack": "nb-village-hd", "prefix": "metadata/street_details" }
+  ],
+  "fallback": "nb-base",
+  "exclude": [".DS_Store", "Thumbs.db", "desktop.ini"]
+}

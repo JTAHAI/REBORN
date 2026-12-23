@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REBORN — Packs and Saves</title>
+<link rel="stylesheet" href="setup.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>REBORN</h1>
+    <p class="sub">Windows edition · North Berwick, Maine</p>
+  </header>
+
+  <section id="state" class="card">
+    <h2 id="headline">Checking installed packs…</h2>
+    <p id="explain"></p>
+    <div class="actions">
+      <button id="play" class="primary" disabled>Play REBORN</button>
+      <button id="import">Install North Berwick from Build 069 folder…</button>
+      <button id="install">Install .rebornpack file…</button>
+    </div>
+    <div id="progress" hidden>
+      <div class="bar"><div id="bar-fill"></div></div>
+      <p id="progress-text"></p>
+    </div>
+    <p id="message" role="status"></p>
+  </section>
+
+  <section class="card">
+    <h2>Installed packs</h2>
+    <table>
+      <thead><tr><th>Pack</th><th>Version</th><th>Size</th><th>Status</th><th></th></tr></thead>
+      <tbody id="packs"></tbody>
+    </table>
+    <div class="actions">
+      <button id="verify">Check every file</button>
+      <button id="prune">Remove old versions</button>
+    </div>
+    <p class="small" id="packs-dir"></p>
+  </section>
+
+  <section class="card">
+    <h2>Saves</h2>
+    <p id="saves"></p>
+    <div class="actions"><button id="open-saves">Open saves folder</button></div>
+  </section>
+
+  <footer class="small" id="about"></footer>
+</main>
+<script src="setup.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+# Builds and smoke-tests the REBORN Windows edition on a real Windows machine.
+# Manual only (Actions tab > "Windows desktop build" > Run workflow), so it never uses Actions
+# minutes unless you start it. The installer and portable zip are uploaded as run artifacts.
+# Map data is not in the repository, so this checks the shell and Game Core, not North Berwick.
+name: Windows desktop build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Smoke test (software WebGL, no map)
+        run: npm run smoke -- --software-gl --smoke-report smoke-report.json
+        env:
+          ELECTRON_ENABLE_LOGGING: "1"
+      - run: npm run dist:win
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reborn-windows
+          path: |
+            desktop/dist/*.exe
+            desktop/dist/*.zip
+            desktop/smoke-report.json
+          if-no-files-found: warn
